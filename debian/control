@@ -10,7 +10,7 @@ Homepage: http://omv-extras.org/
 Package: openmediavault-compose
 Architecture: all
 depends: borgbackup,
-         openmediavault (>= 8),
+         openmediavault (>= 8.7.2),
          openmediavault-omvextrasorg (>= 8),
          openmediavault-sharerootfs,
          python3-docker,
