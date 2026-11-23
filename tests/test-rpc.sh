@@ -87,6 +87,43 @@ assert_rpc() {
     return 0
 }
 
+# Assert whether an administrator may call an RPC method via the given
+# entrypoint (`rpc` or `download`). omv-rpc calls are internal and skip this
+# check, so ask the RPC service directly. Included files may print stray
+# whitespace, so the result is printed on its own line and trimmed.
+# Usage: assert_entrypoint <desc> <service> <method> <entrypoint> <allowed|denied>
+assert_entrypoint() {
+    local desc=$1 svc=$2 method=$3 ep=$4 want=$5 got
+    got=$(php -d error_reporting=E_ERROR -d display_errors=stderr -r '
+        require_once "openmediavault/autoloader.inc";
+        require_once "openmediavault/functions.inc";
+        $base = \OMV\Environment::get("OMV_ENGINED_DIR");
+        foreach (["inc", "rpc"] as $sub) {
+            foreach (listdir(build_path(DIRECTORY_SEPARATOR, $base, $sub),
+                    "inc") as $path) {
+                require_once $path;
+            }
+        }
+        $mngr = &\OMV\Rpc\ServiceManager::getInstance();
+        $mngr->initializeServices();
+        $service = $mngr->getService($argv[1]);
+        if ((false === $service) || !$service->hasMethod($argv[2])) {
+            echo PHP_EOL . "missing";
+            exit(0);
+        }
+        $context = \OMV\Rpc\Rpc::createContext("admin",
+            OMV_ROLE_ADMINISTRATOR, ["entrypoint" => $argv[3]]);
+        echo PHP_EOL . ($service->isMethodAllowed($argv[2], $context) ?
+            "allowed" : "denied");
+    ' -- "$svc" "$method" "$ep" 2>/dev/null | tail -1 | tr -d '[:space:]')
+    if [ "$got" = "$want" ]; then
+        _pass "$desc"
+        return 0
+    fi
+    _fail "$desc" "expected '$want', got '${got:-no output}'"
+    return 1
+}
+
 # Assert RPC fails (non-zero exit or output contains Exception).
 # Optional 5th arg: case-insensitive grep pattern that must appear in the
 # error output. Optional 6th arg: user to call the RPC as (default: admin).
@@ -596,6 +633,19 @@ TEST_COMPOSE_ENV='# test env'
 # ---------------------------------------------------------------------------
 section "Pre-cleanup"
 pre_cleanup
+
+# ---------------------------------------------------------------------------
+section "Download entrypoint"
+# ---------------------------------------------------------------------------
+# openmediavault >= 8.7.2 only allows methods with an explicit
+# `download` allowlist to be called via /download.
+
+assert_entrypoint "getLog allowed via download" Compose getLog download allowed
+assert_entrypoint "getLog denied via rpc"       Compose getLog rpc      denied
+assert_entrypoint "getServiceLog allowed via download" Compose getServiceLog download allowed
+assert_entrypoint "getServiceLog denied via rpc"       Compose getServiceLog rpc      denied
+assert_entrypoint "getContainerLog allowed via download" Compose getContainerLog download allowed
+assert_entrypoint "getContainerLog denied via rpc"       Compose getContainerLog rpc      denied
 
 # ---------------------------------------------------------------------------
 # 1. Settings
