@@ -1,3 +1,9 @@
+openmediavault-compose (8.2.8) stable; urgency=low
+
+  * Allow download methods to be called via the download entrypoint
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Mon, 23 Nov 2026 12:18:59 +0000
+
 openmediavault-compose (8.2.7) stable; urgency=low
 
   * Scheduled updates now retry failed pulls, log the errors and exit
