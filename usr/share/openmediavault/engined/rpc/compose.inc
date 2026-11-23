@@ -58,7 +58,7 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         $this->registerMethod("doCommandList");
         $this->registerMethod("doDownAll");
         $this->registerMethod("doGit");
-        $this->registerMethod("getLog");
+        $this->registerMethod("getLog", null, ["allowlist" => ["download"]]);
         $this->registerMethod("doPrune");
         $this->registerMethod("enumerateFiles");
 
@@ -86,12 +86,12 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         $this->registerMethod("getServicesList");
         $this->registerMethod("getServicesListBg");
         $this->registerMethod("doServiceCommand");
-        $this->registerMethod("getServiceLog");
+        $this->registerMethod("getServiceLog", null, ["allowlist" => ["download"]]);
 
         $this->registerMethod("getContainerList");
         $this->registerMethod("getContainerListBg");
         $this->registerMethod("doContainerCommand");
-        $this->registerMethod("getContainerLog");
+        $this->registerMethod("getContainerLog", null, ["allowlist" => ["download"]]);
 
         $this->registerMethod("enumerateContainers");
         $this->registerMethod("doAutocompose");
