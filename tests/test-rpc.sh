@@ -3466,6 +3466,9 @@ fi
 #   - untagged:    backed up, *.qcow2 excluded
 #   - BACKUP:      backed up, *.qcow2 included (forced)
 #   - SKIP_BACKUP: not backed up
+# Plus extra volumes that must still be matched to the compose config output:
+# container paths with a trailing slash and long syntax (type/source/target)
+# entries, including a read_only one that must be skipped.
 section "Backup tags and volume quoting"
 
 BACKUP_CMD="${OMV_COMPOSE_BACKUP:-$(command -v omv-compose-backup 2>/dev/null || true)}"
@@ -3510,6 +3513,42 @@ else
         done
     done
 
+    # Extra cases: "<name> <expected tag>" (none, backup, skip or ro).
+    BK_EXTRA=(
+        "slash_none none" "slash_backup backup" "slash_skip skip"
+        "long_none none" "long_backup backup" "long_skip skip"
+        "long_ro ro" "long_slash none"
+    )
+    for c in "${BK_EXTRA[@]}"; do
+        name=${c%% *}
+        src="$BACKUP_TEST_DIR/$name"
+        mkdir -p "$src"
+        echo "omvtest" > "$src/data.txt"
+        echo "omvtest" > "$src/disk.qcow2"
+    done
+    BK_BODY+="
+      - $BACKUP_TEST_DIR/slash_none:/data/slash_none/
+      - $BACKUP_TEST_DIR/slash_backup:/data/slash_backup/ # BACKUP
+      - $BACKUP_TEST_DIR/slash_skip/:/data/slash_skip/ # SKIP_BACKUP
+      - type: bind
+        source: $BACKUP_TEST_DIR/long_none
+        target: /data/long_none
+      - type: bind # BACKUP
+        source: $BACKUP_TEST_DIR/long_backup
+        target: /data/long_backup
+      - type: bind
+        source: $BACKUP_TEST_DIR/long_skip
+        target: /data/long_skip # SKIP_BACKUP
+      - type: bind
+        source: $BACKUP_TEST_DIR/long_ro
+        target: /data/long_ro
+        read_only: true
+      - type: bind
+        source: $BACKUP_TEST_DIR/long_slash
+        target: /data/long_slash/
+      - type: tmpfs
+        target: /data/tmpfs"
+
     create_extra_file "setFile (backup tag/quoting compose)" "omvtest_backup" "$BK_BODY"
 
     BK_OUT=""
@@ -3551,55 +3590,85 @@ else
         fi
     }
 
-    for style in "${BK_STYLES[@]}"; do
-        for tag in "${BK_TAGS[@]}"; do
-            src="$BACKUP_TEST_DIR/${style}_${tag}"
-            t="backup ($style quotes, tag: $tag)"
-            if [ $BK_EC -ne 0 ]; then
-                _skip "$t" "backup did not run"
-                continue
+    # Check one source dir against the backup result.
+    # Usage: bk_check <test name> <source dir> <none|backup|skip|ro>
+    bk_check() {
+        local t=$1 src=$2 tag=$3 entry
+        if [ $BK_EC -ne 0 ]; then
+            _skip "$t" "backup did not run"
+            return
+        fi
+        entry=$(bk_entry "$src")
+        if [ "$tag" = "skip" ] || [ "$tag" = "ro" ]; then
+            if [ -z "$entry" ]; then
+                _pass "$t not backed up"
+            else
+                _fail "$t not backed up" "vol.list has: $entry"
             fi
-            entry=$(bk_entry "$src")
+            # Not being in vol.list alone would also pass if the volume
+            # was never parsed, so check it was skipped for its tag.
             if [ "$tag" = "skip" ]; then
-                if [ -z "$entry" ]; then
-                    _pass "$t not backed up"
-                else
-                    _fail "$t not backed up" "vol.list has: $entry"
-                fi
-                # Not being in vol.list alone would also pass if the volume
-                # was never parsed, so check it was skipped for its tag.
-                if echo "$BK_OUT" | grep -qF "Skipping for SKIP_BACKUP comment :: $src:"; then
+                if echo "$BK_OUT" | grep -qF "Skipping for SKIP_BACKUP comment :: $src"; then
                     _pass "$t skipped for SKIP_BACKUP comment"
                 else
                     _fail "$t skipped for SKIP_BACKUP comment" "no SKIP_BACKUP log line for $src"
                 fi
-                continue
-            fi
-            if [ -z "$entry" ]; then
-                _fail "$t backed up" "$src not in $BACKUP_TEST_OUT/vol.list"
-                continue
-            fi
-            _pass "$t backed up"
-            if bk_has_file "$entry" "data.txt"; then
-                _pass "$t contains data.txt"
             else
-                _fail "$t contains data.txt" "missing from backup ($entry)"
-            fi
-            if [ "$tag" = "backup" ]; then
-                if bk_has_file "$entry" "disk.qcow2"; then
-                    _pass "$t includes *.qcow2 (forced)"
+                if echo "$BK_OUT" | grep -qF "Read only volume. Skipping :: $src"; then
+                    _pass "$t skipped as read only"
                 else
-                    _fail "$t includes *.qcow2 (forced)" "disk.qcow2 missing from backup ($entry)"
-                fi
-            else
-                if bk_has_file "$entry" "disk.qcow2"; then
-                    _fail "$t excludes *.qcow2" "disk.qcow2 found in backup ($entry)"
-                else
-                    _pass "$t excludes *.qcow2"
+                    _fail "$t skipped as read only" "no read only log line for $src"
                 fi
             fi
+            return
+        fi
+        if [ -z "$entry" ]; then
+            _fail "$t backed up" "$src not in $BACKUP_TEST_OUT/vol.list"
+            return
+        fi
+        _pass "$t backed up"
+        if bk_has_file "$entry" "data.txt"; then
+            _pass "$t contains data.txt"
+        else
+            _fail "$t contains data.txt" "missing from backup ($entry)"
+        fi
+        if [ "$tag" = "backup" ]; then
+            if bk_has_file "$entry" "disk.qcow2"; then
+                _pass "$t includes *.qcow2 (forced)"
+            else
+                _fail "$t includes *.qcow2 (forced)" "disk.qcow2 missing from backup ($entry)"
+            fi
+        else
+            if bk_has_file "$entry" "disk.qcow2"; then
+                _fail "$t excludes *.qcow2" "disk.qcow2 found in backup ($entry)"
+            else
+                _pass "$t excludes *.qcow2"
+            fi
+        fi
+    }
+
+    for style in "${BK_STYLES[@]}"; do
+        for tag in "${BK_TAGS[@]}"; do
+            bk_check "backup ($style quotes, tag: $tag)" \
+                "$BACKUP_TEST_DIR/${style}_${tag}" "$tag"
         done
     done
+    for c in "${BK_EXTRA[@]}"; do
+        name=${c%% *}
+        bk_check "backup ($name, tag: ${c##* })" "$BACKUP_TEST_DIR/$name" "${c##* }"
+    done
+
+    # Every bind mount in the compose file matched the compose config output.
+    if [ $BK_EC -eq 0 ]; then
+        if echo "$BK_OUT" | grep -qF "no match in compose config"; then
+            _fail "backup matched every volume" \
+                "$(echo "$BK_OUT" | grep -F "no match in compose config" | head -3)"
+        else
+            _pass "backup matched every volume"
+        fi
+    else
+        _skip "backup matched every volume" "backup did not run"
+    fi
 fi
 
 # ---------------------------------------------------------------------------
