@@ -324,15 +324,22 @@ for service in "${services[@]}"; do
   for vol in "${ymlVolsSvc[@]}"; do
     if [ -n "${vol}" ]; then
       vol2="${vol#*:}"
-      vol2a="$(extractContPath "${vol}")"
+      # docker compose config drops trailing slashes from the target,
+      # so normalize both sides before comparing
+      vol2a="$(normalize_path "$(extractContPath "${vol}")")"
+      matched=0
       for confvol in "${confVolsSvc[@]}"; do
         confvol1="${confvol%%:*}"
-        confvol2="${confvol#*:}"
+        confvol2="$(normalize_path "${confvol#*:}")"
         if [ "${confvol2}" = "${vol2a}" ]; then
           serviceVolsMap+=("${confvol1}:${vol2}")
+          matched=1
           break
         fi
       done
+      if [ ${matched} -eq 0 ]; then
+        _log "WARNING :: no match in compose config for volume '${vol}' (service ${service}). It will not be backed up."
+      fi
     fi
   done
 
