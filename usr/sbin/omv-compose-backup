@@ -319,6 +319,11 @@ IFS=$'\n'
 # build list of all container host and container paths with comments
 for service in "${services[@]}"; do
   ymlVolsSvc=($(${yq} ".services.${service}.volumes[]? | select(tag == \"!!str\") | . + ((line_comment | select(. != \"\") | \" #\" + .) // \"\")" "${yml}" 2>/dev/null))
+  # long syntax volumes (type/source/target map) are turned into the same
+  # "<source>:<target>[:ro] #<comment>" form as short syntax entries. The
+  # source part is a placeholder; the host path comes from the config output.
+  # Comments on any line of the entry count. tmpfs mounts have no host path.
+  ymlVolsSvc+=($(${yq} ".services.${service}.volumes[]? | select(tag == \"!!map\" and .type != \"tmpfs\") | \"long:\" + .target + (.read_only == true | tostring | sub(\"true\", \":ro\") | sub(\"false\", \"\")) + ([.. | line_comment] | join(\" \") | sub(\"^\\\\s+\", \"\") | sub(\"\\\\s+\$\", \"\") | sub(\"^(.+)\$\", \" #\${1}\"))" "${yml}" 2>/dev/null))
   confVolsSvc=($(${yq} eval ".services.${service}.volumes[]? | .source + \":\" + .target" "${confout}" 2>/dev/null))
 
   for vol in "${ymlVolsSvc[@]}"; do
