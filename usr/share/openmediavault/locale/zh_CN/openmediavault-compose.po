@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 13:47+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Guoyuan Miao, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -1436,6 +1436,12 @@ msgstr "此路径必须是绝对路径。"
 msgid "The path must not contain '..' components."
 msgstr "此路径不可包含 ‘..’ 部分。"
 
+msgid "The postbackup script does not exist!"
+msgstr ""
+
+msgid "The prebackup script does not exist!"
+msgstr ""
+
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
@@ -1595,6 +1601,9 @@ msgstr "使用“local”磁盘时，挂载远程共享，而不是使用本地�
 msgid "Yearly"
 msgstr "每年"
 
+msgid "You must select at least one action type!"
+msgstr ""
+
 msgid "and not running"
 msgstr "未运行"
 
@@ -1745,6 +1754,9 @@ msgstr "日志"
 msgid "n/a"
 msgstr "n/a"
 
+msgid "not installed"
+msgstr ""
+
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
 
@@ -1766,6 +1778,9 @@ msgstr "源密钥"
 msgid "restart"
 msgstr "重启"
 
+msgid "running"
+msgstr ""
+
 msgid "show file changes"
 msgstr "显示文件变更"
 
@@ -1774,6 +1789,12 @@ msgstr "显示 global.env 变更"
 
 msgid "stop"
 msgstr "停止"
+
+msgid "stopped"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
 
 msgid "up"
 msgstr "上线"

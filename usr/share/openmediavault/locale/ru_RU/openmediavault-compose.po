@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:25+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
@@ -1528,6 +1528,12 @@ msgstr "Путь должен быть абсолютным."
 msgid "The path must not contain '..' components."
 msgstr "Путь не должен содержать компонентов '..'."
 
+msgid "The postbackup script does not exist!"
+msgstr ""
+
+msgid "The prebackup script does not exist!"
+msgstr ""
+
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
@@ -1721,6 +1727,9 @@ msgstr ""
 msgid "Yearly"
 msgstr "Ежегодно"
 
+msgid "You must select at least one action type!"
+msgstr ""
+
 msgid "and not running"
 msgstr "и не запущен"
 
@@ -1871,6 +1880,9 @@ msgstr "logs"
 msgid "n/a"
 msgstr "н/д"
 
+msgid "not installed"
+msgstr ""
+
 msgid "omv-extras wiki"
 msgstr "Вики omv-extras"
 
@@ -1892,6 +1904,9 @@ msgstr "repokey"
 msgid "restart"
 msgstr "restart"
 
+msgid "running"
+msgstr ""
+
 msgid "show file changes"
 msgstr "показать изменения файлов"
 
@@ -1900,6 +1915,12 @@ msgstr "показать изменения global.env"
 
 msgid "stop"
 msgstr "stop"
+
+msgid "stopped"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
 
 msgid "up"
 msgstr "up"

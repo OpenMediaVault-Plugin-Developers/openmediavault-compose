@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 14:25+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/nl/)\n"
@@ -1307,7 +1307,7 @@ msgstr ""
 " het opslaan van bestand"
 
 msgid "Running For"
-msgstr "Uitvoeren voor"
+msgstr "In uitvoering voor"
 
 msgid "Saturday"
 msgstr "Zaterdag"
@@ -1542,6 +1542,12 @@ msgstr "Het pad moet absoluut zijn."
 msgid "The path must not contain '..' components."
 msgstr "Het pad mag geen '..'-componenten bevatten."
 
+msgid "The postbackup script does not exist!"
+msgstr "Het postbackup-script bestaat niet!"
+
+msgid "The prebackup script does not exist!"
+msgstr "Het prebackup-script bestaat niet!"
+
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
@@ -1742,11 +1748,14 @@ msgstr ""
 msgid "Yearly"
 msgstr "Jaarlijks"
 
+msgid "You must select at least one action type!"
+msgstr "U moet ten minste één actietype selecteren!"
+
 msgid "and not running"
-msgstr "and not running"
+msgstr "en niet in uitvoering"
 
 msgid "and running"
-msgstr "and running"
+msgstr "en in uitvoering"
 
 msgid "check"
 msgstr "check"
@@ -1892,6 +1901,9 @@ msgstr "logboeken"
 msgid "n/a"
 msgstr "n.v.t."
 
+msgid "not installed"
+msgstr "niet geïnstalleerd"
+
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
 
@@ -1911,7 +1923,10 @@ msgid "repokey"
 msgstr "repokey"
 
 msgid "restart"
-msgstr "restart"
+msgstr "opnieuw starten"
+
+msgid "running"
+msgstr "in uitvoering"
 
 msgid "show file changes"
 msgstr "bestandswijzigingen weergeven"
@@ -1920,7 +1935,13 @@ msgid "show global.env changes"
 msgstr "wijzigingen in global.env weergeven"
 
 msgid "stop"
-msgstr "stop"
+msgstr "stoppen"
+
+msgid "stopped"
+msgstr "gestopt"
+
+msgid "unknown"
+msgstr "onbekend"
 
 msgid "up"
 msgstr "up"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 13:47+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Jonatan Nyberg, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/sv/)\n"
@@ -1518,6 +1518,12 @@ msgstr "Sökvägen måste vara absolut."
 msgid "The path must not contain '..' components."
 msgstr "Sökvägen får inte innehålla komponenten ”..”."
 
+msgid "The postbackup script does not exist!"
+msgstr ""
+
+msgid "The prebackup script does not exist!"
+msgstr ""
+
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
@@ -1708,6 +1714,9 @@ msgstr ""
 msgid "Yearly"
 msgstr "Årlig"
 
+msgid "You must select at least one action type!"
+msgstr ""
+
 msgid "and not running"
 msgstr "och körs inte"
 
@@ -1858,6 +1867,9 @@ msgstr "loggar"
 msgid "n/a"
 msgstr "Ej tillgängligt"
 
+msgid "not installed"
+msgstr ""
+
 msgid "omv-extras wiki"
 msgstr "omv-extras-wiki"
 
@@ -1879,6 +1891,9 @@ msgstr "förrådsnyckel"
 msgid "restart"
 msgstr "starta om"
 
+msgid "running"
+msgstr ""
+
 msgid "show file changes"
 msgstr "visa filändringar"
 
@@ -1887,6 +1902,12 @@ msgstr "visa ändringar i global.env"
 
 msgid "stop"
 msgstr "stoppa"
+
+msgid "stopped"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
 
 msgid "up"
 msgstr "startad"
