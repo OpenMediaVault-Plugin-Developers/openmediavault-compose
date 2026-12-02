@@ -3608,13 +3608,13 @@ else
             # Not being in vol.list alone would also pass if the volume
             # was never parsed, so check it was skipped for its tag.
             if [ "$tag" = "skip" ]; then
-                if echo "$BK_OUT" | grep -qF "Skipping for SKIP_BACKUP comment :: $src"; then
+                if grep -qF "Skipping for SKIP_BACKUP comment :: $src" <<<"$BK_OUT"; then
                     _pass "$t skipped for SKIP_BACKUP comment"
                 else
                     _fail "$t skipped for SKIP_BACKUP comment" "no SKIP_BACKUP log line for $src"
                 fi
             else
-                if echo "$BK_OUT" | grep -qF "Read only volume. Skipping :: $src"; then
+                if grep -qF "Read only volume. Skipping :: $src" <<<"$BK_OUT"; then
                     _pass "$t skipped as read only"
                 else
                     _fail "$t skipped as read only" "no read only log line for $src"
@@ -3660,7 +3660,7 @@ else
 
     # Every bind mount in the compose file matched the compose config output.
     if [ $BK_EC -eq 0 ]; then
-        if echo "$BK_OUT" | grep -qF "no match in compose config"; then
+        if grep -qF "no match in compose config" <<<"$BK_OUT"; then
             _fail "backup matched every volume" \
                 "$(echo "$BK_OUT" | grep -F "no match in compose config" | head -3)"
         else
