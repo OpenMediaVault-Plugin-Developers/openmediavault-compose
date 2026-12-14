@@ -15,13 +15,20 @@
 # You should have received a copy of the GNU General Public License
 # along with this program. If not, see <http://www.gnu.org/licenses/>.
 
+{# Build the shared folder name => path map without omv_conf.get_sharedfolder_path,
+   which raises if a shared folder references a mount point that no longer exists.
+   Such orphaned shared folders are skipped instead of failing the whole deploy. #}
+{% set mntmap = {} %}
+{% for mp in salt['omv_conf.get']('conf.system.filesystem.mountpoint') %}
+  {% do mntmap.update({mp.uuid: mp.dir}) %}
+{% endfor %}
 {% set sf_list = salt['omv_conf.get']('conf.system.sharedfolder') %}
 {% set sfmap = {} %}
 {% for sf in sf_list %}
-  {% set name = sf.name %}
-  {% set uuid = sf.uuid %}
-  {% set path = salt['omv_conf.get_sharedfolder_path'](uuid).rstrip('/') %}
-  {% do sfmap.update({name: path}) %}
+  {% if sf.mntentref in mntmap %}
+    {% set path = salt['file.normpath'](mntmap[sf.mntentref].rstrip('/') ~ '/' ~ sf.reldirpath.lstrip('/')).rstrip('/') %}
+    {% do sfmap.update({sf.name: path}) %}
+  {% endif %}
 {% endfor %}
 
 {%- set uidmap = {} -%}
