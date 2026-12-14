@@ -22,6 +22,7 @@ data:
     columns:
       - name: _("ID")
         prop: id
+        cellTemplateName: html
         flexGrow: 2
         sortable: true
         hidden: true

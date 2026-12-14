@@ -21,6 +21,7 @@ data:
     columns:
       - name: _("ID")
         prop: id
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
         hidden: true
@@ -30,6 +31,7 @@ data:
         sortable: true
       - name: _("Image")
         prop: image
+        cellTemplateName: html
         flexGrow: 2
         sortable: true
       - name: _("State")
@@ -52,14 +54,17 @@ data:
         hidden: true
       - name: _("Terminal Link")
         prop: execurl
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Ports")
         prop: ports
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Mounts")
         prop: mounts
+        cellTemplateName: html
         flexGrow: 2
         sortable: true
       - name: _("Command")

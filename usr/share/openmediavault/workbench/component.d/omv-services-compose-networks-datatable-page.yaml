@@ -37,10 +37,12 @@ data:
         sortable: true
       - name: _("Subnet")
         prop: subnet
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Gateway")
         prop: gateway
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Containers")

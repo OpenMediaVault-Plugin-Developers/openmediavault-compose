@@ -25,6 +25,7 @@ data:
         sortable: true
       - name: _("Image")
         prop: image
+        cellTemplateName: html
         flexGrow: 2
         sortable: true
       - name: _("Project")
@@ -45,10 +46,12 @@ data:
         sortable: true
       - name: _("Terminal Link")
         prop: execurl
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Ports")
         prop: ports
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Created")

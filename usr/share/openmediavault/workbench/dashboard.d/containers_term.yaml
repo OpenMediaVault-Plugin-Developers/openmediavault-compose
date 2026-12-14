@@ -19,7 +19,7 @@ data:
       prop: term
       sortable: true
       flexGrow: 1
-      cellTemplateName: htmlContent
+      cellTemplateName: html
     store:
       proxy:
         service: Compose

@@ -42,11 +42,13 @@ data:
         hidden: true
       - name: _("Service Name")
         prop: svcname
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
         hidden: true
       - name: _("Image")
         prop: image
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
         hidden: true
@@ -72,6 +74,7 @@ data:
               class: omv-background-color-pair-blue
       - name: _("Uptime")
         prop: uptime
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
         hidden: true
@@ -89,6 +92,7 @@ data:
         cellTemplateName: checkIcon
       - name: _("Ports")
         prop: ports
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
     actions:

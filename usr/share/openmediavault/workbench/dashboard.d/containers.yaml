@@ -17,6 +17,7 @@ data:
       sortable: true
     - name: _("Image")
       prop: image
+      cellTemplateName: html
       sortable: true
       flexGrow: 2
     - name: _("Status")
