@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Valentin Korenjak <valentin@korenjak.si>, 2025
+# Valentin Korenjak <valentin@korenjak.si>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-14 17:24+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
-"Last-Translator: Valentin Korenjak <valentin@korenjak.si>, 2025\n"
+"Last-Translator: Valentin Korenjak <valentin@korenjak.si>, 2026\n"
 "Language-Team: Slovenian (Slovenia) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/sl_SI/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,18 +22,20 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
 
 msgid "'%s' already exists and is not a directory."
-msgstr ""
+msgstr "'%s' že obstaja in ni mapa."
 
 msgid "API Key"
-msgstr ""
+msgstr "API ključ"
 
 msgid ""
 "Absolute host path to create.<br/>e.g. /srv/dev-disk-by-uuid-"
 "xxxx/appdata/plex/config"
 msgstr ""
+"Absolutna pot za kreiranje mape na strežniku.<br/>, npr. /srv/dev-disk-by-"
+"uuid-xxxx/appdata/jellyfin/config"
 
 msgid "Absolute path"
-msgstr ""
+msgstr "Absolutna pot"
 
 msgid "Action"
 msgstr "Akcija"
@@ -45,7 +47,7 @@ msgid "Add"
 msgstr "Dodaj"
 
 msgid "Add example compose file"
-msgstr "Dodaj primer datoteke Compose"
+msgstr "Dodaj primer compose datoteke"
 
 msgid "Add from Example"
 msgstr "Dodaj na osnovi primera"
@@ -57,12 +59,14 @@ msgid "Add..."
 msgstr "Dodaj ..."
 
 msgid "Adding an example compose file ..."
-msgstr "Dodajanje primera datoteke Compose ..."
+msgstr "Dodajanje primera compose datoteke ..."
 
 msgid ""
 "Additional --opt entries as key=value. Comma separate multiple "
 "entries.<br/>e.g. size=20g,uid=1000"
 msgstr ""
+"Dodatni vnosi z opcijo --opt v obliki ključ=vrednost. Več vnosov ločite z "
+"vejico. <br/> npr. size=20g,uid=1000"
 
 msgid "Administrator - read/write, Users - no access, Others - no access"
 msgstr ""
@@ -90,30 +94,35 @@ msgstr ""
 "branje"
 
 msgid "Advanced (driver options & labels)"
-msgstr ""
+msgstr "Napredno (možnosti gonilnika in oznake)"
 
 msgid "Advanced (manual IP configuration)"
-msgstr ""
+msgstr "Napredno (ročno nastavljanje IP-naslova)"
 
 msgid "Always attempt to pull a newer version of the image"
-msgstr ""
+msgstr "Vedno poskusite prenesti novejšo različico slike"
 
 msgid ""
 "An email message with the command output (if any produced) is send to the "
 "user who performs the job."
 msgstr ""
+"Uporabniku, ki izvaja nalogo, se pošlje e-poštno sporočilo z izpisom ukaza "
+"(če je bil ta ustvarjen)."
 
 msgid "Apply ownership and permissions recursively"
-msgstr ""
+msgstr "Rekurzivno dodeli lastništvo in dovoljenja"
 
 msgid ""
 "Apply the owner, group and permissions to all existing contents as well, not"
 " just the directory itself. Use with care on directories that already hold "
 "data."
 msgstr ""
+"Lastnika, skupino in dovoljenja uporabite tudi za vso obstoječo vsebino, ne "
+"le za sam imenik. Pri imenikih, ki že vsebujejo podatke, to uporabljajte "
+"previdno."
 
 msgid "April"
-msgstr ""
+msgstr "april"
 
 msgid ""
 "Are you sure you want to create a new git repo?  This will erase all "
@@ -148,15 +157,17 @@ msgid ""
 "Assign an IPv6 subnet to this network (dual-stack). Requires IPv6 to be "
 "enabled in the Docker daemon."
 msgstr ""
+"Temu omrežju dodelite podomrežje IPv6 (dual-stack). Za to je potrebno, da je"
+" v Dockerjevem demonu omogočen protokol IPv6."
 
 msgid "At reboot"
-msgstr ""
+msgstr "Ob ponovnem zagonu"
 
 msgid "August"
-msgstr ""
+msgstr "avgust"
 
 msgid "Authentication — fill in one of the two options below"
-msgstr ""
+msgstr "Preverjanje pristnosti — izberite eno od dveh spodnjih možnosti"
 
 msgid "Autocompose"
 msgstr "Autocompose"
@@ -168,28 +179,28 @@ msgid "Available"
 msgstr "Na voljo"
 
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
 msgid "Backup"
 msgstr "Varnostna kopija"
 
 msgid "Backup Time"
-msgstr ""
+msgstr "Čas varnostnega kopiranja"
 
 msgid "Backup container data."
-msgstr ""
+msgstr "Varnostno kopiranje podatkov v kontejnerju."
 
 msgid "Backup shared folder must be different than docker shared folder"
-msgstr ""
+msgstr "Mapa varnostna kopija se mora razlikovati od Docker mape"
 
 msgid "Backup shared folder must be different than podman shared folder"
-msgstr ""
+msgstr "Mapa varnostna kopija se mora razlikovati od Podman mape"
 
 msgid "Backup storage"
-msgstr ""
+msgstr "Prostor za varnostne kopije"
 
 msgid "Base URL of your Portainer instance, e.g. https://192.168.1.10:9443"
-msgstr ""
+msgstr "Osnovni URL vaše Portainer instance, npr. https://192.168.1.10:9443"
 
 msgid "Block In"
 msgstr "Block In"
@@ -201,13 +212,13 @@ msgid "Body"
 msgstr "Telo"
 
 msgid "Borg encryption"
-msgstr ""
+msgstr "Borg šifriranje"
 
 msgid "Borg keep"
-msgstr ""
+msgstr "Borg hramba"
 
 msgid "Borg passphrase"
-msgstr ""
+msgstr "Borg geslo"
 
 msgid "Build"
 msgstr "Zgradi"
@@ -216,10 +227,10 @@ msgid "Build ..."
 msgstr "Gradnja ..."
 
 msgid "Build without cache"
-msgstr ""
+msgstr "Zgradi brez predpomnilnika"
 
 msgid "Build without cache ..."
-msgstr ""
+msgstr "Gradnja brez predpomnilnika ..."
 
 msgid "CPU %"
 msgstr "CPE %"
@@ -231,16 +242,16 @@ msgid "Cache times for tabs"
 msgstr "Predpomnilniški časi za zavihke"
 
 msgid "Cannot tag a row that groups %d different images."
-msgstr ""
+msgstr "Vrstice, ki združuje %d različnih slik, ni mogoče označiti."
 
 msgid "Certain date"
-msgstr ""
+msgstr "Določen datum"
 
 msgid "Changes have been synced from file."
 msgstr "Spremembe so bile sinhronizirane iz datoteke."
 
 msgid "Check compose file for errors ..."
-msgstr "Preverite napake v datoteki Compose ..."
+msgstr "Preverjanje compose datoteke za napake ..."
 
 msgid ""
 "Choose which compose files to include in this job by matching the compose "
@@ -248,6 +259,11 @@ msgid ""
 "blank or use just * to include all compose files.<br/>Separate multiple "
 "patterns with commas."
 msgstr ""
+"Izberite, katere compose datoteke želite vključiti v to nalogo, tako da "
+"ujemate ime compose datoteke. <br/> Podpira nadomestne znake (*). Npr. web* "
+"ali *cloud* ali *app.<br/> Če želite vključiti vse compose datoteke, pustite"
+" polje prazno ali uporabite samo znak *. <br/> Več vzorcev ločite z "
+"vejicami."
 
 msgid "Clear cache"
 msgstr "Izbriši predpomnilnik"
@@ -259,7 +275,7 @@ msgid "Command"
 msgstr "Ukaz"
 
 msgid "Comment"
-msgstr ""
+msgstr "Komentar"
 
 msgid "Compose"
 msgstr "Compose"
@@ -268,47 +284,48 @@ msgid "Compose Backup"
 msgstr "Compose varnostna kopija"
 
 msgid "Compose Build"
-msgstr ""
+msgstr "Compose gradnja"
 
 msgid "Compose File"
-msgstr "Datoteka Compose"
+msgstr "Compose datoteka"
 
 msgid "Compose Files"
-msgstr "Datoteke Compose"
+msgstr "Compose datoteke "
 
 msgid "Compose Restore"
-msgstr "Obnovitev datoteke Compose"
+msgstr "Obnovitev compose datoteke"
 
 msgid "Compose Run"
-msgstr ""
+msgstr "Compose izvajanje"
 
 msgid "Compose Start"
-msgstr "Zaženi Compose"
+msgstr "Zaženi compose"
 
 msgid "Compose Stop"
-msgstr "Ustavi Compose"
+msgstr "Ustavi compose"
 
 msgid "Compose Update"
-msgstr "Posodobi Compose"
+msgstr "Posodobi compose"
 
 msgid "Compose file shared folder must be different than data shared folder"
 msgstr ""
-"Deljena mapa datoteke Compose se mora razlikovati od deljene mape s podatki."
+"Deljena mapa compose datoteke se mora razlikovati od deljene mape s podatki."
 
 msgid "Compose file shared folder must be different than docker shared folder"
-msgstr ""
+msgstr "Mapa za compose datoteke se mora razlikovati od Docker mape"
 
 msgid "Compose file shared folder must be different than podman shared folder"
 msgstr ""
+"Mapa za datoteke v skupni mapi mora biti drugačna od skupne podman mape"
 
 msgid "Compose file storage"
-msgstr ""
+msgstr "Shranjevanje copose datotek"
 
 msgid "Compose file to be associate imported files with"
-msgstr "Datoteka Compose, s katero boste povezali uvožene datoteke"
+msgstr "Compose datoteka, s katero se povežejo uvožene datoteke"
 
 msgid "Compose version"
-msgstr "Verzija Compose-a"
+msgstr "Compose verzija"
 
 msgid "Conf"
 msgstr "Konf."
@@ -329,21 +346,23 @@ msgid ""
 "Configure a mount type, driver options and labels. Leave disabled to create "
 "a plain named volume."
 msgstr ""
+"Nastavite vrsto priključitve, možnosti gonilnika in oznake. Če želite "
+"ustvariti preprost poimenovan nosilec, pustite to možnost onemogočeno."
 
 msgid "Connect"
-msgstr ""
+msgstr "Poveži"
 
 msgid "Connect container"
-msgstr ""
+msgstr "Poveži zabojnik"
 
 msgid "Container"
 msgstr "Zabojnik"
 
 msgid "Container Port"
-msgstr ""
+msgstr "Vrata zabojnika"
 
 msgid "Container Terminals"
-msgstr ""
+msgstr "Container terminali"
 
 msgid "Container state"
 msgstr "Stanje zabojnika"
@@ -352,16 +371,16 @@ msgid "Containers"
 msgstr "Zabojniki"
 
 msgid "Could not connect to Portainer at %s."
-msgstr ""
+msgstr "Povezava s Portainerjem na %s ni uspela."
 
 msgid "Create"
 msgstr "Ustvari"
 
 msgid "Create .env and compose.yml symlinks"
-msgstr ""
+msgstr "Ustvarite simbolične povezave za datoteki .env in compose.yml"
 
 msgid "Create bind mount path"
-msgstr ""
+msgstr "Ustvari pot za vezan priklop"
 
 msgid "Create from URL"
 msgstr "Ustvarjanje iz naslova URL"
@@ -370,13 +389,13 @@ msgid "Create from example"
 msgstr "Ustvari iz primera"
 
 msgid "Create new compose file from running container ..."
-msgstr "Ustvarjanje nove datoteke Compose iz delujočega zabojnika ..."
+msgstr "Ustvarjanje nove compose datoteke iz delujočega zabojnika ..."
 
 msgid "Create new image tag ..."
 msgstr "Ustvari novo oznako slike ..."
 
 msgid "Create symlinks"
-msgstr ""
+msgstr "Ustvari simbolične povezave"
 
 msgid "Created"
 msgstr "Ustvarjeno"
@@ -385,7 +404,7 @@ msgid "Created At"
 msgstr "Ustvarjeno"
 
 msgid "Created bind mount path."
-msgstr ""
+msgstr "Ustvarjena je bila pot za vezan priklop."
 
 msgid "Created config."
 msgstr "Ustvarjena konfiguracija."
@@ -406,43 +425,43 @@ msgid "Created scheduled job."
 msgstr "Ustvarjeno načrtovano opravilo."
 
 msgid "Created volume."
-msgstr ""
+msgstr "Ustvarjen nosilec."
 
 msgid "Current"
 msgstr "Trenutni"
 
 msgid "Current repository"
-msgstr ""
+msgstr "Trenutni repozitorij"
 
 msgid "Current tag"
-msgstr ""
+msgstr "Trenutna oznaka"
 
 msgid "Daily"
-msgstr ""
+msgstr "Dnevno"
 
 msgid "Data"
 msgstr "Podatki"
 
 msgid "Data shared folder must be different than docker shared folder"
-msgstr ""
+msgstr "Mapa za podatke se mora razlikovati od Docker mape"
 
 msgid "Data shared folder must be different than podman shared folder"
-msgstr ""
+msgstr "Mapa za podatke se mora razlikovati od podman mape"
 
 msgid "Data storage"
-msgstr ""
+msgstr "Hramba podatkov"
 
 msgid "Date & Time"
 msgstr "Datum in ura"
 
 msgid "Day of month"
-msgstr ""
+msgstr "Dan v mesecu"
 
 msgid "Day of week"
-msgstr ""
+msgstr "Dan v tednu"
 
 msgid "December"
-msgstr ""
+msgstr "december"
 
 msgid "Delete"
 msgstr "Izbriši"
@@ -451,16 +470,16 @@ msgid "Delete backup ..."
 msgstr "Izbriši varnostno kopijo ..."
 
 msgid "Delete complete."
-msgstr ""
+msgstr "Izbrisano."
 
 msgid "Deleting images ..."
-msgstr ""
+msgstr "Brisanje slik ..."
 
 msgid "Description"
 msgstr "Opis"
 
 msgid "Device"
-msgstr ""
+msgstr "Naprava"
 
 msgid "Digest"
 msgstr "Digest"
@@ -469,16 +488,16 @@ msgid "Directory does not exist!"
 msgstr "Mapa ne obstaja!"
 
 msgid "Disable if Portainer uses a self-signed certificate."
-msgstr ""
+msgstr "Onemogoči, če Portainer uporablja samopodpisano potrdilo."
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Prekini povezavo"
 
 msgid "Disconnect container"
-msgstr ""
+msgstr "Odklopi zabojnik"
 
 msgid "Displays containers with a link to cterm exec terminal in a table."
-msgstr ""
+msgstr "V tabeli prikaže zabojnike s povezavo do terminala cterm."
 
 msgid "Displays information about containers in a grid."
 msgstr "Prikaže informacije o zabojnikih v mreži."
@@ -491,18 +510,22 @@ msgid ""
 "backup runs while the containers are live (faster, no downtime), but data "
 "may be inconsistent for running services such as databases."
 msgstr ""
+"Kontejnerjev pred varnostnim kopiranjem ne ustavljajte in jih zagnajte po "
+"njem. Varnostno kopiranje poteka, medtem ko so kontejnerji aktivni (hitreje,"
+" brez izpadov), vendar lahko pride do neskladnosti podatkov pri delujočih "
+"storitvah, kot so baze podatkov."
 
 msgid "Do not use cache when building the image"
-msgstr ""
+msgstr "Pri ustvarjanju slike ne uporabljajte predpomnilnika"
 
 msgid "Docker config"
-msgstr ""
+msgstr "Nastavitve Dockerja"
 
 msgid "Docker has been restarted."
 msgstr "Docker je bil ponovno zagnan."
 
 msgid "Docker info"
-msgstr ""
+msgstr "Podatki o Dockerju"
 
 msgid "Docker is restarting ..."
 msgstr "Docker se ponovno zaganja ..."
@@ -538,7 +561,7 @@ msgid "Driver"
 msgstr "Gonilnik"
 
 msgid "Driver options"
-msgstr ""
+msgstr "Možnosti za gonilnike"
 
 msgid "Edit"
 msgstr "Uredi"
@@ -562,7 +585,7 @@ msgid "Edit scheduled job."
 msgstr "Uredite načrtovano opravilo."
 
 msgid "Email on error"
-msgstr ""
+msgstr "E-pošta ob napaki"
 
 msgid "Enable Docker repo"
 msgstr "Omogoči Docker skladišče"
@@ -571,15 +594,17 @@ msgid "Enable Docker repo ..."
 msgstr "Omogočanje Docker skladišča ..."
 
 msgid "Enable IPv6"
-msgstr ""
+msgstr "Omogoči IPv6"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Omogočeno"
 
 msgid ""
 "Encryption mode for Borg repository. Changing this requires re-initializing "
 "the repo."
 msgstr ""
+"Način šifriranja za repozitorij Borg. Za spremembo te nastavitve je potrebna"
+" ponovna inicializacija repozitorija."
 
 msgid "Env Path"
 msgstr "Pot za Env"
@@ -588,19 +613,19 @@ msgid "Environment"
 msgstr "Okolje"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Vsakih N dni v mesecu"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Vsakih N ur"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Vsakih N minut"
 
 msgid "Everyone - read/write"
 msgstr "Vsi - branje/pisanje"
 
 msgid "Example compose file has been added."
-msgstr "Dodan je bil primer datoteke Compose."
+msgstr "Dodan je bil primer compose datoteke."
 
 msgid ""
 "Exclude file or directory paths from within the backed-up volumes (passed as"
@@ -608,12 +633,16 @@ msgid ""
 "from the job - use Exclude filter above for that.<br/>e.g. *.log, tmp/*, "
 "cache/<br/>Separate multiple patterns with commas."
 msgstr ""
+"Izključite poti do datotek ali map iz varnostno kopiranih nosilcov "
+"(posredovane kot vzorci rsync/borg --exclude).<br/>To NE izključi compose "
+"datotek iz opravila - za to uporabite filter za izključitev zgoraj.<br/>npr."
+" *.log, tmp/*, cache/<br/>Več vzorcev ločite z vejicami."
 
 msgid "Exclude filter"
-msgstr ""
+msgstr "Filter za izključitev"
 
 msgid "Exclude filter (pick files)"
-msgstr ""
+msgstr "Filter za izključitev (izberi datoteke)"
 
 msgid ""
 "Exclude specific compose files from this job by matching the compose "
@@ -622,6 +651,11 @@ msgid ""
 "applied after the filter, so you can use * in Filter and exclude specific "
 "files here."
 msgstr ""
+"Iz te naloge izključite določene compose datoteke z iskanjem po imenu "
+"datoteke. <br/> Podpira nadomestne znake (*). Npr.: nextcloud ali *cloud* "
+"ali private* <br/> Več vzorcev ločite z vejicami. <br/> Izključitve se "
+"uporabijo po filtru, zato lahko v polju »Filter« uporabite znak * in tukaj "
+"izključite določene datoteke."
 
 msgid "Excludes"
 msgstr "Izključitve"
@@ -633,13 +667,13 @@ msgid "Failed"
 msgstr "Neuspešno"
 
 msgid "Failed to create directory '%s'."
-msgstr ""
+msgstr "Ustvarjanje mape »%s« ni uspelo."
 
 msgid "Failed to pull: %s"
-msgstr ""
+msgstr "Prenos ni uspel: %s"
 
 msgid "February"
-msgstr ""
+msgstr "februar"
 
 msgid "File"
 msgstr "Datoteka"
@@ -657,15 +691,19 @@ msgid "Filter"
 msgstr "Filter"
 
 msgid "Filter (pick files)"
-msgstr ""
+msgstr "Filter (izberi datoteke)"
 
 msgid "Find the next 20 free host ports at or above this number."
 msgstr ""
+"Poišči naslednjih 20 prostih vrat gostitelja, ki so enaka ali večja od te "
+"številke."
 
 msgid ""
 "Format is key=value. Comma separate multiple entries.<br/>e.g. "
 "com.example.usage=backup,com.example.owner=admin"
 msgstr ""
+"Oblika je ključ=vrednost. Več vnosov ločite z vejico. <br/> npr. "
+"com.example.usage=backup,com.example.owner=admin"
 
 msgid ""
 "Format is name=ip. Comma separate multiple entries.<br/>e.g. my-"
@@ -675,7 +713,7 @@ msgstr ""
 "router=192.168.10.5,my-nas=192.168.20.6"
 
 msgid "Friday"
-msgstr ""
+msgstr "petek"
 
 msgid "Gateway"
 msgstr "Gateway"
@@ -687,51 +725,55 @@ msgid "Global environment variables"
 msgstr "Globalne spremenljivke okolja"
 
 msgid "Group"
-msgstr ""
+msgstr "Skupina"
 
 msgid "Group of directories and files"
 msgstr "Skupina imenikov in datotek"
 
 msgid "Group to own the path. Match the container's PGID where applicable."
-msgstr ""
+msgstr "Skupina, ki bo lastnik poti. Po potrebi uskladite PGID zabojnika."
 
 msgid "Host Port"
-msgstr ""
+msgstr "Vrata gostitelja"
 
 msgid ""
 "Host interface this network is attached to. Use a VLAN sub-interface for "
 "802.1Q tagging, e.g. eth0.10"
 msgstr ""
+"Gostiteljski vmesnik, na katerega je priključeno to omrežje. Za označevanje "
+"po standardu 802.1Q uporabite podvmesnik VLAN, npr. eth0.10"
 
 msgid "Hour"
-msgstr ""
+msgstr "Ura"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Vsako uro"
 
 msgid "ID"
 msgstr "ID"
 
 msgid "IP address"
-msgstr ""
+msgstr "IP-naslov"
 
 msgid "IP range"
 msgstr "Območje IP"
 
 msgid "IPv6 gateway"
-msgstr ""
+msgstr "IPv6-prehod"
 
 msgid "IPv6 subnet"
-msgstr ""
+msgstr "Podomrežje IPv6"
 
 msgid "If checked, backup rsync command will include the verbose flag."
 msgstr ""
+"Če je ta možnost izbrana, bo ukaz rsync za varnostno kopiranje vključeval "
+"oznako za podrobno izpisovanje."
 
 msgid "Image"
 msgstr "Slika"
 
 msgid "Image ID"
-msgstr ""
+msgstr "ID slike"
 
 msgid "Images"
 msgstr "Slike"
@@ -740,30 +782,32 @@ msgid "Import"
 msgstr "Uvoz"
 
 msgid "Import Dockerfiles from folders ..."
-msgstr ""
+msgstr "Uvoz datotek Dockerfile iz map ..."
 
 msgid "Import config files from folders ..."
 msgstr "Uvoz konfiguracijskih datotek iz map ..."
 
 msgid "Import existing compose file ..."
-msgstr "Uvozite obstoječo datoteko Compose ..."
+msgstr "Uvoz obstoječe compose datoteke ..."
 
 msgid "Import existing compose folders ..."
-msgstr "Uvoz obstoječih map Compose ..."
+msgstr "Uvoz obstoječih compose map ..."
 
 msgid "Import from Portainer"
-msgstr ""
+msgstr "Uvoz iz Portainerja"
 
 msgid "Import one"
 msgstr "Uvozi eno"
 
 msgid "Import stacks from Portainer ..."
-msgstr ""
+msgstr "Uvoz skladov iz Portainerja ..."
 
 msgid ""
 "Imports all standalone compose stacks from Portainer. Stacks already present"
 " in the plugin are skipped. Swarm stacks are not imported."
 msgstr ""
+"Uvozi vse samostojne compose sklade iz Portainerja. Skladi, ki so že "
+"prisotne v vtičniku, bodo preskočeni. Skladi Swarm ne bodo uvoženi."
 
 msgid "In Use"
 msgstr "V uporabi"
@@ -778,64 +822,66 @@ msgid "Installed"
 msgstr "Nameščen"
 
 msgid "Internal network"
-msgstr ""
+msgstr "Notranje omrežje"
 
 msgid "Invalid %s name."
-msgstr ""
+msgstr "Neveljavno ime: %s"
 
 msgid "Invalid JSON response from Portainer: %s"
-msgstr ""
+msgstr "Neveljaven odgovor v formatu JSON iz Portainerja: %s"
 
 msgid "Invalid backup name!"
-msgstr ""
+msgstr "Neveljavno ime varnostne kopije!"
 
 msgid "Invalid compose file path '%s'."
-msgstr ""
+msgstr "Neveljavna pot do compose datoteke »%s«."
 
 msgid "Invalid image command '%s'."
-msgstr ""
+msgstr "Neveljaven ukaz za sliko »%s«."
 
 msgid "Is Latest"
-msgstr ""
+msgstr "Nedaven"
 
 msgid "January"
-msgstr ""
+msgstr "januar"
 
 msgid "July"
-msgstr ""
+msgstr "julij"
 
 msgid "June"
-msgstr ""
+msgstr "junij"
 
 msgid "Keep containers running across Docker daemon updates"
-msgstr ""
+msgstr "Ohrani delovanje vsebnikov med posodobitvami demona Docker"
 
 msgid "Labels"
-msgstr ""
+msgstr "Oznake"
 
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
+"Pustite prazno, če želite uporabiti lastno datoteko "
+"/etc/containers/storage.conf"
 
 msgid "Leave blank to use a custom /etc/docker/daemon.json"
 msgstr "Pustite prazno, če želite uporabiti lasten /etc/docker/daemon.json"
 
 msgid "Leave unchanged"
-msgstr ""
+msgstr "Pusti nespremenjeno"
 
 msgid "Leave unchanged ..."
-msgstr ""
+msgstr "Pusti nespremenjeno ..."
 
 msgid "Live restore"
-msgstr ""
+msgstr "Obnova v realnem času"
 
 msgid "Location of backups"
 msgstr "Lokacija varnostnih kopij"
 
 msgid "Location of compose files"
-msgstr "Lokacija datotek Compose"
+msgstr "Lokacija compose datotek"
 
 msgid "Log file max size"
-msgstr ""
+msgstr "Največja velikost dnevniške datoteke"
 
 msgid "Logged out."
 msgstr "Odjavljen."
@@ -859,15 +905,17 @@ msgid ""
 "Manually assign the subnet, gateway and IP range. Leave disabled to let "
 "Docker allocate addresses automatically."
 msgstr ""
+"Podomrežje, prehod in območje IP-naslovov dodelite ročno. Pustite možnost "
+"onemogočeno, da bo Docker naslove dodelil samodejno."
 
 msgid "March"
-msgstr ""
+msgstr "marec"
 
 msgid "Max Size"
 msgstr "Največja velikost"
 
 msgid "May"
-msgstr ""
+msgstr "maj"
 
 msgid "Mem %"
 msgstr "% pomnilnika"
@@ -882,28 +930,28 @@ msgid "Message"
 msgstr "Sporočilo"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuta"
 
 msgid "Mixed"
 msgstr "Mešan"
 
 msgid "Mode"
-msgstr ""
+msgstr "Način"
 
 msgid "Monday"
-msgstr ""
+msgstr "ponedeljek"
 
 msgid "Month"
-msgstr ""
+msgstr "Mesec"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Mesečno"
 
 msgid "Mount options"
-msgstr ""
+msgstr "Možnosti priklopa"
 
 msgid "Mount type"
-msgstr ""
+msgstr "Vrsta priklopa"
 
 msgid "Mountpoint"
 msgstr "Točka priklopa"
@@ -930,34 +978,34 @@ msgid "No Image"
 msgstr "Brez slike"
 
 msgid "No cache"
-msgstr ""
+msgstr "Brez predpomnilnika"
 
 msgid "No compose file found!"
-msgstr "Ni bila najdena nobena datoteka Compose!"
+msgstr "Ni bila najdena nobena compose datoteka!"
 
 msgid "No image specified."
-msgstr ""
+msgstr "Slika ni navedena."
 
 msgid "No name specified!"
 msgstr "Brez navedbe imena!"
 
 msgid "None"
-msgstr ""
+msgstr "Nič"
 
 msgid "None (local storage)"
-msgstr ""
+msgstr "Nič (lokalno shranjevanje)"
 
 msgid "Not installed"
 msgstr "Ni nameščeno"
 
 msgid "November"
-msgstr ""
+msgstr "november"
 
 msgid "Number of Borg backups to keep."
-msgstr ""
+msgstr "Število varnostnih kopij Borg, ki jih je treba ohraniti."
 
 msgid "October"
-msgstr ""
+msgstr "oktober"
 
 msgid ""
 "Only alphanumeric (a-zA-Z), underscore (_), dash (-), commas (,), and "
@@ -967,7 +1015,7 @@ msgstr ""
 " vejice (,) in zvezdice (*)!"
 
 msgid "Only send an email if the job exits with an error."
-msgstr ""
+msgstr "E-pošto pošljite le, če se naloga zaključi z napako."
 
 msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
@@ -975,21 +1023,28 @@ msgid ""
 "folder path."
 msgstr ""
 "Neobvezno - Lokacija trajnih podatkov zabojnika<br/>Za zamenjavo "
-"CHANGE_TO_COMPOSE_DATA_PATH v datotekah Compose in env s to skupno potjo do "
-"mape."
+"CHANGE_TO_COMPOSE_DATA_PATH v compose datotekah in env datotekah s to skupno"
+" potjo do deljene mape."
 
 msgid "Optional. Assign a static IP from the network subnet, e.g. 172.20.0.10"
 msgstr ""
+"Neobvezno. Dodelite statični IP-naslov iz omrežnega podomrežja, npr. "
+"172.20.0.10"
 
 msgid ""
 "Optionally pick specific compose files from the list. Your selection is "
 "merged with the Filter patterns above (combined and de-duplicated)."
 msgstr ""
+"Po želji izberite posamezne compose datoteke s seznama. Vaša izbira se "
+"združi z zgornjimi filtri (združena in brez podvajanja)."
 
 msgid ""
 "Optionally pick specific compose files to exclude. Your selection is merged "
 "with the Exclude filter patterns above (combined and de-duplicated)."
 msgstr ""
+"Po želji izberite določene compose datoteke, ki jih želite izključiti. Vaša "
+"izbira se združi z zgornjimi vzorci filtra za izključitev (združena in brez "
+"podvajanja)."
 
 msgid "Override"
 msgstr "Nadomeščanje"
@@ -1007,22 +1062,26 @@ msgid "Overrides"
 msgstr "Nadomeščanja"
 
 msgid "Owner"
-msgstr ""
+msgstr "Lastnik"
 
 msgid "Owner - read/write, Group - no access, Others - no access"
 msgstr ""
+"Lastnik – branje/pisanje, Skupina – brez dostopa, Ostali – brez dostopa"
 
 msgid "Owner - read/write, Group - read-only, Others - no access"
 msgstr ""
+"Lastnik – branje/pisanje, Skupina – samo branje, Ostali – brez dostopa"
 
 msgid "Owner - read/write, Group - read-only, Others - read-only"
-msgstr ""
+msgstr "Lastnik – branje/pisanje, Skupina – samo branje, Ostali – samo branje"
 
 msgid "Owner - read/write, Group - read/write, Others - no access"
 msgstr ""
+"Lastnik – branje/pisanje, Skupina – branje/pisanje, Ostali – brez dostopa"
 
 msgid "Owner - read/write, Group - read/write, Others - read-only"
 msgstr ""
+"Lastnik – branje/pisanje, Skupina – branje/pisanje, Ostali – samo za branje"
 
 msgid "Owner of directories and files"
 msgstr "Lastnik map in datotek"
@@ -1031,7 +1090,7 @@ msgid "PIDs"
 msgstr "PID-i"
 
 msgid "Parent"
-msgstr ""
+msgstr "Starš"
 
 msgid "Parent network"
 msgstr "Starševsko omrežje"
@@ -1041,39 +1100,42 @@ msgid ""
 "addr=192.168.1.10,rw,nfsvers=4<br/>CIFS e.g. "
 "username=user,password=secret,vers=3.0"
 msgstr ""
+"Nastavi se kot opcija gonilnika »o«. <br/>NFS, npr. "
+"addr=192.168.1.10,rw,nfsvers=4<br/> CIFS, npr. "
+"username=user,password=secret,vers=3.0"
 
 msgid "Passphrase for Borg encryption."
-msgstr ""
+msgstr "Geslo za šifriranje Borg."
 
 msgid "Password"
-msgstr ""
+msgstr "Geslo"
 
 msgid "Path"
 msgstr "Pot"
 
 msgid "Path source"
-msgstr ""
+msgstr "Pot vira"
 
 msgid "Path to script that will be executed after backup"
-msgstr ""
+msgstr "Pot do skripta, ki se bo izvedel po varnostnem kopiranju"
 
 msgid "Path to script that will be executed before backup"
-msgstr ""
+msgstr "Pot do skripta, ki se bo izvedel pred varnostnim kopiranjem"
 
 msgid "Permissions"
-msgstr ""
+msgstr "Dovoljenja"
 
 msgid "Permissions must be an octal value, e.g. 755."
-msgstr ""
+msgstr "Dovoljenja morajo biti izražena v osmiškem formatu, npr. 755."
 
 msgid "Permissions of directories and files"
 msgstr "Dovoljenja za mape in datoteke"
 
 msgid "Please provide an absolute path."
-msgstr ""
+msgstr "Vnesite absolutno pot."
 
 msgid "Please select a shared folder."
-msgstr ""
+msgstr "Izberite deljeno mapo."
 
 msgid "Please set shared folder for backups."
 msgstr "Nastavite deljeno mapo za varnostne kopije."
@@ -1085,71 +1147,77 @@ msgid "Please set shared folder for file storage."
 msgstr "Nastavite deljeno mapo za shranjevanje datotek."
 
 msgid "Podman storage"
-msgstr ""
+msgstr "Podman shramba"
 
 msgid "Portainer API request failed: %s"
-msgstr ""
+msgstr "Portainer API zahteva ni uspela: %s"
 
 msgid "Portainer URL"
-msgstr ""
+msgstr "Portainer URL"
 
 msgid "Portainer authentication failed. Check your credentials."
 msgstr ""
+"Preverjanje pristnosti za Portainer prijavo ni uspelo. Preverite svoje "
+"prijavne podatke."
 
 msgid "Ports"
 msgstr "Vrata"
 
 msgid "Post-backup script"
-msgstr ""
+msgstr "Skript po izdelavi varnostne kopije"
 
 msgid "Pre-backup script"
-msgstr ""
+msgstr "Skript za pripravo na varnostno kopiranje"
 
 msgid "Preview"
-msgstr ""
+msgstr "Predogled"
 
 msgid "Preview Import"
-msgstr ""
+msgstr "Predogled uvoza"
 
 msgid "Preview import ..."
-msgstr ""
+msgstr "Predogled uvoza ..."
 
 msgid "Preview import from folder ..."
-msgstr ""
+msgstr "Predogled uvoza iz mape ..."
 
 msgid "Project"
 msgstr "Projekt"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Provide either an API key or a username and password."
-msgstr ""
+msgstr "Vnesite API-ključ ali uporabniško ime in geslo."
 
 msgid "Prune"
 msgstr "Počisti"
 
 msgid "Prune Images"
-msgstr ""
+msgstr "Počisti slike"
 
 msgid "Prune Images - all dangling"
-msgstr ""
+msgstr "Počisti slike - vse osirotele"
 
 msgid ""
 "Prune all dangling images.<br/>Does not use filter. Will run docker image "
 "prune -f"
 msgstr ""
+"Izbriši vse osirotele slike.<br/> Ne uporablja filtra. Izvede se ukaz "
+"`docker image prune -f`"
 
 msgid "Prune builder cache"
-msgstr ""
+msgstr "Izbriši predpomnilnik gradnje"
 
 msgid ""
 "Prune the Docker build cache after building. Runs docker builder prune -f. "
 "Applies system-wide, not filtered by compose file."
 msgstr ""
+"Po sestavljanju počisti predpomnilnik Dockerja. Izvede ukaz `docker builder "
+"prune -f`. Velja za celoten sistem, ne glede na compose datoteko."
 
 msgid "Pull"
-msgstr ""
+msgstr "Prenesi"
 
 msgid "Pull and Build"
 msgstr "Prenesi in zgradi"
@@ -1158,7 +1226,7 @@ msgid "Pull and Build ..."
 msgstr "Prenos in gradnja ..."
 
 msgid "Pull image with tag ..."
-msgstr ""
+msgstr "Prenesi sliko z oznako ..."
 
 msgid "Push"
 msgstr "Potisni"
@@ -1170,9 +1238,11 @@ msgid ""
 "Recommended. Generate one in Portainer under Account Settings → Access "
 "tokens."
 msgstr ""
+"Priporočljivo. Ustvarite ga v Portainerju v meniju Nastavitve računa → "
+"Dostopni žetoni."
 
 msgid "Refusing to operate on the protected system path '%s'."
-msgstr ""
+msgstr "Operacija na zaščiteni sistemski poti '%s'."
 
 msgid "Reinstall Docker"
 msgstr "Ponovno namesti Docker"
@@ -1181,7 +1251,7 @@ msgid "Reinstall Docker ..."
 msgstr "Ponovno nameščanje Docker-ja ..."
 
 msgid "Relative path"
-msgstr ""
+msgstr "Relativna pot"
 
 msgid "Repo"
 msgstr "Skladišče"
@@ -1211,36 +1281,42 @@ msgid ""
 "Restrict external access. Containers can talk to each other, but the network"
 " is not reachable from outside the host."
 msgstr ""
+"Omejite zunanji dostop. Kontejnerji lahko komunicirajo med seboj, vendar "
+"omrežje ni dostopno zunaj gostitelja."
 
 msgid "Run"
 msgstr "Zaženi"
 
 msgid "Run config"
-msgstr ""
+msgstr "Zaženi konfiguracijo"
 
 msgid "Run docker compose build"
-msgstr ""
+msgstr "Zaženi docker compose build"
 
 msgid ""
 "Run docker compose config to automatically check syntax when saving file"
 msgstr ""
+"Ob shranjevanju datoteke samodejno preveri skladnjo z ukazom docker compose "
+"config"
 
 msgid "Running For"
 msgstr "Izvajan se od"
 
 msgid "Saturday"
-msgstr ""
+msgstr "sobota"
 
 msgid ""
 "Scan a folder recursively for compose files and preview what would be "
 "imported, without making any changes."
 msgstr ""
+"Rekurzivno pregleda mapo za compose datoteke in prikaže predogled uvoza, "
+"brez kakršnihkoli sprememb."
 
 msgid "Schedule"
 msgstr "Urnik"
 
 msgid "Scheduling"
-msgstr ""
+msgstr "Načrtovanje"
 
 msgid "Script"
 msgstr "Skripta"
@@ -1255,12 +1331,15 @@ msgid "Scripts"
 msgstr "Skripte"
 
 msgid "Search"
-msgstr ""
+msgstr "Iskanje"
 
 msgid ""
 "Seconds to wait before starting Docker/Podman on boot. Use this if "
 "containers fail to start because storage is not ready in time."
 msgstr ""
+"Število sekund, ki jih je treba počakati pred zagonom Dockerja/Podmana ob "
+"zagonu sistema. To nastavitev uporabite, če se kontejnerji ne zaženejo, ker "
+"shranjevalni prostor ni pravočasno pripravljen."
 
 msgid "Select a group ..."
 msgstr "Izbira skupine ..."
@@ -1269,26 +1348,30 @@ msgid ""
 "Select a shared folder to set the Docker storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
+"Izberite deljeno mapo, da nastavite pot do shranjevalnega prostora za "
+"Docker. Odkljukajte to polje, če želite pot vnesti ročno."
 
 msgid ""
 "Select a shared folder to set the Podman storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
+"Izberite deljeno mapo, da nastavite pot do shranjevalnega prostora za "
+"Podman. Odkljukajte to polje, če želite pot vnesti ročno."
 
 msgid "Select a user ..."
 msgstr "Izbira uporabnika ..."
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Pošlji izpis ukaza po e-pošti"
 
 msgid "Send email"
-msgstr ""
+msgstr "Pošlji e-pošto"
 
 msgid "Send email on error only"
-msgstr ""
+msgstr "E-pošto pošlji le ob napaki"
 
 msgid "September"
-msgstr ""
+msgstr "september"
 
 msgid "Service"
 msgstr "Storitev"
@@ -1306,7 +1389,7 @@ msgid "Shared folder"
 msgstr "Deljena mapa"
 
 msgid "Shared folder + relative path"
-msgstr ""
+msgstr "Deljena mapa + relativna pot"
 
 msgid "Show all file changes ..."
 msgstr "Prikaz vseh sprememb datotek ..."
@@ -1333,22 +1416,22 @@ msgid "Size"
 msgstr "Velikost"
 
 msgid "Skip container stop/start"
-msgstr ""
+msgstr "Preskoči zaustavitev/zagon kontejnerja"
 
 msgid "Source and target image are required."
-msgstr ""
+msgstr "Izhodiščna in ciljna slika sta obvezni."
 
 msgid "Start"
-msgstr ""
+msgstr "Zaženi"
 
 msgid "Start all compose files"
-msgstr ""
+msgstr "Zaženi vse compose datoteke"
 
 msgid "Start delay"
-msgstr ""
+msgstr "Zamik pri zagonu"
 
 msgid "Starting port"
-msgstr ""
+msgstr "Začetna vrata"
 
 msgid "State"
 msgstr "Stanje"
@@ -1360,10 +1443,10 @@ msgid "Status"
 msgstr "Status"
 
 msgid "Stop"
-msgstr ""
+msgstr "Ustavi"
 
 msgid "Stop all compose files"
-msgstr ""
+msgstr "Ustavi vse compose datoteke"
 
 msgid "Stopped"
 msgstr "Ustavljen"
@@ -1372,21 +1455,23 @@ msgid ""
 "Subdirectory created under the shared folder. Leave empty to use the shared "
 "folder root.<br/>e.g. plex/config"
 msgstr ""
+"Podmapo, ustvarjeno v skupni mapi. Če želite uporabiti korensko mapo skupne "
+"mape, to polje pustite prazno.<br/>npr. plex/config"
 
 msgid "Subnet"
 msgstr "Podmreža"
 
 msgid "Suggest free host ports ..."
-msgstr ""
+msgstr "Predlaganje prostih vrat na strežniku ..."
 
 msgid "Suggest free ports"
-msgstr ""
+msgstr "Predlagaj prosta vrata"
 
 msgid "Suggested free host ports ..."
-msgstr ""
+msgstr "Predlagana prosta vrata na strežniku ..."
 
 msgid "Sunday"
-msgstr ""
+msgstr "nedelja"
 
 msgid "Sync changes from file"
 msgstr "Sinhroniziraj spremembe iz datoteke"
@@ -1402,21 +1487,22 @@ msgstr "Oznaka"
 
 msgid "Tag to pull, e.g. latest, stable or 1.2.3"
 msgstr ""
+"Oznaka slike, ki jo želite prenesti, npr. »latest«, »stable« ali »1.2.3«"
 
 msgid "Tags"
 msgstr "Oznake"
 
 msgid "Target repo"
-msgstr ""
+msgstr "Ciljni repozitorij"
 
 msgid "Target repository"
-msgstr ""
+msgstr "Ciljni repozitorij"
 
 msgid "Target tag"
-msgstr ""
+msgstr "Ciljna oznaka"
 
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 msgid "Terminal Link"
 msgstr "Povezava za Terminal"
@@ -1425,64 +1511,82 @@ msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
 msgstr ""
+"Absolutna pot do izbrane deljene mape bo ob shranjevanju uporabljena kot pot"
+" do mesta shranjevanja za Docker."
 
 msgid ""
 "The absolute path of the selected shared folder will be used as the Podman "
 "storage path when saved."
 msgstr ""
+"Absolutna pot do izbrane deljene mape bo ob shranjevanju uporabljena kot pot"
+" do mesta shranjevanja za Podman."
 
 msgid "The config file will be created in this compose file's directory."
-msgstr "Konfiguracijska datoteka bo ustvarjena v imeniku datoteke Compose."
+msgstr "Konfiguracijska datoteka bo ustvarjena v imeniku compose datoteke."
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "Polje lahko vsebuje samo * ali seznam vrednosti, ločenih z vejico."
 
 msgid "The path must be absolute."
-msgstr ""
+msgstr "Pot mora biti absolutna."
 
 msgid "The path must not contain '..' components."
-msgstr ""
+msgstr "Pot ne sme vsebovati elementov »..«."
 
 msgid "The postbackup script does not exist!"
-msgstr ""
+msgstr "Skript za obnovo po varnostnem kopiranju ne obstaja!"
 
 msgid "The prebackup script does not exist!"
-msgstr ""
+msgstr "Skript za pripravo na varnostno kopiranje ne obstaja!"
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ne podpira datotečnih "
+"dovoljenj sistema Linux, ki jih ta vtičnik zahteva."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support file "
 "locking, which is required by Compose and many container applications."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ne podpira zaklepanja "
+"datotek, kar pa zahtevata Compose in številne aplikacije v kontejnerjih."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support hard "
 "links, which are required by some container applications."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ne podpira trdih "
+"povezav, ki jih zahtevajo nekatere aplikacije v kontejnerjih."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support named "
 "pipes (FIFOs), which are required by some container applications."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ne podpira imenovanih "
+"cevi (FIFO), ki jih zahtevajo nekatere aplikacije v kontejnerjih."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support "
 "symbolic links, which are required by Docker and container applications."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ne podpira simboličnih "
+"povezav, ki jih zahtevata Docker in aplikacije v kontejnerjih."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) is not writable. Verify "
 "the filesystem is mounted read-write."
 msgstr ""
+"Deljena mapa, izbrana za »%s« (datotečni sistem %s), ni dostopna za pisanje."
+" Preverite, ali je datotečni sistem priključen v načinu branja in pisanja."
 
 msgid ""
 "The volume driver. Use 'local' for host-backed volumes (including NFS/CIFS "
 "mounts), or the name of an installed volume plugin."
 msgstr ""
+"Gonilnik nosilca. Za nosilce na gostitelju (vključno s priklopi NFS/CIFS) "
+"uporabite „local“ ali ime nameščenega vtičnika za nosilce."
 
 msgid "This is the filename. This should not be a path."
 msgstr "To je ime datoteke. To ne sme biti pot."
@@ -1492,6 +1596,9 @@ msgid ""
 "path.<br/>It will not import any Dockerfiles that already exist in the "
 "plugin."
 msgstr ""
+"S tem se bodo uvozile datoteke Dockerfile, ki se nahajajo v podmapah izbrane"
+" poti.<br/> Datoteke Dockerfile, ki že obstajajo v vtičniku, se ne bodo "
+"uvozile."
 
 msgid ""
 "This will import config files in from the selected folder.<br/>It will not "
@@ -1504,29 +1611,32 @@ msgid ""
 "This will import one compose file in the selected folder.<br/>It will not "
 "import a compose file that already exist in the plugin."
 msgstr ""
-"To bo uvozilo eno datoteko Compose v izbrano mapo.<br/>Ne bo uvozilo "
-"datoteke Compose, ki že obstaja v vtičniku."
+"To bo uvozilo eno compose datoteko v izbrano mapo.<br/>Ne bo uvozilo compose"
+" datoteke, ki že obstaja v vtičniku."
 
 msgid ""
 "This will import one or more compose files in subfolders (scanned "
 "recursively).<br/>It will not import any compose files that already exist in"
 " the plugin."
 msgstr ""
+"S tem se bo uvozila ena ali več compose datotek iz podmap (rekurzivno "
+"pregledanih).<br/> Compose datoteke, ki že obstajajo v vtičniku, se ne bodo "
+"uvozile."
 
 msgid "Thursday"
-msgstr ""
+msgstr "četrtek"
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Čas izvedbe"
 
 msgid "Timeout"
-msgstr ""
+msgstr "Časovna omejitev"
 
 msgid "Tools"
 msgstr "Orodja"
 
 msgid "Tuesday"
-msgstr ""
+msgstr "torek"
 
 msgid "URL"
 msgstr "URL"
@@ -1535,17 +1645,17 @@ msgid "URL hostname"
 msgstr "Ime gostitelja URL"
 
 msgid "Unexpected response from Portainer API."
-msgstr ""
+msgstr "Nepričakovan odgovor Portainer API-ja."
 
 msgid ""
 "Units in GB. Backup will skip volumes larger than this size.<br/>Set to 0 "
 "for unlimited."
 msgstr ""
-"Enote v GB. Varnostno kopiranje bo preskočilo zvezke, ki so večji od te "
+"Enote v GB. Varnostno kopiranje bo preskočilo nosilce, ki so večji od te "
 "velikosti.<br/>Nastavite na 0 za neomejeno."
 
 msgid "Units in MB. Set to 0 for unlimited."
-msgstr ""
+msgstr "Enote v MB. Za neomejeno vrednost nastavite na 0."
 
 msgid "Units in seconds.<br/>Set to 0 for no caching."
 msgstr "Enote v sekundah.<br/>Nastavite na 0, če ne želite predpomnjenja."
@@ -1554,36 +1664,40 @@ msgid "Up"
 msgstr "Up"
 
 msgid "Update"
-msgstr ""
+msgstr "Posodobitev"
 
 msgid ""
 "Update all images in compose file. Will recreate containers after update if "
 "running.<br/>Update will always run after backup if backup is enabled."
 msgstr ""
+"Posodobi vse slike v compose datoteki. Če so kontejnerji v teku, se bodo po "
+"posodobitvi ponovno ustvarili.<br/> Posodobitev se bo vedno izvedla po "
+"varnostnem kopiranju, če je to omogočeno."
 
 msgid "Uptime"
 msgstr "Uptime"
 
 msgid "Use podman"
-msgstr ""
+msgstr "Uporabi podman"
 
 msgid "Use shared folder"
-msgstr ""
+msgstr "Uporabi deljeno mapo"
 
 msgid "Used only if no API key is provided."
-msgstr ""
+msgstr "Uporablja se le, če API-ključ ni naveden."
 
 msgid "User to own the path. Match the container's PUID where applicable."
 msgstr ""
+"Uporabnik, ki bo lastnik poti. Kjer je to smiselno, uporabite PUID vsebnika."
 
 msgid "Username"
-msgstr ""
+msgstr "Uporabniško ime"
 
 msgid "Verbose"
-msgstr ""
+msgstr "Podrobno"
 
 msgid "Verify SSL certificate"
-msgstr ""
+msgstr "Preveri SSL-potrdilo"
 
 msgid "Version"
 msgstr "Verzija"
@@ -1592,30 +1706,32 @@ msgid "Virtual Size"
 msgstr "Navidezna velikost"
 
 msgid "Volume"
-msgstr "Zvezek"
+msgstr "Nosilec"
 
 msgid "Volume path excludes"
-msgstr ""
+msgstr "Izključitve poti nosilcev"
 
 msgid "Volumes"
-msgstr "Zvezki"
+msgstr "Nosilci"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "sreda"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Tedensko"
 
 msgid ""
 "With the 'local' driver, mount a remote share instead of using local "
 "storage."
 msgstr ""
+"Z gonilnikom „local“ priklopite oddaljeno skupno rabo namesto lokalnega "
+"pomnilnika."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Letno"
 
 msgid "You must select at least one action type!"
-msgstr ""
+msgstr "Izberite vsaj eno vrsto dejanja!"
 
 msgid "and not running"
 msgstr "in ne teče"
@@ -1672,13 +1788,13 @@ msgid "docker image inspect ..."
 msgstr "docker image inspect ..."
 
 msgid "docker image prune --all ..."
-msgstr ""
+msgstr "docker image prune --all ..."
 
 msgid "docker image prune ..."
 msgstr "docker image prune ..."
 
 msgid "docker image pull ..."
-msgstr ""
+msgstr "docker image pull ..."
 
 msgid "docker inspect ..."
 msgstr "docker inspect ..."
@@ -1690,10 +1806,10 @@ msgid "docker logs ..."
 msgstr "docker logs ..."
 
 msgid "docker network connect ..."
-msgstr ""
+msgstr "docker network connect ..."
 
 msgid "docker network disconnect ..."
-msgstr ""
+msgstr "docker network disconnect ..."
 
 msgid "docker network inspect ..."
 msgstr "docker network inspect ..."
@@ -1741,10 +1857,10 @@ msgid "e.g. 172.20.10.128/25"
 msgstr "e.g. 172.20.10.128/25"
 
 msgid "e.g. 2001:db8:abcd::/64 or fd00::/64"
-msgstr ""
+msgstr "npr. 2001:db8:abcd::/64 or fd00::/64"
 
 msgid "e.g. 2001:db8:abcd::1"
-msgstr ""
+msgstr "npr. 2001:db8:abcd::1"
 
 msgid "file not found!"
 msgstr "file not found!"
@@ -1768,7 +1884,7 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid "not installed"
-msgstr ""
+msgstr "ni nameščen"
 
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
@@ -1780,19 +1896,19 @@ msgid "pull"
 msgstr "pull"
 
 msgid "pull image"
-msgstr ""
+msgstr "prenesi sliko"
 
 msgid "pull image+tag"
-msgstr ""
+msgstr "prenesi sliko+oznako"
 
 msgid "repokey"
-msgstr ""
+msgstr "repokey"
 
 msgid "restart"
 msgstr "restart"
 
 msgid "running"
-msgstr ""
+msgstr "teče"
 
 msgid "show file changes"
 msgstr "prikaži spremembe datoteke"
@@ -1804,10 +1920,10 @@ msgid "stop"
 msgstr "stop"
 
 msgid "stopped"
-msgstr ""
+msgstr "ustavljen"
 
 msgid "unknown"
-msgstr ""
+msgstr "neznano"
 
 msgid "up"
 msgstr "up"

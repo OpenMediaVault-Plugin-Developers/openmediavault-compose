@@ -1561,10 +1561,10 @@ msgid "The path must not contain '..' components."
 msgstr "Il percorso non deve contenere componenti '..'."
 
 msgid "The postbackup script does not exist!"
-msgstr ""
+msgstr "Lo script postbackup non esiste!"
 
 msgid "The prebackup script does not exist!"
-msgstr ""
+msgstr "Lo script prebackup non esiste!"
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
@@ -1763,7 +1763,7 @@ msgid "Yearly"
 msgstr "Annuale"
 
 msgid "You must select at least one action type!"
-msgstr ""
+msgstr "Devi selezionare almeno un tipo di azione!"
 
 msgid "and not running"
 msgstr "e non avviato"
@@ -1916,7 +1916,7 @@ msgid "n/a"
 msgstr "non disponibile"
 
 msgid "not installed"
-msgstr ""
+msgstr "non installato"
 
 msgid "omv-extras wiki"
 msgstr "wiki di omv-extras"
@@ -1940,7 +1940,7 @@ msgid "restart"
 msgstr "riavvia"
 
 msgid "running"
-msgstr ""
+msgstr "in esecuzione"
 
 msgid "show file changes"
 msgstr "mostra le modifiche al file"
@@ -1952,10 +1952,10 @@ msgid "stop"
 msgstr "ferma"
 
 msgid "stopped"
-msgstr ""
+msgstr "fermo"
 
 msgid "unknown"
-msgstr ""
+msgstr "sconosciuto"
 
 msgid "up"
 msgstr "su"

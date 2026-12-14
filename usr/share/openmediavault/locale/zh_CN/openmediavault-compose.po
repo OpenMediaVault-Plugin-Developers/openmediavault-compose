@@ -5,17 +5,17 @@
 # 
 # Translators:
 # irrelevant91, 2026
-# songming <by@songming.me>, 2026
 # Guoyuan Miao, 2026
+# songming <by@songming.me>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-14 17:24+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
-"Last-Translator: Guoyuan Miao, 2026\n"
+"Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -220,7 +220,7 @@ msgid "Cache times for tabs"
 msgstr "标签页缓存时间"
 
 msgid "Cannot tag a row that groups %d different images."
-msgstr ""
+msgstr "无法为包含不同镜像的行添加标签组%d。"
 
 msgid "Certain date"
 msgstr "某个日期"
@@ -631,7 +631,7 @@ msgid "Failed to create directory '%s'."
 msgstr "无法创建目录‘%s’。"
 
 msgid "Failed to pull: %s"
-msgstr ""
+msgstr "拉取失败：%s"
 
 msgid "February"
 msgstr "二月"
@@ -788,7 +788,7 @@ msgid "Invalid compose file path '%s'."
 msgstr "Compose 文件路径“%s”无效"
 
 msgid "Invalid image command '%s'."
-msgstr ""
+msgstr "无效的镜像命令‘%s’。"
 
 msgid "Is Latest"
 msgstr "是最新的"
@@ -931,7 +931,7 @@ msgid "No compose file found!"
 msgstr "未找到 compose 文件！"
 
 msgid "No image specified."
-msgstr ""
+msgstr "未指定镜像。"
 
 msgid "No name specified!"
 msgstr "未指定名称！"
@@ -1151,7 +1151,7 @@ msgid "Pull and Build ..."
 msgstr "拉取构建中 ..."
 
 msgid "Pull image with tag ..."
-msgstr ""
+msgstr "拉取有标签的镜像 ..."
 
 msgid "Push"
 msgstr "推送"
@@ -1329,7 +1329,7 @@ msgid "Skip container stop/start"
 msgstr "跳过容器停止 / 启动"
 
 msgid "Source and target image are required."
-msgstr ""
+msgstr "需要源镜像和目标镜像。"
 
 msgid "Start"
 msgstr "开始"
@@ -1394,7 +1394,7 @@ msgid "Tag"
 msgstr "标签"
 
 msgid "Tag to pull, e.g. latest, stable or 1.2.3"
-msgstr ""
+msgstr "拉取的标签，例如 latest, stable or 1.2.3"
 
 msgid "Tags"
 msgstr "标签"
@@ -1437,10 +1437,10 @@ msgid "The path must not contain '..' components."
 msgstr "此路径不可包含 ‘..’ 部分。"
 
 msgid "The postbackup script does not exist!"
-msgstr ""
+msgstr "备份后脚本不存在！"
 
 msgid "The prebackup script does not exist!"
-msgstr ""
+msgstr "备份前脚本不存在！"
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
@@ -1602,7 +1602,7 @@ msgid "Yearly"
 msgstr "每年"
 
 msgid "You must select at least one action type!"
-msgstr ""
+msgstr "您至少需要选择一个动作类型！"
 
 msgid "and not running"
 msgstr "未运行"
@@ -1755,7 +1755,7 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid "not installed"
-msgstr ""
+msgstr "未安装"
 
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
@@ -1779,7 +1779,7 @@ msgid "restart"
 msgstr "重启"
 
 msgid "running"
-msgstr ""
+msgstr "运行中"
 
 msgid "show file changes"
 msgstr "显示文件变更"
@@ -1791,10 +1791,10 @@ msgid "stop"
 msgstr "停止"
 
 msgid "stopped"
-msgstr ""
+msgstr "已停止"
 
 msgid "unknown"
-msgstr ""
+msgstr "未知"
 
 msgid "up"
 msgstr "上线"
