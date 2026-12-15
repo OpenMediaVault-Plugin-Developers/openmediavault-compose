@@ -30,6 +30,7 @@ data:
         sortable: true
       - name: _("Description")
         prop: description
+        cellTemplateName: html
         flexGrow: 1
         sortable: true
       - name: _("Tags")
