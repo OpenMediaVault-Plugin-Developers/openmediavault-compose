@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-21 12:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
@@ -56,10 +56,10 @@ msgid "Add from URL"
 msgstr "Добавить по URL"
 
 msgid "Add..."
-msgstr "Добавить..."
+msgstr "Добавить…"
 
 msgid "Adding an example compose file ..."
-msgstr "Добавление примера файла compose ..."
+msgstr "Добавление примера файла compose…"
 
 msgid ""
 "Additional --opt entries as key=value. Comma separate multiple "
@@ -110,16 +110,16 @@ msgstr ""
 "выполняющему задание."
 
 msgid "Apply ownership and permissions recursively"
-msgstr "Применить владельца и права рекурсивно"
+msgstr "Рекурсивно применить владельца и права доступа"
 
 msgid ""
 "Apply the owner, group and permissions to all existing contents as well, not"
 " just the directory itself. Use with care on directories that already hold "
 "data."
 msgstr ""
-"Применить владельца, группу и права также ко всему содержимому, а не только "
-"к самому каталогу. Применять с осторожностью к каталогам, в которых уже есть"
-" данные."
+"Применить владельца, группу и права доступа также ко всему содержимому, а не"
+" только к самому каталогу. Применять с осторожностью к каталогам, в которых "
+"уже есть данные."
 
 msgid "April"
 msgstr "Апрель"
@@ -190,10 +190,12 @@ msgid "Backup container data."
 msgstr "Резервное копирование данных контейнера."
 
 msgid "Backup shared folder must be different than docker shared folder"
-msgstr "Общая папка резервных копий должна отличаться от общей папки Docker"
+msgstr ""
+"Общий каталог резервных копий должен отличаться от общего каталога Docker"
 
 msgid "Backup shared folder must be different than podman shared folder"
-msgstr "Общая папка резервных копий должна отличаться от общей папки Podman"
+msgstr ""
+"Общий каталог резервных копий должен отличаться от общего каталога Podman"
 
 msgid "Backup storage"
 msgstr "Хранилище резервных копий"
@@ -224,13 +226,13 @@ msgid "Build"
 msgstr "Сборка"
 
 msgid "Build ..."
-msgstr "Сборка ..."
+msgstr "Сборка…"
 
 msgid "Build without cache"
 msgstr "Сборка без кэша"
 
 msgid "Build without cache ..."
-msgstr "Сборка без кэша ..."
+msgstr "Сборка без кэша…"
 
 msgid "CPU %"
 msgstr "CPU %"
@@ -251,7 +253,7 @@ msgid "Changes have been synced from file."
 msgstr "Изменения синхронизированы из файла."
 
 msgid "Check compose file for errors ..."
-msgstr "Проверка файла compose на ошибки ..."
+msgstr "Проверка файла compose на ошибки…"
 
 msgid ""
 "Choose which compose files to include in this job by matching the compose "
@@ -268,7 +270,7 @@ msgid "Clear cache"
 msgstr "Очистить кэш"
 
 msgid "Clearing cache ..."
-msgstr "Очистка кэша ..."
+msgstr "Очистка кэша…"
 
 msgid "Command"
 msgstr "Команда"
@@ -307,13 +309,16 @@ msgid "Compose Update"
 msgstr "Обновление Compose"
 
 msgid "Compose file shared folder must be different than data shared folder"
-msgstr "Общая папка файлов Compose должна отличаться от общей папки данных"
+msgstr ""
+"Общий каталог файлов Compose должен отличаться от общего каталога данных"
 
 msgid "Compose file shared folder must be different than docker shared folder"
-msgstr "Общая папка файлов Compose должна отличаться от общей папки Docker"
+msgstr ""
+"Общий каталог файлов Compose должен отличаться от общего каталога Docker"
 
 msgid "Compose file shared folder must be different than podman shared folder"
-msgstr "Общая папка файлов Compose должна отличаться от общей папки Podman"
+msgstr ""
+"Общий каталог файлов Compose должен отличаться от общего каталога Podman"
 
 msgid "Compose file storage"
 msgstr "Хранилище файлов Compose"
@@ -386,10 +391,10 @@ msgid "Create from example"
 msgstr "Создать из примера"
 
 msgid "Create new compose file from running container ..."
-msgstr "Создать новый файл compose из работающего контейнера ..."
+msgstr "Создать новый файл compose из работающего контейнера…"
 
 msgid "Create new image tag ..."
-msgstr "Создать новый тег образа ..."
+msgstr "Создать новый тег образа…"
 
 msgid "Create symlinks"
 msgstr "Создать символические ссылки"
@@ -440,10 +445,10 @@ msgid "Data"
 msgstr "Данные"
 
 msgid "Data shared folder must be different than docker shared folder"
-msgstr "Общая папка данных должна отличаться от общей папки Docker"
+msgstr "Общий каталог данных должен отличаться от общего каталога Docker"
 
 msgid "Data shared folder must be different than podman shared folder"
-msgstr "Общая папка данных должна отличаться от общей папки Podman"
+msgstr "Общий каталог данных должен отличаться от общего каталога Podman"
 
 msgid "Data storage"
 msgstr "Хранилище данных"
@@ -464,13 +469,13 @@ msgid "Delete"
 msgstr "Удалить"
 
 msgid "Delete backup ..."
-msgstr "Удалить резервную копию ..."
+msgstr "Удалить резервную копию…"
 
 msgid "Delete complete."
 msgstr "Удаление завершено."
 
 msgid "Deleting images ..."
-msgstr "Удаление образов ..."
+msgstr "Удаление образов…"
 
 msgid "Description"
 msgstr "Описание"
@@ -525,7 +530,7 @@ msgid "Docker info"
 msgstr "Информация о Docker"
 
 msgid "Docker is restarting ..."
-msgstr "Перезапуск Docker ..."
+msgstr "Перезапуск Docker…"
 
 msgid "Docker on OMV"
 msgstr "Docker на OMV"
@@ -540,7 +545,7 @@ msgid "Dockerfile"
 msgstr "Dockerfile"
 
 msgid "Dockerfiles"
-msgstr "Dockerfile"
+msgstr "Файлы Dockerfile"
 
 msgid "Docs"
 msgstr "Документация"
@@ -588,7 +593,7 @@ msgid "Enable Docker repo"
 msgstr "Включить репозиторий Docker"
 
 msgid "Enable Docker repo ..."
-msgstr "Включение репозитория Docker ..."
+msgstr "Включение репозитория Docker…"
 
 msgid "Enable IPv6"
 msgstr "Включить IPv6"
@@ -649,7 +654,7 @@ msgid ""
 "files here."
 msgstr ""
 "Исключите конкретные файлы compose из этого задания, сопоставлением по имени"
-" compose.<br/>Поддерживаются подстановочные знаки (*), например nextcloud* "
+" compose.<br/>Поддерживаются подстановочные знаки (*), например nextcloud "
 "или *cloud* или private*<br/>Несколько шаблонов разделяйте "
 "запятыми.<br/>Исключения применяются после фильтра, поэтому можно "
 "использовать * в фильтре и исключить конкретные файлы здесь."
@@ -658,7 +663,7 @@ msgid "Excludes"
 msgstr "Исключения"
 
 msgid "Execute scheduled job ..."
-msgstr "Выполнить запланированное задание ..."
+msgstr "Выполнить запланированное задание…"
 
 msgid "Failed"
 msgstr "Сбой"
@@ -779,16 +784,16 @@ msgid "Import"
 msgstr "Импортировать"
 
 msgid "Import Dockerfiles from folders ..."
-msgstr "Импортировать Dockerfile из папок ..."
+msgstr "Импортировать Dockerfile из папок…"
 
 msgid "Import config files from folders ..."
-msgstr "Импортировать конфигурационные файлы из папок ..."
+msgstr "Импортировать конфигурационные файлы из папок…"
 
 msgid "Import existing compose file ..."
-msgstr "Импортировать существующий файл compose ..."
+msgstr "Импортировать существующий файл compose…"
 
 msgid "Import existing compose folders ..."
-msgstr "Импортировать существующие папки compose ..."
+msgstr "Импортировать существующие папки compose…"
 
 msgid "Import from Portainer"
 msgstr "Импортировать из Portainer"
@@ -797,7 +802,7 @@ msgid "Import one"
 msgstr "Импортировать один"
 
 msgid "Import stacks from Portainer ..."
-msgstr "Импортировать стеки из Portainer ..."
+msgstr "Импортировать стеки из Portainer…"
 
 msgid ""
 "Imports all standalone compose stacks from Portainer. Stacks already present"
@@ -810,7 +815,7 @@ msgid "In Use"
 msgstr "Используется"
 
 msgid "Initialize new git repo ..."
-msgstr "Инициализировать новый git-репозиторий ..."
+msgstr "Инициализировать новый git-репозиторий…"
 
 msgid "Inspect"
 msgstr "Просмотр"
@@ -866,10 +871,10 @@ msgid "Leave unchanged"
 msgstr "Оставить без изменений"
 
 msgid "Leave unchanged ..."
-msgstr "Оставить без изменений ..."
+msgstr "Оставить без изменений…"
 
 msgid "Live restore"
-msgstr "Live restore"
+msgstr "Восстановление на лету"
 
 msgid "Location of backups"
 msgstr "Расположение резервных копий"
@@ -884,13 +889,13 @@ msgid "Logged out."
 msgstr "Выполнен выход."
 
 msgid "Logging out ..."
-msgstr "Выход ..."
+msgstr "Выход…"
 
 msgid "Login"
 msgstr "Вход"
 
 msgid "Login to docker repo ..."
-msgstr "Вход в репозиторий Docker ..."
+msgstr "Вход в репозиторий Docker…"
 
 msgid "Logout"
 msgstr "Выход"
@@ -1008,8 +1013,8 @@ msgid ""
 "Only alphanumeric (a-zA-Z), underscore (_), dash (-), commas (,), and "
 "asterisks (*) allowed!"
 msgstr ""
-"Разрешены только буквы (a-zA-Z), подчеркивание (_), дефис (-), запятые (,) и"
-" звездочки (*)!"
+"Разрешены только буквы (a-zA-Z), подчёркивание (_), дефис (-), запятые (,) и"
+" звёздочки (*)!"
 
 msgid "Only send an email if the job exits with an error."
 msgstr "Отправлять письмо, только если задание завершилось с ошибкой."
@@ -1020,8 +1025,8 @@ msgid ""
 "folder path."
 msgstr ""
 "Необязательно — расположение постоянных данных контейнера<br/>Используется "
-"только для подстановки CHANGE_TO_COMPOSE_DATA_PATH в файлах compose и env на"
-" путь этой общей папки."
+"только для замены CHANGE_TO_COMPOSE_DATA_PATH в файлах compose и env на путь"
+" этой общего каталога."
 
 msgid "Optional. Assign a static IP from the network subnet, e.g. 172.20.0.10"
 msgstr ""
@@ -1096,7 +1101,7 @@ msgid ""
 "addr=192.168.1.10,rw,nfsvers=4<br/>CIFS e.g. "
 "username=user,password=secret,vers=3.0"
 msgstr ""
-"Передается как параметр 'o' драйвера.<br/>NFS, например "
+"Передаётся как параметр 'o' драйвера.<br/>NFS, например "
 "addr=192.168.1.10,rw,nfsvers=4<br/>CIFS, например "
 "username=user,password=secret,vers=3.0"
 
@@ -1131,16 +1136,16 @@ msgid "Please provide an absolute path."
 msgstr "Укажите абсолютный путь."
 
 msgid "Please select a shared folder."
-msgstr "Выберите общую папку."
+msgstr "Выберите общий каталог."
 
 msgid "Please set shared folder for backups."
-msgstr "Укажите общую папку для резервных копий."
+msgstr "Укажите общий каталог для резервных копий."
 
 msgid "Please set shared folder for data on the Settings tab."
-msgstr "Укажите общую папку для данных на вкладке «Настройки»."
+msgstr "Укажите общий каталог для данных на вкладке «Настройки»."
 
 msgid "Please set shared folder for file storage."
-msgstr "Укажите общую папку для хранения файлов."
+msgstr "Укажите общий каталог для хранения файлов."
 
 msgid "Podman storage"
 msgstr "Хранилище Podman"
@@ -1171,10 +1176,10 @@ msgid "Preview Import"
 msgstr "Предпросмотр импорта"
 
 msgid "Preview import ..."
-msgstr "Предпросмотр импорта ..."
+msgstr "Предпросмотр импорта…"
 
 msgid "Preview import from folder ..."
-msgstr "Предпросмотр импорта из папки ..."
+msgstr "Предпросмотр импорта из папки…"
 
 msgid "Project"
 msgstr "Проект"
@@ -1218,16 +1223,16 @@ msgid "Pull and Build"
 msgstr "Загрузить и собрать"
 
 msgid "Pull and Build ..."
-msgstr "Загрузить и собрать ..."
+msgstr "Загрузить и собрать…"
 
 msgid "Pull image with tag ..."
-msgstr "Загрузить образ с тегом ..."
+msgstr "Загрузить образ с тегом…"
 
 msgid "Push"
 msgstr "Отправка"
 
 msgid "Push to Docker Hub ..."
-msgstr "Отправить в Docker Hub ..."
+msgstr "Отправить в Docker Hub…"
 
 msgid ""
 "Recommended. Generate one in Portainer under Account Settings → Access "
@@ -1237,13 +1242,13 @@ msgstr ""
 "tokens."
 
 msgid "Refusing to operate on the protected system path '%s'."
-msgstr "Операция с защищенным системным путем '%s' запрещена."
+msgstr "Операция с защищённым системным путём '%s' запрещена."
 
 msgid "Reinstall Docker"
 msgstr "Переустановить Docker"
 
 msgid "Reinstall Docker ..."
-msgstr "Переустановка Docker ..."
+msgstr "Переустановка Docker…"
 
 msgid "Relative path"
 msgstr "Относительный путь"
@@ -1264,13 +1269,13 @@ msgid "Restore"
 msgstr "Восстановить"
 
 msgid "Restore Compose ..."
-msgstr "Восстановить Compose ..."
+msgstr "Восстановить Compose…"
 
 msgid "Restore global.env"
 msgstr "Восстановить global.env"
 
 msgid "Restoring global.env from backup ..."
-msgstr "Восстановление global.env из резервной копии ..."
+msgstr "Восстановление global.env из резервной копии…"
 
 msgid ""
 "Restrict external access. Containers can talk to each other, but the network"
@@ -1295,7 +1300,7 @@ msgstr ""
 "сохранении файла"
 
 msgid "Running For"
-msgstr "Работает"
+msgstr "Время работы"
 
 msgid "Saturday"
 msgstr "Суббота"
@@ -1337,24 +1342,24 @@ msgstr ""
 "подготовиться."
 
 msgid "Select a group ..."
-msgstr "Выберите группу ..."
+msgstr "Выберите группу…"
 
 msgid ""
 "Select a shared folder to set the Docker storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
-"Выберите общую папку, чтобы задать путь хранилища Docker. Снимите флажок, "
+"Выберите общий каталог, чтобы задать путь хранилища Docker. Снимите флажок, "
 "чтобы ввести путь вручную."
 
 msgid ""
 "Select a shared folder to set the Podman storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
-"Выберите общую папку, чтобы задать путь хранилища Podman. Снимите флажок, "
+"Выберите общий каталог, чтобы задать путь хранилища Podman. Снимите флажок, "
 "чтобы ввести путь вручную."
 
 msgid "Select a user ..."
-msgstr "Выберите пользователя ..."
+msgstr "Выберите пользователя…"
 
 msgid "Send command output via email"
 msgstr "Отправлять вывод команды по email"
@@ -1381,16 +1386,16 @@ msgid "Settings"
 msgstr "Настройки"
 
 msgid "Shared folder"
-msgstr "Общая папка"
+msgstr "Общий каталог"
 
 msgid "Shared folder + relative path"
-msgstr "Общая папка + относительный путь"
+msgstr "Общий каталог + относительный путь"
 
 msgid "Show all file changes ..."
-msgstr "Показать все изменения файлов ..."
+msgstr "Показать все изменения файлов…"
 
 msgid "Show all global.env changes ..."
-msgstr "Показать все изменения global.env ..."
+msgstr "Показать все изменения global.env…"
 
 msgid "Show commands"
 msgstr "Показать команды"
@@ -1450,20 +1455,20 @@ msgid ""
 "Subdirectory created under the shared folder. Leave empty to use the shared "
 "folder root.<br/>e.g. plex/config"
 msgstr ""
-"Подкаталог, создаваемый в общей папке. Оставьте пустым, чтобы использовать "
-"корень общей папки.<br/>например plex/config"
+"Подкаталог, создаваемый в общем каталоге. Оставьте пустым, чтобы "
+"использовать корень общего каталога.<br/>например plex/config"
 
 msgid "Subnet"
 msgstr "Подсеть"
 
 msgid "Suggest free host ports ..."
-msgstr "Предложить свободные порты хоста ..."
+msgstr "Предложить свободные порты хоста…"
 
 msgid "Suggest free ports"
 msgstr "Предложить свободные порты"
 
 msgid "Suggested free host ports ..."
-msgstr "Поиск свободных портов хоста ..."
+msgstr "Поиск свободных портов хоста…"
 
 msgid "Sunday"
 msgstr "Воскресенье"
@@ -1472,7 +1477,7 @@ msgid "Sync changes from file"
 msgstr "Синхронизировать изменения из файла"
 
 msgid "Syncing changes from file ..."
-msgstr "Синхронизация изменений из файла ..."
+msgstr "Синхронизация изменений из файла…"
 
 msgid "System"
 msgstr "Система"
@@ -1505,15 +1510,15 @@ msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
 msgstr ""
-"При сохранении абсолютный путь выбранной общей папки будет использован как "
-"путь хранилища Docker."
+"При сохранении абсолютный путь выбранного общего каталога будет использован "
+"как путь хранилища Docker."
 
 msgid ""
 "The absolute path of the selected shared folder will be used as the Podman "
 "storage path when saved."
 msgstr ""
-"При сохранении абсолютный путь выбранной общей папки будет использован как "
-"путь хранилища Podman."
+"При сохранении абсолютный путь выбранного общего каталога будет использован "
+"как путь хранилища Podman."
 
 msgid "The config file will be created in this compose file's directory."
 msgstr "Конфигурационный файл будет создан в каталоге этого файла compose."
@@ -1529,23 +1534,23 @@ msgid "The path must not contain '..' components."
 msgstr "Путь не должен содержать компонентов '..'."
 
 msgid "The postbackup script does not exist!"
-msgstr ""
+msgstr "Скрипт postbackup не существует!"
 
 msgid "The prebackup script does not exist!"
-msgstr ""
+msgstr "Скрипт prebackup не существует!"
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), не поддерживает права"
-" Linux, которые требуются этому плагину."
+"Общий каталог, выбранный для '%s' (файловая система %s), не поддерживает "
+"права доступа Linux, которые требуются этому плагину."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support file "
 "locking, which is required by Compose and many container applications."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), не поддерживает "
+"Общий каталог, выбранный для '%s' (файловая система %s), не поддерживает "
 "блокировки файлов, которые требуются Compose и многим контейнерным "
 "приложениям."
 
@@ -1553,14 +1558,14 @@ msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support hard "
 "links, which are required by some container applications."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), не поддерживает "
+"Общий каталог, выбранный для '%s' (файловая система %s), не поддерживает "
 "жёсткие ссылки, которые требуются некоторым контейнерным приложениям."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support named "
 "pipes (FIFOs), which are required by some container applications."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), не поддерживает "
+"Общий каталог, выбранный для '%s' (файловая система %s), не поддерживает "
 "именованные каналы (FIFO), которые требуются некоторым контейнерным "
 "приложениям."
 
@@ -1568,14 +1573,14 @@ msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support "
 "symbolic links, which are required by Docker and container applications."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), не поддерживает "
+"Общий каталог, выбранный для '%s' (файловая система %s), не поддерживает "
 "символические ссылки, которые требуются Docker и контейнерным приложениям."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) is not writable. Verify "
 "the filesystem is mounted read-write."
 msgstr ""
-"Общая папка, выбранная для '%s' (файловая система %s), недоступна для "
+"Общий каталог, выбранный для '%s' (файловая система %s), недоступен для "
 "записи. Проверьте, что файловая система смонтирована в режиме чтения-записи."
 
 msgid ""
@@ -1677,7 +1682,7 @@ msgid "Use podman"
 msgstr "Использовать Podman"
 
 msgid "Use shared folder"
-msgstr "Использовать общую папку"
+msgstr "Использовать общий каталог"
 
 msgid "Used only if no API key is provided."
 msgstr "Используется, только если API-ключ не задан."
@@ -1721,14 +1726,14 @@ msgid ""
 "With the 'local' driver, mount a remote share instead of using local "
 "storage."
 msgstr ""
-"С драйвером 'local' можно смонтировать удалённый ресурс вместо локального "
-"хранилища."
+"С драйвером 'local' можно смонтировать удалённый общий ресурс вместо "
+"локального хранилища."
 
 msgid "Yearly"
 msgstr "Ежегодно"
 
 msgid "You must select at least one action type!"
-msgstr ""
+msgstr "Необходимо выбрать хотя бы один тип действия!"
 
 msgid "and not running"
 msgstr "и не запущен"
@@ -1737,112 +1742,112 @@ msgid "and running"
 msgstr "и запущен"
 
 msgid "check"
-msgstr "check"
+msgstr "Проверить"
 
 msgid "disabled"
 msgstr "отключён"
 
 msgid "docker compose down --remove-orphans ..."
-msgstr "docker compose down --remove-orphans ..."
+msgstr "docker compose down --remove-orphans…"
 
 msgid "docker compose down ..."
-msgstr "docker compose down ..."
+msgstr "docker compose down…"
 
 msgid "docker compose down all files..."
-msgstr "docker compose down all files..."
+msgstr "docker compose down all files…"
 
 msgid "docker compose file version"
 msgstr "docker compose file version"
 
 msgid "docker compose logs --follow ..."
-msgstr "docker compose logs --follow ..."
+msgstr "docker compose logs --follow…"
 
 msgid "docker compose logs ..."
-msgstr "docker compose logs ..."
+msgstr "docker compose logs…"
 
 msgid "docker compose ps ..."
-msgstr "docker compose ps ..."
+msgstr "docker compose ps…"
 
 msgid "docker compose pull ..."
-msgstr "docker compose pull ..."
+msgstr "docker compose pull…"
 
 msgid "docker compose restart ..."
-msgstr "docker compose restart ..."
+msgstr "docker compose restart…"
 
 msgid "docker compose stop ..."
-msgstr "docker compose stop ..."
+msgstr "docker compose stop…"
 
 msgid "docker compose up -d --remove-orphans ..."
-msgstr "docker compose up -d --remove-orphans ..."
+msgstr "docker compose up -d --remove-orphans…"
 
 msgid "docker compose up -d ..."
-msgstr "docker compose up -d ..."
+msgstr "docker compose up -d…"
 
 msgid "docker container prune ..."
-msgstr "docker container prune ..."
+msgstr "docker container prune…"
 
 msgid "docker image inspect ..."
-msgstr "docker image inspect ..."
+msgstr "docker image inspect…"
 
 msgid "docker image prune --all ..."
-msgstr "docker image prune --all ..."
+msgstr "docker image prune --all…"
 
 msgid "docker image prune ..."
-msgstr "docker image prune ..."
+msgstr "docker image prune…"
 
 msgid "docker image pull ..."
-msgstr "docker image pull ..."
+msgstr "docker image pull…"
 
 msgid "docker inspect ..."
-msgstr "docker inspect ..."
+msgstr "docker inspect…"
 
 msgid "docker logs --follow ..."
-msgstr "docker logs --follow ..."
+msgstr "docker logs --follow…"
 
 msgid "docker logs ..."
-msgstr "docker logs ..."
+msgstr "docker logs…"
 
 msgid "docker network connect ..."
-msgstr "docker network connect ..."
+msgstr "docker network connect…"
 
 msgid "docker network disconnect ..."
-msgstr "docker network disconnect ..."
+msgstr "docker network disconnect…"
 
 msgid "docker network inspect ..."
-msgstr "docker network inspect ..."
+msgstr "docker network inspect…"
 
 msgid "docker network prune ..."
-msgstr "docker network prune ..."
+msgstr "docker network prune…"
 
 msgid "docker network rm ..."
-msgstr "docker network rm ..."
+msgstr "docker network rm…"
 
 msgid "docker restart ..."
-msgstr "docker restart ..."
+msgstr "docker restart…"
 
 msgid "docker system prune ..."
-msgstr "docker system prune ..."
+msgstr "docker system prune…"
 
 msgid "docker volume inspect ..."
-msgstr "docker volume inspect ..."
+msgstr "docker volume inspect…"
 
 msgid "docker volume prune ..."
-msgstr "docker volume prune ..."
+msgstr "docker volume prune…"
 
 msgid "docker volume rm ..."
-msgstr "docker volume rm ..."
+msgstr "docker volume rm…"
 
 msgid "dockerfile build ..."
-msgstr "dockerfile build ..."
+msgstr "dockerfile build…"
 
 msgid "down"
-msgstr "down"
+msgstr "Остановить"
 
 msgid "down all"
-msgstr "down all"
+msgstr "Остановить все"
 
 msgid "down and remove orphans"
-msgstr "down and remove orphans"
+msgstr "Остановить и удалить осиротевшие контейнеры"
 
 msgid "e.g. 172.20.0.0/16"
 msgstr "например 172.20.0.0/16"
@@ -1869,19 +1874,19 @@ msgid "global.env has been restored from backup."
 msgstr "global.env восстановлен из резервной копии."
 
 msgid "init git repo"
-msgstr "init git repo"
+msgstr "Инициализировать git-репозиторий"
 
 msgid "inspect"
-msgstr "inspect"
+msgstr "Просмотр"
 
 msgid "logs"
-msgstr "logs"
+msgstr "Журналы"
 
 msgid "n/a"
 msgstr "н/д"
 
 msgid "not installed"
-msgstr ""
+msgstr "не установлено"
 
 msgid "omv-extras wiki"
 msgstr "Вики omv-extras"
@@ -1890,22 +1895,22 @@ msgid "ps"
 msgstr "ps"
 
 msgid "pull"
-msgstr "pull"
+msgstr "Загрузить"
 
 msgid "pull image"
-msgstr "pull image"
+msgstr "Загрузить образ"
 
 msgid "pull image+tag"
-msgstr "pull image+tag"
+msgstr "Загрузить образ+тег"
 
 msgid "repokey"
 msgstr "repokey"
 
 msgid "restart"
-msgstr "restart"
+msgstr "Перезапустить"
 
 msgid "running"
-msgstr ""
+msgstr "выполняется"
 
 msgid "show file changes"
 msgstr "показать изменения файлов"
@@ -1914,16 +1919,16 @@ msgid "show global.env changes"
 msgstr "показать изменения global.env"
 
 msgid "stop"
-msgstr "stop"
+msgstr "Остановить"
 
 msgid "stopped"
-msgstr ""
+msgstr "остановлено"
 
 msgid "unknown"
-msgstr ""
+msgstr "неизвестно"
 
 msgid "up"
-msgstr "up"
+msgstr "Запустить"
 
 msgid "up and remove orphans"
-msgstr "up and remove orphans"
+msgstr "Запустить и удалить осиротевшие контейнеры"

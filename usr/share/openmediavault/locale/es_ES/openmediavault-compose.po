@@ -6,15 +6,16 @@
 # Translators:
 # Raul Fernandez Garcia <raulfg3@gmail.com>, 2024
 # Chente OMV, 2026
+# Heather Freelig, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 23:41+0000\n"
+"POT-Creation-Date: 2026-12-21 12:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
-"Last-Translator: Chente OMV, 2026\n"
+"Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,18 +24,20 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "'%s' already exists and is not a directory."
-msgstr ""
+msgstr "'%s' ya existe y no es un directorio."
 
 msgid "API Key"
-msgstr ""
+msgstr "Clave API"
 
 msgid ""
 "Absolute host path to create.<br/>e.g. /srv/dev-disk-by-uuid-"
 "xxxx/appdata/plex/config"
 msgstr ""
+"Ruta absoluta del anfitrión a crear.<br/>p. ej., /srv/dev-disk-by-uuid-"
+"xxxx/appdata/plex/config"
 
 msgid "Absolute path"
-msgstr ""
+msgstr "Ruta absoluta"
 
 msgid "Action"
 msgstr "Acción"
@@ -64,6 +67,8 @@ msgid ""
 "Additional --opt entries as key=value. Comma separate multiple "
 "entries.<br/>e.g. size=20g,uid=1000"
 msgstr ""
+"Entradas --opt adicionales como clave=valor. Separe varias entradas con "
+"comas.<br/>p. ej., size=20g,uid=1000"
 
 msgid "Administrator - read/write, Users - no access, Others - no access"
 msgstr ""
@@ -89,30 +94,35 @@ msgstr ""
 "lectura"
 
 msgid "Advanced (driver options & labels)"
-msgstr ""
+msgstr "Avanzado (opciones de controlador y etiquetas)"
 
 msgid "Advanced (manual IP configuration)"
-msgstr ""
+msgstr "Avanzado (configuración manual de IP)"
 
 msgid "Always attempt to pull a newer version of the image"
-msgstr ""
+msgstr "Intentar siempre descargar una versión más reciente de la imagen"
 
 msgid ""
 "An email message with the command output (if any produced) is send to the "
 "user who performs the job."
 msgstr ""
+"Se envía un mensaje de correo electrónico con la salida del comando (si se "
+"produce alguna) al usuario que ejecuta la tarea."
 
 msgid "Apply ownership and permissions recursively"
-msgstr ""
+msgstr "Aplicar propiedad y permisos de forma recursiva"
 
 msgid ""
 "Apply the owner, group and permissions to all existing contents as well, not"
 " just the directory itself. Use with care on directories that already hold "
 "data."
 msgstr ""
+"Aplicar también el propietario, el grupo y los permisos a todo el contenido "
+"existente, no solo al directorio en sí. Úselo con precaución en directorios "
+"que ya contengan datos."
 
 msgid "April"
-msgstr ""
+msgstr "Abril"
 
 msgid ""
 "Are you sure you want to create a new git repo?  This will erase all "
@@ -147,15 +157,17 @@ msgid ""
 "Assign an IPv6 subnet to this network (dual-stack). Requires IPv6 to be "
 "enabled in the Docker daemon."
 msgstr ""
+"Asignar una subred IPv6 a esta red (doble pila). Requiere que IPv6 esté "
+"habilitado en el demonio de Docker."
 
 msgid "At reboot"
-msgstr ""
+msgstr "Al reiniciar"
 
 msgid "August"
-msgstr ""
+msgstr "Agosto"
 
 msgid "Authentication — fill in one of the two options below"
-msgstr ""
+msgstr "Autenticación — rellene una de las dos opciones siguientes"
 
 msgid "Autocompose"
 msgstr "Autocompose"
@@ -167,16 +179,16 @@ msgid "Available"
 msgstr "Disponible"
 
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
 msgid "Backup"
 msgstr "Backup"
 
 msgid "Backup Time"
-msgstr ""
+msgstr "Hora de la copia de seguridad"
 
 msgid "Backup container data."
-msgstr ""
+msgstr "Hacer copia de seguridad de los datos del contenedor."
 
 msgid "Backup shared folder must be different than docker shared folder"
 msgstr ""
@@ -185,12 +197,15 @@ msgstr ""
 
 msgid "Backup shared folder must be different than podman shared folder"
 msgstr ""
+"La carpeta compartida de copias de seguridad debe ser diferente de la "
+"carpeta compartida de Podman"
 
 msgid "Backup storage"
-msgstr ""
+msgstr "Almacenamiento de copias de seguridad"
 
 msgid "Base URL of your Portainer instance, e.g. https://192.168.1.10:9443"
 msgstr ""
+"URL base de su instancia de Portainer, p. ej., https://192.168.1.10:9443"
 
 msgid "Block In"
 msgstr "Block In"
@@ -202,13 +217,13 @@ msgid "Body"
 msgstr "Cuerpo"
 
 msgid "Borg encryption"
-msgstr ""
+msgstr "Cifrado Borg"
 
 msgid "Borg keep"
-msgstr ""
+msgstr "Retención de Borg"
 
 msgid "Borg passphrase"
-msgstr ""
+msgstr "Frase de contraseña de Borg"
 
 msgid "Build"
 msgstr "Build"
@@ -217,10 +232,10 @@ msgid "Build ..."
 msgstr "Build ..."
 
 msgid "Build without cache"
-msgstr ""
+msgstr "Compilar sin caché"
 
 msgid "Build without cache ..."
-msgstr ""
+msgstr "Compilar sin caché ..."
 
 msgid "CPU %"
 msgstr "CPU %"
@@ -232,10 +247,10 @@ msgid "Cache times for tabs"
 msgstr "Tiempos de caché para pestañas"
 
 msgid "Cannot tag a row that groups %d different images."
-msgstr ""
+msgstr "No se puede etiquetar una fila que agrupa %d imágenes diferentes."
 
 msgid "Certain date"
-msgstr ""
+msgstr "Fecha determinada"
 
 msgid "Changes have been synced from file."
 msgstr "Los cambios se han sincronizado desde el archivo."
@@ -249,6 +264,10 @@ msgid ""
 "blank or use just * to include all compose files.<br/>Separate multiple "
 "patterns with commas."
 msgstr ""
+"Elija qué archivos compose incluir en esta tarea haciendo coincidir el "
+"nombre de compose.<br/>Admite comodines (*). p. ej., web* o *cloud* o "
+"*app<br/>Déjelo en blanco o use solo * para incluir todos los archivos "
+"compose.<br/>Separe varios patrones con comas."
 
 msgid "Clear cache"
 msgstr "Limpiar cache"
@@ -260,7 +279,7 @@ msgid "Command"
 msgstr "Comando"
 
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 msgid "Compose"
 msgstr "Compose"
@@ -269,7 +288,7 @@ msgid "Compose Backup"
 msgstr "Backup de compose"
 
 msgid "Compose Build"
-msgstr ""
+msgstr "Compilación de Compose"
 
 msgid "Compose File"
 msgstr "Archivo compose"
@@ -281,7 +300,7 @@ msgid "Compose Restore"
 msgstr "Restaurar Backup"
 
 msgid "Compose Run"
-msgstr ""
+msgstr "Ejecución de Compose"
 
 msgid "Compose Start"
 msgstr "Iniciar compose"
@@ -304,12 +323,14 @@ msgstr ""
 
 msgid "Compose file shared folder must be different than podman shared folder"
 msgstr ""
+"La carpeta compartida de archivos compose debe ser diferente de la carpeta "
+"compartida de Podman"
 
 msgid "Compose file storage"
-msgstr ""
+msgstr "Almacenamiento de archivos compose"
 
 msgid "Compose file to be associate imported files with"
-msgstr ""
+msgstr "Archivo compose con el que asociar los archivos importados"
 
 msgid "Compose version"
 msgstr "Versión de Compose"
@@ -333,39 +354,41 @@ msgid ""
 "Configure a mount type, driver options and labels. Leave disabled to create "
 "a plain named volume."
 msgstr ""
+"Configurar un tipo de montaje, opciones de controlador y etiquetas. Déjelo "
+"deshabilitado para crear un volumen con nombre simple."
 
 msgid "Connect"
-msgstr ""
+msgstr "Conectar"
 
 msgid "Connect container"
-msgstr ""
+msgstr "Conectar contenedor"
 
 msgid "Container"
 msgstr "Contenedor"
 
 msgid "Container Port"
-msgstr ""
+msgstr "Puerto del contenedor"
 
 msgid "Container Terminals"
-msgstr ""
+msgstr "Terminales de contenedor"
 
 msgid "Container state"
-msgstr ""
+msgstr "Estado del contenedor"
 
 msgid "Containers"
 msgstr "Contenedores"
 
 msgid "Could not connect to Portainer at %s."
-msgstr ""
+msgstr "No se pudo conectar con Portainer en %s."
 
 msgid "Create"
 msgstr "Crear"
 
 msgid "Create .env and compose.yml symlinks"
-msgstr ""
+msgstr "Crear enlaces simbólicos de .env y compose.yml"
 
 msgid "Create bind mount path"
-msgstr ""
+msgstr "Crear ruta de montaje enlazado"
 
 msgid "Create from URL"
 msgstr "Crear desde URL"
@@ -380,7 +403,7 @@ msgid "Create new image tag ..."
 msgstr "Crear nueva etiqueta de la imagen ..."
 
 msgid "Create symlinks"
-msgstr ""
+msgstr "Crear enlaces simbólicos"
 
 msgid "Created"
 msgstr "Creado"
@@ -389,7 +412,7 @@ msgid "Created At"
 msgstr "Creado el "
 
 msgid "Created bind mount path."
-msgstr ""
+msgstr "Ruta de montaje enlazado creada."
 
 msgid "Created config."
 msgstr "Config creado."
@@ -410,19 +433,19 @@ msgid "Created scheduled job."
 msgstr "Trabajo programado creado."
 
 msgid "Created volume."
-msgstr ""
+msgstr "Volumen creado."
 
 msgid "Current"
 msgstr "Actual"
 
 msgid "Current repository"
-msgstr ""
+msgstr "Repositorio actual"
 
 msgid "Current tag"
-msgstr ""
+msgstr "Etiqueta actual"
 
 msgid "Daily"
-msgstr ""
+msgstr "Diariamente"
 
 msgid "Data"
 msgstr "Datos"
@@ -434,21 +457,23 @@ msgstr ""
 
 msgid "Data shared folder must be different than podman shared folder"
 msgstr ""
+"La carpeta compartida de datos debe ser diferente de la carpeta compartida "
+"de Podman"
 
 msgid "Data storage"
-msgstr ""
+msgstr "Almacenamiento de datos"
 
 msgid "Date & Time"
 msgstr "Fecha y Hora"
 
 msgid "Day of month"
-msgstr ""
+msgstr "Día del mes"
 
 msgid "Day of week"
-msgstr ""
+msgstr "Día de la semana"
 
 msgid "December"
-msgstr ""
+msgstr "Diciembre"
 
 msgid "Delete"
 msgstr "Borrar"
@@ -457,16 +482,16 @@ msgid "Delete backup ..."
 msgstr "Borrando Backup ..."
 
 msgid "Delete complete."
-msgstr ""
+msgstr "Eliminación completada."
 
 msgid "Deleting images ..."
-msgstr ""
+msgstr "Eliminando imágenes ..."
 
 msgid "Description"
 msgstr "Descripción"
 
 msgid "Device"
-msgstr ""
+msgstr "Dispositivo"
 
 msgid "Digest"
 msgstr "Digest"
@@ -475,13 +500,13 @@ msgid "Directory does not exist!"
 msgstr "La carpeta no existe!"
 
 msgid "Disable if Portainer uses a self-signed certificate."
-msgstr ""
+msgstr "Deshabilitar si Portainer utiliza un certificado autofirmado."
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Desconectar"
 
 msgid "Disconnect container"
-msgstr ""
+msgstr "Desconectar contenedor"
 
 msgid "Displays containers with a link to cterm exec terminal in a table."
 msgstr "Muestra los contenedores con un enlace a una terminal en una tabla."
@@ -497,18 +522,22 @@ msgid ""
 "backup runs while the containers are live (faster, no downtime), but data "
 "may be inconsistent for running services such as databases."
 msgstr ""
+"No detener los contenedores antes de la copia de seguridad ni iniciarlos "
+"después. La copia de seguridad se ejecuta mientras los contenedores están "
+"activos (más rápido, sin tiempo de inactividad), pero los datos pueden ser "
+"incoherentes en servicios en ejecución como bases de datos."
 
 msgid "Do not use cache when building the image"
-msgstr ""
+msgstr "No usar caché al compilar la imagen"
 
 msgid "Docker config"
-msgstr ""
+msgstr "Configuración de Docker"
 
 msgid "Docker has been restarted."
 msgstr "Docker ha sido reiniciado"
 
 msgid "Docker info"
-msgstr ""
+msgstr "Información de Docker"
 
 msgid "Docker is restarting ..."
 msgstr "Docker se está reiniciando..."
@@ -544,13 +573,13 @@ msgid "Driver"
 msgstr "Driver"
 
 msgid "Driver options"
-msgstr ""
+msgstr "Opciones de controlador"
 
 msgid "Edit"
 msgstr "Editar"
 
 msgid "Edit config."
-msgstr ""
+msgstr "Editar configuración."
 
 msgid "Edit dockerfile."
 msgstr "Editar dockerfile."
@@ -568,7 +597,7 @@ msgid "Edit scheduled job."
 msgstr "Editar trabajo programado"
 
 msgid "Email on error"
-msgstr ""
+msgstr "Enviar correo electrónico en caso de error"
 
 msgid "Enable Docker repo"
 msgstr "Habilitar repositorio Docker"
@@ -577,15 +606,17 @@ msgid "Enable Docker repo ..."
 msgstr "Habilitando repositorio Docker ..."
 
 msgid "Enable IPv6"
-msgstr ""
+msgstr "Habilitar IPv6"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitado"
 
 msgid ""
 "Encryption mode for Borg repository. Changing this requires re-initializing "
 "the repo."
 msgstr ""
+"Modo de cifrado para el repositorio de Borg. Cambiar esto requiere volver a "
+"inicializar el repositorio."
 
 msgid "Env Path"
 msgstr "Ruta de env."
@@ -594,13 +625,13 @@ msgid "Environment"
 msgstr "Environment"
 
 msgid "Every N day of month"
-msgstr ""
+msgstr "Cada N días del mes"
 
 msgid "Every N hour"
-msgstr ""
+msgstr "Cada N horas"
 
 msgid "Every N minute"
-msgstr ""
+msgstr "Cada N minutos"
 
 msgid "Everyone - read/write"
 msgstr "Todos - lectura/escritura"
@@ -614,12 +645,16 @@ msgid ""
 "from the job - use Exclude filter above for that.<br/>e.g. *.log, tmp/*, "
 "cache/<br/>Separate multiple patterns with commas."
 msgstr ""
+"Excluya rutas de archivos o directorios dentro de los volúmenes respaldados "
+"(se pasan como patrones --exclude de rsync/borg).<br/>Esto NO excluye "
+"archivos compose de la tarea; use el filtro de exclusión anterior para "
+"ello.<br/>p. ej., *.log, tmp/*, cache/<br/>Separe varios patrones con comas."
 
 msgid "Exclude filter"
-msgstr ""
+msgstr "Filtro de exclusión"
 
 msgid "Exclude filter (pick files)"
-msgstr ""
+msgstr "Filtro de exclusión (seleccionar archivos)"
 
 msgid ""
 "Exclude specific compose files from this job by matching the compose "
@@ -628,9 +663,14 @@ msgid ""
 "applied after the filter, so you can use * in Filter and exclude specific "
 "files here."
 msgstr ""
+"Excluya archivos compose específicos de esta tarea haciendo coincidir el "
+"nombre de compose.<br/>Admite comodines (*). p. ej., nextcloud o *cloud* o "
+"private*<br/>Separe varios patrones con comas.<br/>Las exclusiones se "
+"aplican después del filtro, por lo que puede usar * en Filtro y excluir "
+"archivos específicos aquí."
 
 msgid "Excludes"
-msgstr ""
+msgstr "Exclusiones"
 
 msgid "Execute scheduled job ..."
 msgstr "Ejecutando trabajo programado ..."
@@ -639,13 +679,13 @@ msgid "Failed"
 msgstr "Falló"
 
 msgid "Failed to create directory '%s'."
-msgstr ""
+msgstr "No se pudo crear el directorio '%s'."
 
 msgid "Failed to pull: %s"
-msgstr ""
+msgstr "No se pudo descargar: %s"
 
 msgid "February"
-msgstr ""
+msgstr "Febrero"
 
 msgid "File"
 msgstr "Archivo"
@@ -663,15 +703,19 @@ msgid "Filter"
 msgstr "Filtro"
 
 msgid "Filter (pick files)"
-msgstr ""
+msgstr "Filtro (seleccionar archivos)"
 
 msgid "Find the next 20 free host ports at or above this number."
 msgstr ""
+"Buscar los siguientes 20 puertos libres del anfitrión a partir de este "
+"número o superiores."
 
 msgid ""
 "Format is key=value. Comma separate multiple entries.<br/>e.g. "
 "com.example.usage=backup,com.example.owner=admin"
 msgstr ""
+"El formato es clave=valor. Separe varias entradas con comas.<br/>p. ej., "
+"com.example.usage=backup,com.example.owner=admin"
 
 msgid ""
 "Format is name=ip. Comma separate multiple entries.<br/>e.g. my-"
@@ -681,7 +725,7 @@ msgstr ""
 "enrutador=192.168.10.5,mi-nas=192.168.20.6"
 
 msgid "Friday"
-msgstr ""
+msgstr "Viernes"
 
 msgid "Gateway"
 msgstr "Puerta de enlace"
@@ -693,51 +737,57 @@ msgid "Global environment variables"
 msgstr "Variables Globales env."
 
 msgid "Group"
-msgstr ""
+msgstr "Grupo"
 
 msgid "Group of directories and files"
 msgstr "Grupo de directorios y archivos"
 
 msgid "Group to own the path. Match the container's PGID where applicable."
 msgstr ""
+"Grupo propietario de la ruta. Haga coincidir el PGID del contenedor cuando "
+"corresponda."
 
 msgid "Host Port"
-msgstr ""
+msgstr "Puerto del anfitrión"
 
 msgid ""
 "Host interface this network is attached to. Use a VLAN sub-interface for "
 "802.1Q tagging, e.g. eth0.10"
 msgstr ""
+"Interfaz del anfitrión a la que está conectada esta red. Use una subinterfaz"
+" VLAN para el etiquetado 802.1Q, p. ej., eth0.10"
 
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 msgid "Hourly"
-msgstr ""
+msgstr "Cada hora"
 
 msgid "ID"
 msgstr "ID"
 
 msgid "IP address"
-msgstr ""
+msgstr "Dirección IP"
 
 msgid "IP range"
 msgstr "Rango de IP"
 
 msgid "IPv6 gateway"
-msgstr ""
+msgstr "Puerta de enlace IPv6"
 
 msgid "IPv6 subnet"
-msgstr ""
+msgstr "Subred IPv6"
 
 msgid "If checked, backup rsync command will include the verbose flag."
 msgstr ""
+"Si está marcado, el comando rsync de copia de seguridad incluirá la opción "
+"detallada."
 
 msgid "Image"
 msgstr "Imagen"
 
 msgid "Image ID"
-msgstr ""
+msgstr "ID de imagen"
 
 msgid "Images"
 msgstr "Imagenes"
@@ -746,7 +796,7 @@ msgid "Import"
 msgstr "Importar"
 
 msgid "Import Dockerfiles from folders ..."
-msgstr ""
+msgstr "Importar Dockerfiles desde carpetas ..."
 
 msgid "Import config files from folders ..."
 msgstr "Importar archivos de configuración desde carpetas..."
@@ -758,18 +808,21 @@ msgid "Import existing compose folders ..."
 msgstr "Importando carpetas compose existentes ..."
 
 msgid "Import from Portainer"
-msgstr ""
+msgstr "Importar desde Portainer"
 
 msgid "Import one"
 msgstr "Importar uno"
 
 msgid "Import stacks from Portainer ..."
-msgstr ""
+msgstr "Importar pilas desde Portainer ..."
 
 msgid ""
 "Imports all standalone compose stacks from Portainer. Stacks already present"
 " in the plugin are skipped. Swarm stacks are not imported."
 msgstr ""
+"Importa todas las pilas compose independientes desde Portainer. Las pilas "
+"que ya están presentes en el complemento se omiten. Las pilas de Swarm no se"
+" importan."
 
 msgid "In Use"
 msgstr "En uso"
@@ -784,34 +837,34 @@ msgid "Installed"
 msgstr "Instalado"
 
 msgid "Internal network"
-msgstr ""
+msgstr "Red interna"
 
 msgid "Invalid %s name."
-msgstr ""
+msgstr "Nombre de %s no válido."
 
 msgid "Invalid JSON response from Portainer: %s"
-msgstr ""
+msgstr "Respuesta JSON no válida de Portainer: %s"
 
 msgid "Invalid backup name!"
-msgstr ""
+msgstr "¡Nombre de copia de seguridad no válido!"
 
 msgid "Invalid compose file path '%s'."
-msgstr ""
+msgstr "Ruta de archivo compose no válida '%s'."
 
 msgid "Invalid image command '%s'."
-msgstr ""
+msgstr "Comando de imagen no válido '%s'."
 
 msgid "Is Latest"
-msgstr ""
+msgstr "Es la última"
 
 msgid "January"
-msgstr ""
+msgstr "Enero"
 
 msgid "July"
-msgstr ""
+msgstr "Julio"
 
 msgid "June"
-msgstr ""
+msgstr "Junio"
 
 msgid "Keep containers running across Docker daemon updates"
 msgstr ""
@@ -819,7 +872,7 @@ msgstr ""
 "demonio Docker"
 
 msgid "Labels"
-msgstr ""
+msgstr "Etiquetas"
 
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
@@ -829,10 +882,10 @@ msgid "Leave blank to use a custom /etc/docker/daemon.json"
 msgstr "Dejar en blanco para usar /etc/docker/daemon.json personalizado"
 
 msgid "Leave unchanged"
-msgstr ""
+msgstr "Dejar sin cambios"
 
 msgid "Leave unchanged ..."
-msgstr ""
+msgstr "Dejar sin cambios ..."
 
 msgid "Live restore"
 msgstr "Restauración en vivo"
@@ -868,15 +921,17 @@ msgid ""
 "Manually assign the subnet, gateway and IP range. Leave disabled to let "
 "Docker allocate addresses automatically."
 msgstr ""
+"Asignar manualmente la subred, la puerta de enlace y el rango IP. Déjelo "
+"deshabilitado para que Docker asigne direcciones automáticamente."
 
 msgid "March"
-msgstr ""
+msgstr "Marzo"
 
 msgid "Max Size"
 msgstr "Tamaño Max."
 
 msgid "May"
-msgstr ""
+msgstr "Mayo"
 
 msgid "Mem %"
 msgstr "Mem %"
@@ -891,28 +946,28 @@ msgid "Message"
 msgstr "Mensaje"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuto"
 
 msgid "Mixed"
 msgstr "Mezcla"
 
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 msgid "Monday"
-msgstr ""
+msgstr "Lunes"
 
 msgid "Month"
-msgstr ""
+msgstr "Mes"
 
 msgid "Monthly"
-msgstr ""
+msgstr "Mensualmente"
 
 msgid "Mount options"
-msgstr ""
+msgstr "Opciones de montaje"
 
 msgid "Mount type"
-msgstr ""
+msgstr "Tipo de montaje"
 
 msgid "Mountpoint"
 msgstr "Punto de montaje"
@@ -939,34 +994,34 @@ msgid "No Image"
 msgstr "Sin Imagen"
 
 msgid "No cache"
-msgstr ""
+msgstr "Sin caché"
 
 msgid "No compose file found!"
 msgstr "¡No se encontró ningún archivo Compose!"
 
 msgid "No image specified."
-msgstr ""
+msgstr "No se especificó ninguna imagen."
 
 msgid "No name specified!"
 msgstr "¡No se ha especificado el nombre!"
 
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 msgid "None (local storage)"
-msgstr ""
+msgstr "Ninguno (almacenamiento local)"
 
 msgid "Not installed"
 msgstr "No Instalado"
 
 msgid "November"
-msgstr ""
+msgstr "Noviembre"
 
 msgid "Number of Borg backups to keep."
-msgstr ""
+msgstr "Número de copias de seguridad de Borg que se conservarán."
 
 msgid "October"
-msgstr ""
+msgstr "Octubre"
 
 msgid ""
 "Only alphanumeric (a-zA-Z), underscore (_), dash (-), commas (,), and "
@@ -976,7 +1031,7 @@ msgstr ""
 "guiones (-), comas (,) y asteriscos (*)!"
 
 msgid "Only send an email if the job exits with an error."
-msgstr ""
+msgstr "Enviar un correo electrónico solo si la tarea finaliza con un error."
 
 msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
@@ -989,16 +1044,23 @@ msgstr ""
 
 msgid "Optional. Assign a static IP from the network subnet, e.g. 172.20.0.10"
 msgstr ""
+"Opcional. Asigne una IP estática de la subred de red, p. ej., 172.20.0.10"
 
 msgid ""
 "Optionally pick specific compose files from the list. Your selection is "
 "merged with the Filter patterns above (combined and de-duplicated)."
 msgstr ""
+"Opcionalmente, seleccione archivos compose específicos de la lista. Su "
+"selección se fusiona con los patrones de Filtro anteriores (combinados y sin"
+" duplicados)."
 
 msgid ""
 "Optionally pick specific compose files to exclude. Your selection is merged "
 "with the Exclude filter patterns above (combined and de-duplicated)."
 msgstr ""
+"Opcionalmente, seleccione archivos compose específicos para excluir. Su "
+"selección se fusiona con los patrones de Filtro de exclusión anteriores "
+"(combinados y sin duplicados)."
 
 msgid "Override"
 msgstr "Anular"
@@ -1016,22 +1078,29 @@ msgid "Overrides"
 msgstr "Ignorar"
 
 msgid "Owner"
-msgstr ""
+msgstr "Propietario"
 
 msgid "Owner - read/write, Group - no access, Others - no access"
 msgstr ""
+"Propietario - lectura/escritura, Grupo - sin acceso, Otros - sin acceso"
 
 msgid "Owner - read/write, Group - read-only, Others - no access"
 msgstr ""
+"Propietario - lectura/escritura, Grupo - solo lectura, Otros - sin acceso"
 
 msgid "Owner - read/write, Group - read-only, Others - read-only"
 msgstr ""
+"Propietario - lectura/escritura, Grupo - solo lectura, Otros - solo lectura"
 
 msgid "Owner - read/write, Group - read/write, Others - no access"
 msgstr ""
+"Propietario - lectura/escritura, Grupo - lectura/escritura, Otros - sin "
+"acceso"
 
 msgid "Owner - read/write, Group - read/write, Others - read-only"
 msgstr ""
+"Propietario - lectura/escritura, Grupo - lectura/escritura, Otros - solo "
+"lectura"
 
 msgid "Owner of directories and files"
 msgstr "Propietario de los directorios y archivos"
@@ -1040,7 +1109,7 @@ msgid "PIDs"
 msgstr "PIDs"
 
 msgid "Parent"
-msgstr ""
+msgstr "Principal"
 
 msgid "Parent network"
 msgstr "Tarjeta de red principal"
@@ -1050,39 +1119,42 @@ msgid ""
 "addr=192.168.1.10,rw,nfsvers=4<br/>CIFS e.g. "
 "username=user,password=secret,vers=3.0"
 msgstr ""
+"Se pasa como la opción de controlador 'o'.<br/>NFS p. ej., "
+"addr=192.168.1.10,rw,nfsvers=4<br/>CIFS p. ej., "
+"username=user,password=secret,vers=3.0"
 
 msgid "Passphrase for Borg encryption."
-msgstr ""
+msgstr "Frase de contraseña para el cifrado de Borg."
 
 msgid "Password"
-msgstr ""
+msgstr "Contraseña"
 
 msgid "Path"
 msgstr "Ruta"
 
 msgid "Path source"
-msgstr ""
+msgstr "Ruta de origen"
 
 msgid "Path to script that will be executed after backup"
-msgstr ""
+msgstr "Ruta al script que se ejecutará después de la copia de seguridad"
 
 msgid "Path to script that will be executed before backup"
-msgstr ""
+msgstr "Ruta al script que se ejecutará antes de la copia de seguridad"
 
 msgid "Permissions"
-msgstr ""
+msgstr "Permisos"
 
 msgid "Permissions must be an octal value, e.g. 755."
-msgstr ""
+msgstr "Los permisos deben ser un valor octal, p. ej., 755."
 
 msgid "Permissions of directories and files"
 msgstr "Permisos de los directorios y archivos"
 
 msgid "Please provide an absolute path."
-msgstr ""
+msgstr "Proporcione una ruta absoluta."
 
 msgid "Please select a shared folder."
-msgstr ""
+msgstr "Seleccione una carpeta compartida."
 
 msgid "Please set shared folder for backups."
 msgstr "Seleccione una carpeta compartida para backup."
@@ -1098,43 +1170,43 @@ msgid "Podman storage"
 msgstr "Almacenamiento de Podman"
 
 msgid "Portainer API request failed: %s"
-msgstr ""
+msgstr "Error en la solicitud a la API de Portainer: %s"
 
 msgid "Portainer URL"
-msgstr ""
+msgstr "URL de Portainer"
 
 msgid "Portainer authentication failed. Check your credentials."
-msgstr ""
+msgstr "Error de autenticación de Portainer. Compruebe sus credenciales."
 
 msgid "Ports"
 msgstr "Puertos"
 
 msgid "Post-backup script"
-msgstr ""
+msgstr "Script posterior a la copia de seguridad"
 
 msgid "Pre-backup script"
-msgstr ""
+msgstr "Script previo a la copia de seguridad"
 
 msgid "Preview"
-msgstr ""
+msgstr "Vista previa"
 
 msgid "Preview Import"
-msgstr ""
+msgstr "Vista previa de importación"
 
 msgid "Preview import ..."
-msgstr ""
+msgstr "Vista previa de importación ..."
 
 msgid "Preview import from folder ..."
-msgstr ""
+msgstr "Vista previa de importación desde carpeta ..."
 
 msgid "Project"
 msgstr "Proyecto"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocolo"
 
 msgid "Provide either an API key or a username and password."
-msgstr ""
+msgstr "Proporcione una clave de API o un nombre de usuario y una contraseña."
 
 msgid "Prune"
 msgstr "Limpiar"
@@ -1149,17 +1221,22 @@ msgid ""
 "Prune all dangling images.<br/>Does not use filter. Will run docker image "
 "prune -f"
 msgstr ""
+"Purgar todas las imágenes huérfanas.<br/>No usa filtro. Ejecutará docker "
+"image prune -f"
 
 msgid "Prune builder cache"
-msgstr ""
+msgstr "Purgar caché del compilador"
 
 msgid ""
 "Prune the Docker build cache after building. Runs docker builder prune -f. "
 "Applies system-wide, not filtered by compose file."
 msgstr ""
+"Purgar la caché de compilación de Docker después de compilar. Ejecuta docker"
+" builder prune -f. Se aplica a todo el sistema, no se filtra por archivo "
+"compose."
 
 msgid "Pull"
-msgstr ""
+msgstr "Descargar"
 
 msgid "Pull and Build"
 msgstr "Pull and Build"
@@ -1168,7 +1245,7 @@ msgid "Pull and Build ..."
 msgstr "Publicar y Compilar ..."
 
 msgid "Pull image with tag ..."
-msgstr ""
+msgstr "Descargar imagen con etiqueta ..."
 
 msgid "Push"
 msgstr "Push"
@@ -1180,9 +1257,10 @@ msgid ""
 "Recommended. Generate one in Portainer under Account Settings → Access "
 "tokens."
 msgstr ""
+"Recomendado. Genere uno en Portainer en Account Settings → Access tokens."
 
 msgid "Refusing to operate on the protected system path '%s'."
-msgstr ""
+msgstr "Se rechaza operar en la ruta protegida del sistema '%s'."
 
 msgid "Reinstall Docker"
 msgstr "Reinstalar Docker"
@@ -1191,7 +1269,7 @@ msgid "Reinstall Docker ..."
 msgstr "Reinstalando Docker ..."
 
 msgid "Relative path"
-msgstr ""
+msgstr "Ruta relativa"
 
 msgid "Repo"
 msgstr "Repositorio"
@@ -1221,6 +1299,8 @@ msgid ""
 "Restrict external access. Containers can talk to each other, but the network"
 " is not reachable from outside the host."
 msgstr ""
+"Restringir el acceso externo. Los contenedores pueden comunicarse entre sí, "
+"pero no se puede acceder a la red desde fuera del anfitrión."
 
 msgid "Run"
 msgstr "ejecutandose"
@@ -1229,7 +1309,7 @@ msgid "Run config"
 msgstr "Ejecutar configuración"
 
 msgid "Run docker compose build"
-msgstr ""
+msgstr "Ejecutar docker compose build"
 
 msgid ""
 "Run docker compose config to automatically check syntax when saving file"
@@ -1241,18 +1321,21 @@ msgid "Running For"
 msgstr "Ejecutado por"
 
 msgid "Saturday"
-msgstr ""
+msgstr "Sábado"
 
 msgid ""
 "Scan a folder recursively for compose files and preview what would be "
 "imported, without making any changes."
 msgstr ""
+"Analizar una carpeta de forma recursiva en busca de archivos compose y "
+"obtener una vista previa de lo que se importaría, sin realizar ningún "
+"cambio."
 
 msgid "Schedule"
 msgstr "Tarea programada"
 
 msgid "Scheduling"
-msgstr ""
+msgstr "Programación"
 
 msgid "Script"
 msgstr "Script"
@@ -1267,12 +1350,14 @@ msgid "Scripts"
 msgstr "Scripts"
 
 msgid "Search"
-msgstr ""
+msgstr "Buscar"
 
 msgid ""
 "Seconds to wait before starting Docker/Podman on boot. Use this if "
 "containers fail to start because storage is not ready in time."
 msgstr ""
+"Segundos de espera antes de iniciar Docker/Podman al arrancar. Úselo si los "
+"contenedores no se inician porque el almacenamiento no está listo a tiempo."
 
 msgid "Select a group ..."
 msgstr "Seleccionar un grupo ..."
@@ -1281,26 +1366,30 @@ msgid ""
 "Select a shared folder to set the Docker storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
+"Seleccione una carpeta compartida para establecer la ruta de almacenamiento "
+"de Docker. Desmárquelo para introducir una ruta manualmente."
 
 msgid ""
 "Select a shared folder to set the Podman storage path. Uncheck to enter a "
 "path manually."
 msgstr ""
+"Seleccione una carpeta compartida para establecer la ruta de almacenamiento "
+"de Podman. Desmárquelo para introducir una ruta manualmente."
 
 msgid "Select a user ..."
 msgstr "Seleccionar un Usuario ..."
 
 msgid "Send command output via email"
-msgstr ""
+msgstr "Enviar la salida del comando por correo electrónico"
 
 msgid "Send email"
-msgstr ""
+msgstr "Enviar correo electrónico"
 
 msgid "Send email on error only"
-msgstr ""
+msgstr "Enviar correo electrónico solo en caso de error"
 
 msgid "September"
-msgstr ""
+msgstr "Septiembre"
 
 msgid "Service"
 msgstr "Servicio"
@@ -1318,7 +1407,7 @@ msgid "Shared folder"
 msgstr "Carpeta compartida"
 
 msgid "Shared folder + relative path"
-msgstr ""
+msgstr "Carpeta compartida + ruta relativa"
 
 msgid "Show all file changes ..."
 msgstr "Mostrar todos los cambios de archivos …"
@@ -1330,7 +1419,7 @@ msgid "Show commands"
 msgstr "Mostrar comandos"
 
 msgid "Show config changes"
-msgstr ""
+msgstr "Mostrar cambios de configuración"
 
 msgid "Show docker command for task in task dialog"
 msgstr ""
@@ -1346,22 +1435,22 @@ msgid "Size"
 msgstr "Tamaño"
 
 msgid "Skip container stop/start"
-msgstr ""
+msgstr "Omitir detención/inicio de contenedores"
 
 msgid "Source and target image are required."
-msgstr ""
+msgstr "Se requieren las imágenes de origen y de destino."
 
 msgid "Start"
-msgstr ""
+msgstr "Iniciar"
 
 msgid "Start all compose files"
-msgstr ""
+msgstr "Iniciar todos los archivos compose"
 
 msgid "Start delay"
-msgstr ""
+msgstr "Retraso de inicio"
 
 msgid "Starting port"
-msgstr ""
+msgstr "Puerto inicial"
 
 msgid "State"
 msgstr "Estado"
@@ -1373,10 +1462,10 @@ msgid "Status"
 msgstr "Estado"
 
 msgid "Stop"
-msgstr ""
+msgstr "Detener"
 
 msgid "Stop all compose files"
-msgstr ""
+msgstr "Detener todos los archivos compose"
 
 msgid "Stopped"
 msgstr "Parado"
@@ -1385,21 +1474,23 @@ msgid ""
 "Subdirectory created under the shared folder. Leave empty to use the shared "
 "folder root.<br/>e.g. plex/config"
 msgstr ""
+"Subdirectorio creado dentro de la carpeta compartida. Déjelo vacío para usar"
+" la raíz de la carpeta compartida.<br/>p. ej., plex/config"
 
 msgid "Subnet"
 msgstr "SubRed"
 
 msgid "Suggest free host ports ..."
-msgstr ""
+msgstr "Sugerir puertos libres del anfitrión ..."
 
 msgid "Suggest free ports"
-msgstr ""
+msgstr "Sugerir puertos libres"
 
 msgid "Suggested free host ports ..."
-msgstr ""
+msgstr "Puertos libres del anfitrión sugeridos ..."
 
 msgid "Sunday"
-msgstr ""
+msgstr "Domingo"
 
 msgid "Sync changes from file"
 msgstr "sincronizar desde el archivo."
@@ -1414,19 +1505,19 @@ msgid "Tag"
 msgstr "Etiqueta"
 
 msgid "Tag to pull, e.g. latest, stable or 1.2.3"
-msgstr ""
+msgstr "Etiqueta para descargar, p. ej., latest, stable o 1.2.3"
 
 msgid "Tags"
 msgstr "Etiquetas"
 
 msgid "Target repo"
-msgstr ""
+msgstr "Repositorio de destino"
 
 msgid "Target repository"
-msgstr ""
+msgstr "Repositorio de destino"
 
 msgid "Target tag"
-msgstr ""
+msgstr "Etiqueta de destino"
 
 msgid "Terminal"
 msgstr "Terminal"
@@ -1438,11 +1529,15 @@ msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
 msgstr ""
+"La ruta absoluta de la carpeta compartida seleccionada se usará como la ruta"
+" de almacenamiento de Docker al guardar."
 
 msgid ""
 "The absolute path of the selected shared folder will be used as the Podman "
 "storage path when saved."
 msgstr ""
+"La ruta absoluta de la carpeta compartida seleccionada se usará como la ruta"
+" de almacenamiento de Podman al guardar."
 
 msgid "The config file will be created in this compose file's directory."
 msgstr ""
@@ -1454,51 +1549,72 @@ msgstr ""
 "El campo solo debe contener * o una lista de valores separados por comas."
 
 msgid "The path must be absolute."
-msgstr ""
+msgstr "La ruta debe ser absoluta."
 
 msgid "The path must not contain '..' components."
-msgstr ""
+msgstr "La ruta no debe contener componentes '..'."
 
 msgid "The postbackup script does not exist!"
-msgstr ""
+msgstr "¡El script posterior a la copia de seguridad no existe!"
 
 msgid "The prebackup script does not exist!"
-msgstr ""
+msgstr "¡El script previo a la copia de seguridad no existe!"
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
 "file permissions, which are required by this plugin."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no "
+"admite permisos de archivos de Linux, los cuales son requeridos por este "
+"complemento."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support file "
 "locking, which is required by Compose and many container applications."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no "
+"admite el bloqueo de archivos, el cual es requerido por Compose y muchas "
+"aplicaciones de contenedores."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support hard "
 "links, which are required by some container applications."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no "
+"admite enlaces duros, los cuales son requeridos por algunas aplicaciones de "
+"contenedores."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support named "
 "pipes (FIFOs), which are required by some container applications."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no "
+"admite tuberías con nombre (FIFO), las cuales son requeridas por algunas "
+"aplicaciones de contenedores."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support "
 "symbolic links, which are required by Docker and container applications."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no "
+"admite enlaces simbólicos, los cuales son requeridos por Docker y las "
+"aplicaciones de contenedores."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) is not writable. Verify "
 "the filesystem is mounted read-write."
 msgstr ""
+"La carpeta compartida seleccionada para '%s' (sistema de archivos%s) no es "
+"escribible. Verifique que el sistema de archivos esté montado en modo de "
+"lectura y escritura."
 
 msgid ""
 "The volume driver. Use 'local' for host-backed volumes (including NFS/CIFS "
 "mounts), or the name of an installed volume plugin."
 msgstr ""
+"El controlador de volumen. Use 'local' para volúmenes respaldados por el "
+"anfitrión (incluidos montajes NFS/CIFS), o el nombre de un complemento de "
+"volumen instalado."
 
 msgid "This is the filename. This should not be a path."
 msgstr "Este es el nombre del archivo. No debe ser una ruta."
@@ -1508,6 +1624,9 @@ msgid ""
 "path.<br/>It will not import any Dockerfiles that already exist in the "
 "plugin."
 msgstr ""
+"Esto importará los archivos Dockerfile encontrados en las subcarpetas de la "
+"ruta seleccionada.<br/>No importará ningún archivo Dockerfile que ya exista "
+"en el complemento."
 
 msgid ""
 "This will import config files in from the selected folder.<br/>It will not "
@@ -1529,21 +1648,24 @@ msgid ""
 "recursively).<br/>It will not import any compose files that already exist in"
 " the plugin."
 msgstr ""
+"Esto importará uno o más archivos compose en las subcarpetas (analizadas de "
+"forma recursiva).<br/>No importará ningún archivo compose que ya exista en "
+"el complemento."
 
 msgid "Thursday"
-msgstr ""
+msgstr "Jueves"
 
 msgid "Time of execution"
-msgstr ""
+msgstr "Hora de ejecución"
 
 msgid "Timeout"
-msgstr ""
+msgstr "Tiempo de espera"
 
 msgid "Tools"
 msgstr "Herramientas"
 
 msgid "Tuesday"
-msgstr ""
+msgstr "Martes"
 
 msgid "URL"
 msgstr "URL"
@@ -1552,7 +1674,7 @@ msgid "URL hostname"
 msgstr "URL hostname"
 
 msgid "Unexpected response from Portainer API."
-msgstr ""
+msgstr "Respuesta inesperada de la API de Portainer."
 
 msgid ""
 "Units in GB. Backup will skip volumes larger than this size.<br/>Set to 0 "
@@ -1571,12 +1693,16 @@ msgid "Up"
 msgstr "Up"
 
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 msgid ""
 "Update all images in compose file. Will recreate containers after update if "
 "running.<br/>Update will always run after backup if backup is enabled."
 msgstr ""
+"Actualizar todas las imágenes del archivo compose. Volverá a crear los "
+"contenedores después de actualizar si están en ejecución.<br/>La "
+"actualización siempre se ejecutará después de la copia de seguridad si la "
+"copia de seguridad está habilitada."
 
 msgid "Uptime"
 msgstr "Tiempo en servicio"
@@ -1585,22 +1711,24 @@ msgid "Use podman"
 msgstr "Usar Podman"
 
 msgid "Use shared folder"
-msgstr ""
+msgstr "Usar carpeta compartida"
 
 msgid "Used only if no API key is provided."
-msgstr ""
+msgstr "Se usa solo si no se proporciona una clave de API."
 
 msgid "User to own the path. Match the container's PUID where applicable."
 msgstr ""
+"Usuario propietario de la ruta. Coincida con el PUID del contenedor cuando "
+"corresponda."
 
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 msgid "Verbose"
-msgstr ""
+msgstr "Detallado"
 
 msgid "Verify SSL certificate"
-msgstr ""
+msgstr "Verificar certificado SSL"
 
 msgid "Version"
 msgstr "Versión"
@@ -1612,27 +1740,29 @@ msgid "Volume"
 msgstr "Volumen"
 
 msgid "Volume path excludes"
-msgstr ""
+msgstr "Exclusiones de ruta de volumen"
 
 msgid "Volumes"
 msgstr "Volumenes"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "Miércoles"
 
 msgid "Weekly"
-msgstr ""
+msgstr "Semanalmente"
 
 msgid ""
 "With the 'local' driver, mount a remote share instead of using local "
 "storage."
 msgstr ""
+"Con el controlador 'local', monte un recurso compartido remoto en lugar de "
+"usar almacenamiento local."
 
 msgid "Yearly"
-msgstr ""
+msgstr "Anualmente"
 
 msgid "You must select at least one action type!"
-msgstr ""
+msgstr "¡Debe seleccionar al menos un tipo de acción!"
 
 msgid "and not running"
 msgstr "y no en ejecución"
@@ -1707,10 +1837,10 @@ msgid "docker logs ..."
 msgstr "logs del docker ..."
 
 msgid "docker network connect ..."
-msgstr ""
+msgstr "docker network connect ..."
 
 msgid "docker network disconnect ..."
-msgstr ""
+msgstr "docker network disconnect ..."
 
 msgid "docker network inspect ..."
 msgstr "docker network inspect ..."
@@ -1758,10 +1888,10 @@ msgid "e.g. 172.20.10.128/25"
 msgstr "ej:. 172.20.10.128/25"
 
 msgid "e.g. 2001:db8:abcd::/64 or fd00::/64"
-msgstr ""
+msgstr "p. ej., 2001:db8:abcd::/64 o fd00::/64"
 
 msgid "e.g. 2001:db8:abcd::1"
-msgstr ""
+msgstr "p. ej., 2001:db8:abcd::1"
 
 msgid "file not found!"
 msgstr "¡Archivo no encontrado!"
@@ -1785,7 +1915,7 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid "not installed"
-msgstr ""
+msgstr "no instalado"
 
 msgid "omv-extras wiki"
 msgstr "omv-extras wiki"
@@ -1803,13 +1933,13 @@ msgid "pull image+tag"
 msgstr "Descargar imagen con etiqueta"
 
 msgid "repokey"
-msgstr ""
+msgstr "repokey"
 
 msgid "restart"
 msgstr "restart"
 
 msgid "running"
-msgstr ""
+msgstr "en ejecución"
 
 msgid "show file changes"
 msgstr "Mostrar cambios en archivos"
@@ -1821,10 +1951,10 @@ msgid "stop"
 msgstr "stop"
 
 msgid "stopped"
-msgstr ""
+msgstr "detenido"
 
 msgid "unknown"
-msgstr ""
+msgstr "desconocido"
 
 msgid "up"
 msgstr "up"
