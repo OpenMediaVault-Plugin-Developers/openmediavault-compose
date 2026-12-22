@@ -2512,6 +2512,9 @@ if list_field "getRepoList" "repo" "127.0.0.1:1" "repo" \
 else
     _pass "repoLogin (unreachable registry) adds no repo"
 fi
+# No saved login and no registry: the test must fail, not wait for input.
+assert_rpc_bg "repoTest (no saved login) reports a failure" "Compose" "repoTest" \
+    '{"repo":"127.0.0.1:1"}' "login test failed"
 assert_rpc "repoLogout" "Compose" "repoLogout" '{"repo":"127.0.0.1:1"}'
 REPO_OUT=$(omv-rpc -u admin "Compose" "repoLogout" '{"repo":"127.0.0.1:1'"'"'x"}' 2>&1)
 if echo "$REPO_OUT" | grep -qi "syntax error\|unterminated"; then
