@@ -22,6 +22,27 @@ data:
         prop: repo
         flexGrow: 4
         sortable: true
+      - name: _("Status")
+        prop: status
+        flexGrow: 1
+        sortable: true
+        cellTemplateName: chip
+        cellTemplateConfig:
+          map:
+            OK:
+              value: _("OK")
+              class: omv-background-color-pair-green
+            FAILED:
+              value: _("Failed")
+              class: omv-background-color-pair-red
+            UNTESTED:
+              value: _("Not tested")
+              class: omv-background-color-pair-blue
+      - name: _("Last checked")
+        prop: checked
+        flexGrow: 2
+        sortable: true
+        cellTemplateName: localeDateTime
     actions:
       - type: iconButton
         icon: mdi:login
@@ -51,6 +72,25 @@ data:
                   request:
                     service: Compose
                     method: repoLogin
+                    progressMessage: _("Logging in ...")
+                    successNotification: _("Login succeeded.")
+      - type: iconButton
+        icon: mdi:connection
+        tooltip: _("Test login")
+        enabledConstraints:
+          minSelected: 1
+          maxSelected: 1
+        execute:
+          type: taskDialog
+          taskDialog:
+            config:
+              title: _("Test login ...")
+              startOnInit: true
+              request:
+                service: Compose
+                method: repoTest
+                params:
+                  repo: "{{ _selected[0].repo }}"
       - type: iconButton
         icon: mdi:logout
         tooltip: _("Logout")

@@ -30,6 +30,7 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
     private $cacheFileNetworksInspect = '/var/cache/openmediavault/compose_cache_networks_inspect.json';
     private $cacheFileVolumes = '/var/cache/openmediavault/compose_cache_volumes.json';
     private $cacheFileContainers = '/var/cache/openmediavault/compose_cache_containers.json';
+    private $repoStatusFile = '/var/cache/openmediavault/compose_repo_status.json';
     private $cacheImagesExampleList = '/var/www/openmediavault/assets/composeImages';
     private $podmanSockPath = 'unix:///run/podman/podman.sock';
 
@@ -145,6 +146,7 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
 
         $this->registerMethod('getRepoList');
         $this->registerMethod('repoLogin');
+        $this->registerMethod('repoTest');
         $this->registerMethod('repoLogout');
 
         $this->registerMethod('getUsedPorts');
@@ -632,16 +634,21 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
             return $cache;
         }
         $db = \OMV\Config\Database::getInstance();
-        $sfConfig = $db->get("conf.system.sharedfolder");
+        // Do not use ShareMgmt::getPath here. It throws if a shared folder
+        // references a mount point that no longer exists. Skip such orphaned
+        // shared folders like 10compose.sls does.
+        $mounts = [];
+        foreach ($db->get("conf.system.filesystem.mountpoint") as $mp) {
+            $mounts[$mp->get('uuid')] = $mp->get('dir');
+        }
         $map = [];
-        foreach ($sfConfig as $sf) {
-            $name = $sf->get('name');
-            $uuid = is_array($sf) ? $sf['uuid'] : $sf->get('uuid');
-            $path = \OMV\Rpc\Rpc::call("ShareMgmt", "getPath", ["uuid" => $uuid], $context);
-            if ($path === null) {
+        foreach ($db->get("conf.system.sharedfolder") as $sf) {
+            $mntref = $sf->get('mntentref');
+            if (!isset($mounts[$mntref])) {
                 continue;
             }
-            $map[$name] = rtrim($path, '/');
+            $path = build_path(DIRECTORY_SEPARATOR, $mounts[$mntref], $sf->get('reldirpath'));
+            $map[$sf->get('name')] = rtrim($path, '/');
         }
         $cache = $map;
         return $cache;
@@ -5157,6 +5164,37 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         );
     }
 
+    // The same registry can be entered in several ways, e.g. "ghcr.io" and
+    // "https://ghcr.io/". An empty name means Docker Hub.
+    private function getRepoKey(string $repo): string
+    {
+        $host = preg_replace('#^https?://#i', '', trim($repo));
+        $host = strtolower(explode('/', $host)[0]);
+        return in_array($host, ['', 'index.docker.io'], true) ? 'docker.io' : $host;
+    }
+
+    private function getRepoStatus(): array
+    {
+        if (!file_exists($this->repoStatusFile)) {
+            return [];
+        }
+        $status = json_decode(file_get_contents($this->repoStatusFile), true);
+        return is_array($status) ? $status : [];
+    }
+
+    // Save the result of a login check. Use NULL to forget the repo.
+    private function setRepoStatus(string $repo, ?string $result): void
+    {
+        $status = $this->getRepoStatus();
+        $key = $this->getRepoKey($repo);
+        if (is_null($result)) {
+            unset($status[$key]);
+        } else {
+            $status[$key] = ['status' => $result, 'checked' => time()];
+        }
+        file_put_contents($this->repoStatusFile, json_encode($status), LOCK_EX);
+    }
+
     public function getRepoList($params, $context)
     {
         // Validate the RPC caller context.
@@ -5164,12 +5202,16 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         // get repos
         $repos = [];
         $repoFile = '/root/.docker/config.json';
+        $status = $this->getRepoStatus();
         if (file_exists($repoFile)) {
             $configData = json_decode(file_get_contents($repoFile), true);
             if (isset($configData['auths']) && is_array($configData['auths'])) {
                 foreach ($configData['auths'] as $repo => $details) {
+                    $check = $status[$this->getRepoKey($repo)] ?? [];
                     $repos[] = [
-                        "repo" => $repo
+                        "repo" => $repo,
+                        "status" => $check['status'] ?? 'UNTESTED',
+                        "checked" => $check['checked'] ?? ''
                     ];
                 }
             }
@@ -5212,6 +5254,44 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         if (0 !== $exitStatus) {
             throw new \OMV\ExecException($cmdLine, $output, $exitStatus);
         }
+        $this->setRepoStatus($params['url'], 'OK');
+    }
+
+    public function repoTest($params, $context)
+    {
+        // Validate the RPC caller context.
+        $this->validateMethodContext($context, ['role' => OMV_ROLE_ADMINISTRATOR]);
+        // Without a username, docker login checks the saved credentials. If
+        // they are rejected it asks for new ones, which fails without a
+        // terminal. The timeout covers logins that wait for a browser.
+        $cmdArgs = [];
+        $cmdArgs[] = 'timeout';
+        $cmdArgs[] = '30';
+        $cmdArgs[] = 'docker';
+        $cmdArgs[] = '--config';
+        $cmdArgs[] = '/root/.docker';
+        $cmdArgs[] = 'login';
+        $cmdArgs[] = escapeshellarg($params['repo']);
+        $cmd = new \OMV\System\Process($cmdArgs);
+        $podman = $this->getPodman($context);
+        if ($podman) {
+            $cmd->setEnv('DOCKER_HOST', $this->podmanSockPath);
+            $cmd->setEnv('PODMAN_COMPOSE_QUIET', '1');
+        }
+        $cmd->setInputFromFile('/dev/null');
+        $cmd->setRedirect2to1();
+        $cmdLine = $cmd->getCommandLine();
+        return $this->execBgProc(function($bgStatusFilename, $bgOutputFilename)
+            use ($cmdLine, $params) {
+                $exitStatus = $this->exec($cmdLine, $output, $bgOutputFilename);
+                $ok = (0 === $exitStatus);
+                $this->setRepoStatus($params['repo'], $ok ? 'OK' : 'FAILED');
+                $msg = $ok ? gettext("The saved login works.") :
+                    gettext("The login test failed.");
+                file_put_contents($bgOutputFilename, PHP_EOL . $msg . PHP_EOL, FILE_APPEND);
+                return $output;
+            }
+        );
     }
 
     public function repoLogout($params, $context)
@@ -5229,6 +5309,7 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
             $cmd->setEnv('PODMAN_COMPOSE_QUIET', '1');
         }
         $cmd->execute($output, $exitStatus);
+        $this->setRepoStatus($params['repo'], null);
     }
 
     private function isResolvedPort($hostPort) {

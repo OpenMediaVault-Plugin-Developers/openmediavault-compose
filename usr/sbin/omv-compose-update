@@ -8,7 +8,7 @@
 # License version 2. This program is licensed "as is" without any
 # warranty of any kind, whether express or implied.
 #
-# version: 0.2.0
+# version: 0.3.0
 
 export LC_ALL=C.UTF-8
 
@@ -17,6 +17,11 @@ declare -i i=0
 declare -i rc=0
 declare -i pullAttempts=3
 declare -i pullRetryDelay=30
+declare -i retryDelay=0
+declare -i failed=0
+declare -i throttled=0
+# seconds to wait before each retry when the registry throttles requests
+declare -a throttleDelays=(5 10 20 40 60)
 declare -A before_versions
 
 . /usr/share/openmediavault/scripts/helper-functions
@@ -29,6 +34,14 @@ _log()
 {
   msg=${1}
   echo "[$(date +'%Y-%m-%d %H:%M:%S%z')] [composeupdate] ${msg}" | tee -a ${logFile} >&2
+}
+
+# Registries such as ghcr.io report short-lived throttling as
+# "toomanyrequests: retry-after: 799.119µs, allowed: 44000/minute".  Only a
+# wait of less than a second counts; a used up pull quota takes much longer.
+_is_throttled()
+{
+  grep -qiE "toomanyrequests.*retry-after: *(0s|[0-9.]+(n|u|µ|μ|m)s)" "${1}"
 }
 
 compose="${1}"
@@ -104,10 +117,12 @@ for image in $(${yq} '.services.[].image | select(. != null)' "${yml}"); do
 done
 
 # pull new images, retry on failure
+# Fewer parallel pulls are less likely to be throttled by the registry.
+export COMPOSE_PARALLEL_LIMIT="${COMPOSE_PARALLEL_LIMIT:-${OMV_COMPOSE_UPDATE_PARALLEL:-2}}"
 pullOut="$(mktemp)"
 attempt=1
 while true; do
-  _log "Pulling new images (attempt ${attempt}/${pullAttempts}) ..."
+  _log "Pulling new images (attempt ${attempt}) ..."
   omv-compose-run "${compose}" pull 2>&1 | tee "${pullOut}"
   pullRc=${PIPESTATUS[0]}
   if [ ${pullRc} -eq 0 ]; then
@@ -117,15 +132,31 @@ while true; do
   while IFS= read -r line; do
     _log "ERROR :: ${line}"
   done < <(grep -iE "error|denied|unauthorized|toomanyrequests|timeout|failed" "${pullOut}")
-  if [ ${attempt} -ge ${pullAttempts} ]; then
-    _log "ERROR :: pull failed after ${pullAttempts} attempts.  Some images were not updated."
-    rc=20
-    break
+  if _is_throttled "${pullOut}"; then
+    # short-lived limit shared by all users of the registry
+    if [ ${throttled} -ge ${#throttleDelays[@]} ]; then
+      _log "ERROR :: registry is still throttling requests after ${attempt} attempts.  Some images were not updated."
+      rc=20
+      break
+    fi
+    # add jitter so systems on the same schedule do not retry together
+    retryDelay=$(( throttleDelays[throttled] + RANDOM % 10 ))
+    (( throttled++ ))
+    _log "Registry is throttling requests."
+  else
+    (( failed++ ))
+    if [ ${failed} -ge ${pullAttempts} ]; then
+      _log "ERROR :: pull failed after ${attempt} attempts.  Some images were not updated."
+      rc=20
+      break
+    fi
+    retryDelay=${pullRetryDelay}
   fi
   (( attempt++ ))
-  _log "Retrying pull in ${pullRetryDelay} seconds ..."
-  sleep ${pullRetryDelay}
+  _log "Retrying pull in ${retryDelay} seconds ..."
+  sleep ${retryDelay}
 done
+unset COMPOSE_PARALLEL_LIMIT
 rm -f "${pullOut}"
 
 # log image versions after update
