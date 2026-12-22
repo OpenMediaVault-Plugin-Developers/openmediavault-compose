@@ -1,3 +1,17 @@
+openmediavault-compose (8.2.11) stable; urgency=low
+
+  * Scheduled updates retry more often when a registry is briefly
+    throttling requests (toomanyrequests)
+  * Scheduled updates pull two images at a time. Add
+    OMV_COMPOSE_UPDATE_PARALLEL environment variable to change it
+  * Add login status and test login button to Repos tab
+  * Show a message when a login on the Repos tab succeeds
+  * Support html in description field on Files tab (#110)
+  * Skip shared folders whose file system no longer exists instead of
+    failing to save or apply changes
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Tue, 22 Dec 2026 15:20:00 +0000
+
 openmediavault-compose (8.2.10) stable; urgency=low
 
   * Set datatable column template to html due to omv 8.9 defaulting to
