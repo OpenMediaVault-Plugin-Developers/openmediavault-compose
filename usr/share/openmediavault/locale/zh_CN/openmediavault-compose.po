@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-22 19:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -168,6 +168,9 @@ msgstr "备份时间"
 msgid "Backup container data."
 msgstr "备份容器数据。"
 
+msgid "Backup shared folder must be different than containerd shared folder"
+msgstr ""
+
 msgid "Backup shared folder must be different than docker shared folder"
 msgstr "备份存储的共享文件夹必须和 docker 存储的共享文件夹不同"
 
@@ -281,6 +284,10 @@ msgstr "停止 Compose"
 
 msgid "Compose Update"
 msgstr "Compose 更新"
+
+msgid ""
+"Compose file shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Compose file shared folder must be different than data shared folder"
 msgstr "Compose 文件存储的共享文件夹必须与 data 存储共享文件夹不同"
@@ -412,6 +419,9 @@ msgstr "每日"
 
 msgid "Data"
 msgstr "数据"
+
+msgid "Data shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Data shared folder must be different than docker shared folder"
 msgstr "数据存储共享文件夹必须和 docker 存储共享文件夹不同"
@@ -983,6 +993,13 @@ msgid "Only send an email if the job exits with an error."
 msgstr "只有在任务出现错误时才发送电子邮件。"
 
 msgid ""
+"Only used by Docker when the containerd image store is enabled. Leave blank "
+"to not manage the root path in /etc/containerd/config.toml. The default path"
+" is /var/lib/containerd. Existing data is not moved and all containers are "
+"restarted when the path is changed."
+msgstr ""
+
+msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
 " CHANGE_TO_COMPOSE_DATA_PATH in compose and env files with this shared "
 "folder path."
@@ -1288,6 +1305,11 @@ msgid ""
 "path manually."
 msgstr "选择一个共享文件夹以设置 Podman 存储路径。取消勾选以手动输入路径。"
 
+msgid ""
+"Select a shared folder to set the containerd storage path. Uncheck to enter "
+"a path manually."
+msgstr ""
+
 msgid "Select a user ..."
 msgstr "选择一个用户 ..."
 
@@ -1450,8 +1472,23 @@ msgid ""
 "storage path when saved."
 msgstr "保存时，所选共享文件夹的绝对路径将作为 Podman 存储路径使用。"
 
+msgid ""
+"The absolute path of the selected shared folder will be used as the "
+"containerd storage path when saved."
+msgstr ""
+
 msgid "The config file will be created in this compose file's directory."
 msgstr "在这个 compose 文件目录会创建配置文件"
+
+msgid ""
+"The containerd storage and Docker storage must be different and not inside "
+"each other."
+msgstr ""
+
+msgid ""
+"The containerd storage must be an absolute path and must not contain quotes,"
+" backslashes or percent signs."
+msgstr ""
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "该字段应该仅包含 * 或以逗号分隔的值。"
@@ -1644,6 +1681,9 @@ msgstr "运行"
 
 msgid "check"
 msgstr "检查"
+
+msgid "containerd storage"
+msgstr ""
 
 msgid "disabled"
 msgstr "停用"

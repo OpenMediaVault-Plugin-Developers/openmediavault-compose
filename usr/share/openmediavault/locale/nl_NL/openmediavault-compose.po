@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-22 19:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/nl/)\n"
@@ -189,6 +189,9 @@ msgstr "Back-uptijd"
 msgid "Backup container data."
 msgstr "Containergegevens back-uppen."
 
+msgid "Backup shared folder must be different than containerd shared folder"
+msgstr ""
+
 msgid "Backup shared folder must be different than docker shared folder"
 msgstr ""
 "De gedeelde map voor backup moet een andere zijn dan de gedeelde map voor "
@@ -308,6 +311,10 @@ msgstr "Compose stoppen"
 
 msgid "Compose Update"
 msgstr "Compose updaten"
+
+msgid ""
+"Compose file shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Compose file shared folder must be different than data shared folder"
 msgstr ""
@@ -446,6 +453,9 @@ msgstr "Dagelijks"
 
 msgid "Data"
 msgstr "Gegevens"
+
+msgid "Data shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Data shared folder must be different than docker shared folder"
 msgstr ""
@@ -867,7 +877,7 @@ msgid "Labels"
 msgstr "Labels"
 
 msgid "Last checked"
-msgstr ""
+msgstr "Laatste controle"
 
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr "Laat leeg om een aangepaste /etc/containers/storage.conf te gebruiken"
@@ -897,7 +907,7 @@ msgid "Logged out."
 msgstr "Uitgelogd."
 
 msgid "Logging in ..."
-msgstr ""
+msgstr "Inloggen…"
 
 msgid "Logging out ..."
 msgstr "Uitloggen…"
@@ -906,7 +916,7 @@ msgid "Login"
 msgstr "Inloggen"
 
 msgid "Login succeeded."
-msgstr ""
+msgstr "Met success ingelogd."
 
 msgid "Login to docker repo ..."
 msgstr "Inloggen op docker repo…"
@@ -1022,7 +1032,7 @@ msgid "Not installed"
 msgstr "Niet geïnstalleerd"
 
 msgid "Not tested"
-msgstr ""
+msgstr "Niet getest"
 
 msgid "November"
 msgstr "November"
@@ -1031,7 +1041,7 @@ msgid "Number of Borg backups to keep."
 msgstr "Aantal te behouden Borg back-ups."
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid "October"
 msgstr "Oktober"
@@ -1045,6 +1055,13 @@ msgstr ""
 
 msgid "Only send an email if the job exits with an error."
 msgstr "Stuur alleen een e-mail als de taak met een fout wordt afgesloten."
+
+msgid ""
+"Only used by Docker when the containerd image store is enabled. Leave blank "
+"to not manage the root path in /etc/containerd/config.toml. The default path"
+" is /var/lib/containerd. Existing data is not moved and all containers are "
+"restarted when the path is changed."
+msgstr ""
 
 msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
@@ -1387,6 +1404,11 @@ msgstr ""
 "Selecteer een gedeelde map om het Podman-opslagpad in te stellen. Verwijder "
 "het vinkje om een pad handmatig in te voeren."
 
+msgid ""
+"Select a shared folder to set the containerd storage path. Uncheck to enter "
+"a path manually."
+msgstr ""
+
 msgid "Select a user ..."
 msgstr "Selecteer een gebruiker…"
 
@@ -1536,10 +1558,10 @@ msgid "Terminal Link"
 msgstr "Terminal-link"
 
 msgid "Test login"
-msgstr ""
+msgstr "Login testen"
 
 msgid "Test login ..."
-msgstr ""
+msgstr "Login testen…"
 
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
@@ -1555,9 +1577,24 @@ msgstr ""
 "Het absolute pad van de geselecteerde gedeelde map wordt gebruikt als het "
 "Podman-opslagpad wanneer het wordt opgeslagen."
 
+msgid ""
+"The absolute path of the selected shared folder will be used as the "
+"containerd storage path when saved."
+msgstr ""
+
 msgid "The config file will be created in this compose file's directory."
 msgstr ""
 "Het config-bestand wordt aangemaakt in de map van dit compose-bestand."
+
+msgid ""
+"The containerd storage and Docker storage must be different and not inside "
+"each other."
+msgstr ""
+
+msgid ""
+"The containerd storage must be an absolute path and must not contain quotes,"
+" backslashes or percent signs."
+msgstr ""
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
@@ -1565,7 +1602,7 @@ msgstr ""
 "bevatten."
 
 msgid "The login test failed."
-msgstr ""
+msgstr "De logintest is mislukt."
 
 msgid "The path must be absolute."
 msgstr "Het pad moet absoluut zijn."
@@ -1580,7 +1617,7 @@ msgid "The prebackup script does not exist!"
 msgstr "Het prebackup-script bestaat niet!"
 
 msgid "The saved login works."
-msgstr ""
+msgstr "De opgeslagen login werkt."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
@@ -1793,6 +1830,9 @@ msgstr "en in uitvoering"
 
 msgid "check"
 msgstr "check"
+
+msgid "containerd storage"
+msgstr ""
 
 msgid "disabled"
 msgstr "disabled"

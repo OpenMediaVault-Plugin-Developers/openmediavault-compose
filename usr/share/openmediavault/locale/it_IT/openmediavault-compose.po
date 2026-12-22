@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-22 19:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/it/)\n"
@@ -189,6 +189,9 @@ msgstr "Orario di backup"
 msgid "Backup container data."
 msgstr "Esegui il backup dei dati del container."
 
+msgid "Backup shared folder must be different than containerd shared folder"
+msgstr ""
+
 msgid "Backup shared folder must be different than docker shared folder"
 msgstr ""
 "La cartella condivisa di backup deve essere diversa da quella condivisa di "
@@ -311,6 +314,10 @@ msgstr "Ferma compose"
 
 msgid "Compose Update"
 msgstr "Aggiorna compose"
+
+msgid ""
+"Compose file shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Compose file shared folder must be different than data shared folder"
 msgstr ""
@@ -450,6 +457,9 @@ msgstr "Giornaliero"
 
 msgid "Data"
 msgstr "Data"
+
+msgid "Data shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Data shared folder must be different than docker shared folder"
 msgstr ""
@@ -785,7 +795,7 @@ msgstr "Sottorete IPv6"
 
 msgid "If checked, backup rsync command will include the verbose flag."
 msgstr ""
-"Selezionato, il comando rsync di backup includerà il flag dettagliato."
+"Se selezionato, il comando rsync di backup includerà il flag dettagliato."
 
 msgid "Image"
 msgstr "Immagine"
@@ -878,7 +888,7 @@ msgid "Labels"
 msgstr "Etichette"
 
 msgid "Last checked"
-msgstr ""
+msgstr "Ultima verifica"
 
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
@@ -909,7 +919,7 @@ msgid "Logged out."
 msgstr "Disconnesso."
 
 msgid "Logging in ..."
-msgstr ""
+msgstr "Accesso in corso..."
 
 msgid "Logging out ..."
 msgstr "Disconnessione in corso..."
@@ -918,7 +928,7 @@ msgid "Login"
 msgstr "Accedi"
 
 msgid "Login succeeded."
-msgstr ""
+msgstr "Accesso riuscito."
 
 msgid "Login to docker repo ..."
 msgstr "Accesso in corso al repository del docker..."
@@ -1035,7 +1045,7 @@ msgid "Not installed"
 msgstr "Non installato"
 
 msgid "Not tested"
-msgstr ""
+msgstr "Non testata"
 
 msgid "November"
 msgstr "Novembre"
@@ -1044,7 +1054,7 @@ msgid "Number of Borg backups to keep."
 msgstr "Numero di backup Borg da conservare"
 
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 msgid "October"
 msgstr "Ottobre"
@@ -1058,6 +1068,13 @@ msgstr ""
 
 msgid "Only send an email if the job exits with an error."
 msgstr "Invia un'email solo se il lavoro termina con un errore."
+
+msgid ""
+"Only used by Docker when the containerd image store is enabled. Leave blank "
+"to not manage the root path in /etc/containerd/config.toml. The default path"
+" is /var/lib/containerd. Existing data is not moved and all containers are "
+"restarted when the path is changed."
+msgstr ""
 
 msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
@@ -1403,6 +1420,11 @@ msgstr ""
 "Seleziona una cartella condivisa per impostare il percorso di archiviazione "
 "Podman. Deseleziona per inserire un percorso manualmente."
 
+msgid ""
+"Select a shared folder to set the containerd storage path. Uncheck to enter "
+"a path manually."
+msgstr ""
+
 msgid "Select a user ..."
 msgstr "Seleziona un utente..."
 
@@ -1554,10 +1576,10 @@ msgid "Terminal Link"
 msgstr "Collegamento terminale"
 
 msgid "Test login"
-msgstr ""
+msgstr "Verifica accesso"
 
 msgid "Test login ..."
-msgstr ""
+msgstr "Verifica accesso..."
 
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
@@ -1573,17 +1595,32 @@ msgstr ""
 "Il percorso assoluto della cartella condivisa selezionata verrà utilizzato "
 "come percorso di archiviazione Podman al salvataggio."
 
+msgid ""
+"The absolute path of the selected shared folder will be used as the "
+"containerd storage path when saved."
+msgstr ""
+
 msgid "The config file will be created in this compose file's directory."
 msgstr ""
 "Il file di configurazione verrà creato nella cartella di questo file di "
 "composizione."
+
+msgid ""
+"The containerd storage and Docker storage must be different and not inside "
+"each other."
+msgstr ""
+
+msgid ""
+"The containerd storage must be an absolute path and must not contain quotes,"
+" backslashes or percent signs."
+msgstr ""
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
 "Il campo deve contenere solo * o un elenco di valori separati da virgole."
 
 msgid "The login test failed."
-msgstr ""
+msgstr "Verifica dell'accesso non riuscita."
 
 msgid "The path must be absolute."
 msgstr "Il percorso deve essere assoluto."
@@ -1598,7 +1635,7 @@ msgid "The prebackup script does not exist!"
 msgstr "Lo script prebackup non esiste!"
 
 msgid "The saved login works."
-msgstr ""
+msgstr "L'accesso salvato funziona."
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
@@ -1807,6 +1844,9 @@ msgstr "e avviato"
 
 msgid "check"
 msgstr "controlla"
+
+msgid "containerd storage"
+msgstr ""
 
 msgid "disabled"
 msgstr "disabilitato"

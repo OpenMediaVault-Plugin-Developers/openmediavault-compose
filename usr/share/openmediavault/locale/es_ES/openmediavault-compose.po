@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-22 19:48+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
@@ -190,6 +190,9 @@ msgstr "Hora de la copia de seguridad"
 msgid "Backup container data."
 msgstr "Hacer copia de seguridad de los datos del contenedor."
 
+msgid "Backup shared folder must be different than containerd shared folder"
+msgstr ""
+
 msgid "Backup shared folder must be different than docker shared folder"
 msgstr ""
 "La carpeta compartida de backup debe ser diferente que la carpeta compartida"
@@ -310,6 +313,10 @@ msgstr "Detener compose"
 
 msgid "Compose Update"
 msgstr "Actualizar Compose"
+
+msgid ""
+"Compose file shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Compose file shared folder must be different than data shared folder"
 msgstr ""
@@ -449,6 +456,9 @@ msgstr "Diariamente"
 
 msgid "Data"
 msgstr "Datos"
+
+msgid "Data shared folder must be different than containerd shared folder"
+msgstr ""
 
 msgid "Data shared folder must be different than docker shared folder"
 msgstr ""
@@ -1056,6 +1066,13 @@ msgid "Only send an email if the job exits with an error."
 msgstr "Enviar un correo electrónico solo si la tarea finaliza con un error."
 
 msgid ""
+"Only used by Docker when the containerd image store is enabled. Leave blank "
+"to not manage the root path in /etc/containerd/config.toml. The default path"
+" is /var/lib/containerd. Existing data is not moved and all containers are "
+"restarted when the path is changed."
+msgstr ""
+
+msgid ""
 "Optional - Location of persistent container data<br/>Only used to substitute"
 " CHANGE_TO_COMPOSE_DATA_PATH in compose and env files with this shared "
 "folder path."
@@ -1398,6 +1415,11 @@ msgstr ""
 "Seleccione una carpeta compartida para establecer la ruta de almacenamiento "
 "de Podman. Desmárquelo para introducir una ruta manualmente."
 
+msgid ""
+"Select a shared folder to set the containerd storage path. Uncheck to enter "
+"a path manually."
+msgstr ""
+
 msgid "Select a user ..."
 msgstr "Seleccionar un Usuario ..."
 
@@ -1567,10 +1589,25 @@ msgstr ""
 "La ruta absoluta de la carpeta compartida seleccionada se usará como la ruta"
 " de almacenamiento de Podman al guardar."
 
+msgid ""
+"The absolute path of the selected shared folder will be used as the "
+"containerd storage path when saved."
+msgstr ""
+
 msgid "The config file will be created in this compose file's directory."
 msgstr ""
 "El archivo de configuración se creará en el directorio de este archivo "
 "Compose."
+
+msgid ""
+"The containerd storage and Docker storage must be different and not inside "
+"each other."
+msgstr ""
+
+msgid ""
+"The containerd storage must be an absolute path and must not contain quotes,"
+" backslashes or percent signs."
+msgstr ""
 
 msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
@@ -1806,6 +1843,9 @@ msgstr "y en ejecución"
 
 msgid "check"
 msgstr "Revisar"
+
+msgid "containerd storage"
+msgstr ""
 
 msgid "disabled"
 msgstr "deshabilitado"
