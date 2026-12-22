@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: BoneNI, 2026\n"
 "Language-Team: Lao (Laos) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/lo_LA/)\n"
@@ -804,6 +804,9 @@ msgstr "ໃຫ້ຄອນເທນເນີເຮັດວຽກຕໍ່ເນ
 msgid "Labels"
 msgstr ""
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr "ປ່ອຍຫວ່າງໄວ້ເພື່ອໃຊ້ /etc/containers/storage.conf ທີ່ກຳນົດເອງ"
 
@@ -831,11 +834,17 @@ msgstr "ຂະໜາດສູງສຸດຂອງໄຟລ໌ລັອກ"
 msgid "Logged out."
 msgstr "ອອກຈາກລະບົບແລ້ວ."
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "ກຳລັງອອກຈາກລະບົບ ..."
 
 msgid "Login"
 msgstr "ເຂົ້າສູ່ລະບົບ"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "ກຳລັງເຂົ້າສູ່ລະບົບ docker repo ..."
@@ -946,11 +955,17 @@ msgstr ""
 msgid "Not installed"
 msgstr "ບໍ່ໄດ້ຕິດຕັ້ງ"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "ພະຈິກ"
 
 msgid "Number of Borg backups to keep."
 msgstr "ຈຳນວນການສຳຮອງຂໍ້ມູນ Borg ທີ່ຈະເກັບໄວ້."
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "ຕຸລາ"
@@ -1420,6 +1435,12 @@ msgstr "ເທີມິນອລ (Terminal)"
 msgid "Terminal Link"
 msgstr "ລິ້ງເທີມິນອລ"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1436,6 +1457,9 @@ msgstr "ໄຟລ໌ຕັ້ງຄ່າຈະຖືກສ້າງຂຶ້ນ
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "ຊ່ອງນີ້ຄວນມີພຽງ * ຫຼື ລາຍການທີ່ຂັ້ນດ້ວຍຈຸດເທົ່ານັ້ນ."
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr ""
 
@@ -1446,6 +1470,9 @@ msgid "The postbackup script does not exist!"
 msgstr ""
 
 msgid "The prebackup script does not exist!"
+msgstr ""
+
+msgid "The saved login works."
 msgstr ""
 
 msgid ""

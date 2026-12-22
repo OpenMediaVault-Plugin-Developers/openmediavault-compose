@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -752,6 +752,9 @@ msgstr ""
 msgid "Labels"
 msgstr ""
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
 
@@ -779,10 +782,16 @@ msgstr ""
 msgid "Logged out."
 msgstr ""
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr ""
 
 msgid "Login"
+msgstr ""
+
+msgid "Login succeeded."
 msgstr ""
 
 msgid "Login to docker repo ..."
@@ -890,10 +899,16 @@ msgstr ""
 msgid "Not installed"
 msgstr ""
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr ""
 
 msgid "Number of Borg backups to keep."
+msgstr ""
+
+msgid "OK"
 msgstr ""
 
 msgid "October"
@@ -1322,6 +1337,12 @@ msgstr ""
 msgid "Terminal Link"
 msgstr ""
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid "The absolute path of the selected shared folder will be used as the Docker storage path when saved."
 msgstr ""
 
@@ -1334,6 +1355,9 @@ msgstr ""
 msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr ""
 
@@ -1344,6 +1368,9 @@ msgid "The postbackup script does not exist!"
 msgstr ""
 
 msgid "The prebackup script does not exist!"
+msgstr ""
+
+msgid "The saved login works."
 msgstr ""
 
 msgid "The shared folder selected for '%s' (%s filesystem) does not support Linux file permissions, which are required by this plugin."

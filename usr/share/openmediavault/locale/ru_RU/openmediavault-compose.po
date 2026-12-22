@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
@@ -859,6 +859,9 @@ msgstr "Сохранять работу контейнеров при обнов
 msgid "Labels"
 msgstr "Метки"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
 "Оставьте пустым, чтобы использовать собственный /etc/containers/storage.conf"
@@ -888,11 +891,17 @@ msgstr "Максимальный размер файла журнала"
 msgid "Logged out."
 msgstr "Выполнен выход."
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "Выход…"
 
 msgid "Login"
 msgstr "Вход"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "Вход в репозиторий Docker…"
@@ -1005,11 +1014,17 @@ msgstr "Нет (локальное хранилище)"
 msgid "Not installed"
 msgstr "Не установлен"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "Ноябрь"
 
 msgid "Number of Borg backups to keep."
 msgstr "Количество резервных копий Borg для хранения."
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "Октябрь"
@@ -1511,6 +1526,12 @@ msgstr "Терминал"
 msgid "Terminal Link"
 msgstr "Ссылка на терминал"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1532,6 +1553,9 @@ msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
 "Поле должно содержать только * или список значений, разделённых запятыми."
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "Путь должен быть абсолютным."
 
@@ -1543,6 +1567,9 @@ msgstr "Скрипт postbackup не существует!"
 
 msgid "The prebackup script does not exist!"
 msgstr "Скрипт prebackup не существует!"
+
+msgid "The saved login works."
+msgstr ""
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -808,6 +808,9 @@ msgstr "在 Docker 守护进程升级时保持容器运行"
 msgid "Labels"
 msgstr "标签"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr "留空以使用自定义文件 /etc/containers/storage.conf"
 
@@ -835,11 +838,17 @@ msgstr "日子文件最大容量"
 msgid "Logged out."
 msgstr "已注销。"
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "注销中 ..."
 
 msgid "Login"
 msgstr "登录"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "登录 docker 源 ..."
@@ -950,11 +959,17 @@ msgstr "无（本地存储）"
 msgid "Not installed"
 msgstr "未安装"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "十一月"
 
 msgid "Number of Borg backups to keep."
 msgstr "Borg 备份保留数量。"
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "十月"
@@ -1419,6 +1434,12 @@ msgstr "终端"
 msgid "Terminal Link"
 msgstr "终端链接"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1435,6 +1456,9 @@ msgstr "在这个 compose 文件目录会创建配置文件"
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "该字段应该仅包含 * 或以逗号分隔的值。"
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "此路径必须是绝对路径。"
 
@@ -1446,6 +1470,9 @@ msgstr "备份后脚本不存在！"
 
 msgid "The prebackup script does not exist!"
 msgstr "备份前脚本不存在！"
+
+msgid "The saved login works."
+msgstr ""
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "

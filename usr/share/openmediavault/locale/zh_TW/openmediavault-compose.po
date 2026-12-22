@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: kochin <kochinc@outlook.com>, 2026\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_TW/)\n"
@@ -806,6 +806,9 @@ msgstr "在 Docker 常駐程式更新期間保持容器運行"
 msgid "Labels"
 msgstr "標記"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr "留空白則使用客製的 /etc/containers/storage.conf"
 
@@ -833,11 +836,17 @@ msgstr "日誌檔的最大容量"
 msgid "Logged out."
 msgstr "已登出。"
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "登出中 …"
 
 msgid "Login"
 msgstr "登入"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "登入 docker 映像庫中 ..."
@@ -908,6 +917,7 @@ msgid ""
 "NFS: addr:/export/path, e.g. :/export/share (host comes from "
 "options).<br/>CIFS: //server/share"
 msgstr ""
+"NFS：addr:/export/path，例如 :/export/share (主機從選項取得)。<br/>CIFS：//server/share"
 
 msgid "Name"
 msgstr "名稱"
@@ -948,11 +958,17 @@ msgstr "無 (本地儲存)"
 msgid "Not installed"
 msgstr "未安裝"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "十一月"
 
 msgid "Number of Borg backups to keep."
 msgstr "要保留的 Borg 備份數目。"
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "十月"
@@ -1417,6 +1433,12 @@ msgstr "終端機"
 msgid "Terminal Link"
 msgstr "終端機連結"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1433,6 +1455,9 @@ msgstr "配置檔案將被建立於此 compse 檔案所在的目錄中。"
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "此欄位應該只含有 * 或一個以逗號分隔的數值列表。"
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "此路徑必須為絕對。"
 
@@ -1444,6 +1469,9 @@ msgstr "備份後腳本程式不存在！"
 
 msgid "The prebackup script does not exist!"
 msgstr "備份前腳本程式不存在！"
+
+msgid "The saved login works."
+msgstr ""
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "

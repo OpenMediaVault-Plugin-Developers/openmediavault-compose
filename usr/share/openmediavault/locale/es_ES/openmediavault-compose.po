@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Heather Freelig, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/es/)\n"
@@ -540,7 +540,7 @@ msgid "Docker info"
 msgstr "Información de Docker"
 
 msgid "Docker is restarting ..."
-msgstr "Docker se está reiniciando..."
+msgstr "Docker se está reiniciando ..."
 
 msgid "Docker on OMV"
 msgstr "Docker en OMV"
@@ -874,6 +874,9 @@ msgstr ""
 msgid "Labels"
 msgstr "Etiquetas"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
 "Déjelo en blanco para utilizar un /etc/containers/storage.conf personalizado"
@@ -902,11 +905,17 @@ msgstr "Tamaño máximo del archivo de registro"
 msgid "Logged out."
 msgstr "Sesión cerrada."
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "Cerrando sesión ..."
 
 msgid "Login"
 msgstr "Iniciar sesión"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "Iniciar sesión en el repositorio Docker …"
@@ -979,6 +988,8 @@ msgid ""
 "NFS: addr:/export/path, e.g. :/export/share (host comes from "
 "options).<br/>CIFS: //server/share"
 msgstr ""
+"NFS: addr:/export/path, p. ej. :/export/share (el host procede de las "
+"opciones).<br/>CIFS: //server/share"
 
 msgid "Name"
 msgstr "Nombre"
@@ -1019,11 +1030,17 @@ msgstr "Ninguno (almacenamiento local)"
 msgid "Not installed"
 msgstr "No Instalado"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "Noviembre"
 
 msgid "Number of Borg backups to keep."
 msgstr "Número de copias de seguridad de Borg que se conservarán."
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "Octubre"
@@ -1530,6 +1547,12 @@ msgstr "Terminal"
 msgid "Terminal Link"
 msgstr "Enlace a Terminal"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1553,6 +1576,9 @@ msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
 "El campo solo debe contener * o una lista de valores separados por comas."
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "La ruta debe ser absoluta."
 
@@ -1564,6 +1590,9 @@ msgstr "¡El script posterior a la copia de seguridad no existe!"
 
 msgid "The prebackup script does not exist!"
 msgstr "¡El script previo a la copia de seguridad no existe!"
+
+msgid "The saved login works."
+msgstr ""
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
@@ -1637,9 +1666,9 @@ msgid ""
 "This will import config files in from the selected folder.<br/>It will not "
 "import any config files that already exist in the plugin."
 msgstr ""
-"Se importarán únicamente los archivos de configuración nuevos desde la "
-"carpeta seleccionada. Los archivos que ya estén presentes en el complemento "
-"no se sobrescribirán."
+"Esto importará los archivos de configuración de la carpeta "
+"seleccionada.<br/>No importará ningún archivo de configuración que ya exista"
+" en el complemento."
 
 msgid ""
 "This will import one compose file in the selected folder.<br/>It will not "

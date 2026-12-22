@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Jonatan Nyberg, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/sv/)\n"
@@ -851,6 +851,9 @@ msgstr "Låt containrar fortsätta köras vid uppdateringar av Docker-demonen"
 msgid "Labels"
 msgstr "Etiketter"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr "Lämna tomt för att använda en anpassad /etc/containers/storage.conf"
 
@@ -878,11 +881,17 @@ msgstr "Loggfilens största storlek"
 msgid "Logged out."
 msgstr "Utloggad."
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "Loggar ut…"
 
 msgid "Login"
 msgstr "Inloggning"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "Logga in i Docker-förråd…"
@@ -995,11 +1004,17 @@ msgstr "Ingen (lokal lagring)"
 msgid "Not installed"
 msgstr "Inte installerad"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "November"
 
 msgid "Number of Borg backups to keep."
 msgstr "Antal Borg-säkerhetskopior som ska behållas."
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "Oktober"
@@ -1496,6 +1511,12 @@ msgstr "Terminal"
 msgid "Terminal Link"
 msgstr "Terminallänk"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1517,6 +1538,9 @@ msgid "The field should only contain * or a comma separated list of values."
 msgstr ""
 "Fältet ska bara innehålla * eller en kommaseparerad lista över värden."
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "Sökvägen måste vara absolut."
 
@@ -1527,6 +1551,9 @@ msgid "The postbackup script does not exist!"
 msgstr ""
 
 msgid "The prebackup script does not exist!"
+msgstr ""
+
+msgid "The saved login works."
 msgstr ""
 
 msgid ""

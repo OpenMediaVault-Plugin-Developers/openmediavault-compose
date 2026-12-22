@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-compose\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 18:50+0000\n"
+"POT-Creation-Date: 2026-12-22 16:04+0000\n"
 "PO-Revision-Date: 2023-07-06 00:28+0000\n"
 "Last-Translator: Valentin Korenjak <valentin@korenjak.si>, 2026\n"
 "Language-Team: Slovenian (Slovenia) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/sl_SI/)\n"
@@ -857,6 +857,9 @@ msgstr "Ohrani delovanje vsebnikov med posodobitvami demona Docker"
 msgid "Labels"
 msgstr "Oznake"
 
+msgid "Last checked"
+msgstr ""
+
 msgid "Leave blank to use a custom /etc/containers/storage.conf"
 msgstr ""
 "Pustite prazno, če želite uporabiti lastno datoteko "
@@ -886,11 +889,17 @@ msgstr "Največja velikost dnevniške datoteke"
 msgid "Logged out."
 msgstr "Odjavljen."
 
+msgid "Logging in ..."
+msgstr ""
+
 msgid "Logging out ..."
 msgstr "Odjava ..."
 
 msgid "Login"
 msgstr "Prijava"
+
+msgid "Login succeeded."
+msgstr ""
 
 msgid "Login to docker repo ..."
 msgstr "Prijava v docker skladišče ..."
@@ -1003,11 +1012,17 @@ msgstr "Nič (lokalno shranjevanje)"
 msgid "Not installed"
 msgstr "Ni nameščeno"
 
+msgid "Not tested"
+msgstr ""
+
 msgid "November"
 msgstr "november"
 
 msgid "Number of Borg backups to keep."
 msgstr "Število varnostnih kopij Borg, ki jih je treba ohraniti."
+
+msgid "OK"
+msgstr ""
 
 msgid "October"
 msgstr "oktober"
@@ -1512,6 +1527,12 @@ msgstr "Terminal"
 msgid "Terminal Link"
 msgstr "Povezava za Terminal"
 
+msgid "Test login"
+msgstr ""
+
+msgid "Test login ..."
+msgstr ""
+
 msgid ""
 "The absolute path of the selected shared folder will be used as the Docker "
 "storage path when saved."
@@ -1532,6 +1553,9 @@ msgstr "Konfiguracijska datoteka bo ustvarjena v imeniku compose datoteke."
 msgid "The field should only contain * or a comma separated list of values."
 msgstr "Polje lahko vsebuje samo * ali seznam vrednosti, ločenih z vejico."
 
+msgid "The login test failed."
+msgstr ""
+
 msgid "The path must be absolute."
 msgstr "Pot mora biti absolutna."
 
@@ -1543,6 +1567,9 @@ msgstr "Skript za obnovo po varnostnem kopiranju ne obstaja!"
 
 msgid "The prebackup script does not exist!"
 msgstr "Skript za pripravo na varnostno kopiranje ne obstaja!"
+
+msgid "The saved login works."
+msgstr ""
 
 msgid ""
 "The shared folder selected for '%s' (%s filesystem) does not support Linux "
