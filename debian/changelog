@@ -1,3 +1,9 @@
+openmediavault-compose (8.2.12) stable; urgency=low
+
+  * Add containerd storage setting to change the containerd root path
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Tue, 22 Dec 2026 19:05:33 +0000
+
 openmediavault-compose (8.2.11) stable; urgency=low
 
   * Scheduled updates retry more often when a registry is briefly

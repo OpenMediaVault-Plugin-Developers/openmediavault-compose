@@ -665,6 +665,7 @@ keep = [
     'sharedfolderref','composeowner','composegroup','mode','fileperms',
     'datasharedfolderref','backupsharedfolderref','backupmaxsize','backupbackend',
     'borgkeep','borgencryption','borgpassphrase','dockerStorage','dockersharedfolderref',
+    'containerdStorage','containerdsharedfolderref',
     'logmaxsize','liverestore','createsymlinks','podmanStorage','podmansharedfolderref',
     'urlHostname','cachetimefiles','cachetimeservices','cachetimestats',
     'cachetimeimages','cachetimenetworks','cachetimevolumes','cachetimecontainers',
@@ -692,6 +693,28 @@ d['datasharedfolderref'] = d.get('sharedfolderref', '')
 print(json.dumps(d))")
         assert_rpc_fails "set rejects compose folder == data folder" "Compose" "set" \
             "$BAD_SET" "must be different than data shared folder"
+        BAD_SET=$(echo "$SET_PARAMS" | python3 -c "
+import sys, json
+d = json.load(sys.stdin)
+d['containerdsharedfolderref'] = d.get('sharedfolderref', '')
+print(json.dumps(d))")
+        assert_rpc_fails "set rejects compose folder == containerd folder" "Compose" "set" \
+            "$BAD_SET" "must be different than containerd shared folder"
+        BAD_SET=$(echo "$SET_PARAMS" | python3 -c "
+import sys, json
+d = json.load(sys.stdin)
+d['containerdStorage'] = 'var/lib/containerd'
+print(json.dumps(d))")
+        assert_rpc_fails "set rejects relative containerd path" "Compose" "set" \
+            "$BAD_SET" "must be an absolute path"
+        BAD_SET=$(echo "$SET_PARAMS" | python3 -c "
+import sys, json
+d = json.load(sys.stdin)
+d['dockerStorage'] = '/var/lib/docker'
+d['containerdStorage'] = '/var/lib/docker/containerd'
+print(json.dumps(d))")
+        assert_rpc_fails "set rejects containerd path inside docker path" "Compose" "set" \
+            "$BAD_SET" "not inside each other"
     fi
     # Pick the container runtime CLI the network tests use for direct calls.
     if echo "$SETTINGS" | grep -q '"podman":[[:space:]]*true'; then

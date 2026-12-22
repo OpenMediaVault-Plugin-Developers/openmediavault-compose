@@ -249,6 +249,32 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
         return ($sfpath);
     }
 
+    // Validate the containerd root path and return it without trailing slash.
+    private function checkContainerdStorage($path, $dockerStorage)
+    {
+        $path = trim($path);
+        if ($path === '') {
+            return '';
+        }
+        // The path is written to a toml string and a systemd unit file, so
+        // characters that are special in either one are not allowed.
+        if (!preg_match('#^(/[^/"\\\\%[:cntrl:]]+)+/?$#D', $path) ||
+            preg_match('#/\.\.?(/|$)#', $path)) {
+            throw new \OMV\ExecException(
+                gettext("The containerd storage must be an absolute path and must not contain quotes, backslashes or percent signs.")
+            );
+        }
+        $path = rtrim($path, '/');
+        $docker = rtrim(trim($dockerStorage), '/');
+        if ($docker !== '' && (str_starts_with($path . '/', $docker . '/') ||
+            str_starts_with($docker . '/', $path . '/'))) {
+            throw new \OMV\ExecException(
+                gettext("The containerd storage and Docker storage must be different and not inside each other.")
+            );
+        }
+        return $path;
+    }
+
     // Probes the shared folder for capabilities required by Docker, Compose, and
     // saltstack. Uses live filesystem tests rather than a type allowlist so that
     // any incompatible mount (CIFS, exFAT, read-only NFS, etc.) is caught.
@@ -937,6 +963,15 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
             'backupsharedfolderref', 'dockersharedfolderref',
             gettext("Backup shared folder must be different than docker shared folder")
         ],[
+            'sharedfolderref', 'containerdsharedfolderref',
+            gettext("Compose file shared folder must be different than containerd shared folder")
+        ],[
+            'datasharedfolderref', 'containerdsharedfolderref',
+            gettext("Data shared folder must be different than containerd shared folder")
+        ],[
+            'backupsharedfolderref', 'containerdsharedfolderref',
+            gettext("Backup shared folder must be different than containerd shared folder")
+        ],[
             'sharedfolderref', 'podmansharedfolderref',
             gettext("Compose file shared folder must be different than podman shared folder")
         ],[
@@ -959,6 +994,7 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
             'datasharedfolderref'   => gettext("Data storage"),
             'backupsharedfolderref' => gettext("Backup storage"),
             'dockersharedfolderref' => gettext("Docker storage"),
+            'containerdsharedfolderref' => gettext("containerd storage"),
             'podmansharedfolderref' => gettext("Podman storage"),
         ];
         foreach ($sfCompatChecks as $field => $label) {
@@ -994,6 +1030,19 @@ class OMVRpcServiceCompose extends \OMV\Rpc\ServiceAbstract
             $params['podmanStorage'] = $sfpath;
         }
         $params['podmansharedfolderref'] = '';
+        // override the containerd storage path with the absolute path of
+        // the containerd sharedfolder if set
+        $sfref = $params['containerdsharedfolderref'];
+        if (is_uuid($sfref)) {
+            $sfpath = \OMV\Rpc\Rpc::call("ShareMgmt", "getPath", ["uuid" => $sfref], $context);
+            $sfpath = rtrim($sfpath, '/');
+            $params['containerdStorage'] = $sfpath;
+        }
+        $params['containerdsharedfolderref'] = '';
+        if (isset($params['containerdStorage'])) {
+            $params['containerdStorage'] = $this->checkContainerdStorage(
+                $params['containerdStorage'], $params['dockerStorage'] ?? '');
+        }
         $object->setAssoc($params);
         $db->set($object);
         // Remove useless properties from the object.

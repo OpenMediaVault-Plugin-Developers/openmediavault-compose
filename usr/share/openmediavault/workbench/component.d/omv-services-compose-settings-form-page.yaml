@@ -280,6 +280,66 @@ data:
         modifiers:
           - type: visible
             constraint:
+              operator: falsy
+              arg0:
+                prop: podman
+        fields:
+          - type: checkbox
+            name: containerdusesharedfolder
+            label: _("Use shared folder")
+            hint: _("Select a shared folder to set the containerd storage path. Uncheck to enter a path manually.")
+            value: false
+            submitValue: false
+            modifiers:
+              - type: visible
+                constraint:
+                  operator: falsy
+                  arg0:
+                    prop: podman
+          - type: textInput
+            name: containerdStorage
+            label: _("containerd storage")
+            value: ""
+            hint: _("Only used by Docker when the containerd image store is enabled. Leave blank to not manage the root path in /etc/containerd/config.toml. The default path is /var/lib/containerd. Existing data is not moved and all containers are restarted when the path is changed.")
+            modifiers:
+              - type: disabled
+                constraint:
+                  operator: truthy
+                  arg0:
+                    prop: containerdusesharedfolder
+              - type: visible
+                constraint:
+                  operator: falsy
+                  arg0:
+                    prop: podman
+          - type: select
+            name: containerdsharedfolderref
+            label: _("Shared folder")
+            hint: _("The absolute path of the selected shared folder will be used as the containerd storage path when saved.")
+            valueField: uuid
+            textField: description
+            hasEmptyOption: true
+            value: ""
+            store:
+              proxy:
+                service: ShareMgmt
+                get:
+                  method: enumerateSharedFolders
+            modifiers:
+              - type: disabled
+                constraint:
+                  operator: falsy
+                  arg0:
+                    prop: containerdusesharedfolder
+              - type: visible
+                constraint:
+                  operator: falsy
+                  arg0:
+                    prop: podman
+      - type: container
+        modifiers:
+          - type: visible
+            constraint:
               operator: truty
               arg0:
                 prop: podman

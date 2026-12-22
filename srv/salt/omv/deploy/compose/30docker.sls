@@ -20,6 +20,10 @@
 {% set use_podman = config.podman | to_bool %}
 {% set storage_path = (config.podmanStorage if use_podman else config.dockerStorage) %}
 {% set create_config = (storage_path | default('') | length > 1) %}
+{% set containerd_storage = config.containerdStorage | default('') %}
+{% set manage_containerd = (not use_podman and containerd_storage | length > 1) %}
+{% set containerdConf = '/etc/containerd/config.toml' %}
+{% set containerdMountConf = '/etc/systemd/system/containerd.service.d/requiresMounts.conf' %}
 
 {# systemd override file paths based on runtime #}
 {% set waitConf = ('/etc/systemd/system/podman.service.d/waitAllMounts.conf'
@@ -142,6 +146,65 @@ docker:
       - file: /etc/docker/daemon.json
 {% endif %}
 
+{% if manage_containerd %}
+{{ containerdMountConf }}:
+  file.managed:
+    - contents: |
+        [Unit]
+        RequiresMountsFor="{{ containerd_storage }}"
+    - mode: '0644'
+    - makedirs: True
+
+containerd_config_exists:
+  file.managed:
+    - name: {{ containerdConf }}
+    - user: root
+    - group: root
+    - mode: '0644'
+    - makedirs: True
+    - replace: False
+
+{# Only the top-level root key is changed so other custom settings are kept.
+   The commented default is left alone and the key is added at the top of the
+   file if missing since it must be before any table. #}
+containerd_config_root:
+  file.replace:
+    - name: {{ containerdConf }}
+    - pattern: '^root[ \t]*=.*$'
+    - repl: {{ ('root = "' ~ containerd_storage ~ '"') | json }}
+    - count: 1
+    - prepend_if_not_found: True
+    - backup: False
+    - require:
+      - file: containerd_config_exists
+
+{# Containers must not be running when the containerd root changes. Stopping
+   docker does not stop them if live restore is enabled. #}
+containerd_restart_on_root_change:
+  cmd.run:
+    - name: |
+        set -e
+        running=""
+        if [ "$(docker info --format '{% raw %}{{ .LiveRestoreEnabled }}{% endraw %}' 2>/dev/null)" = "true" ]; then
+          running="$(docker ps --quiet)"
+          if [ -n "${running}" ]; then
+            docker stop ${running}
+          fi
+        fi
+        systemctl daemon-reload
+        systemctl stop docker.socket docker.service containerd.service
+        systemctl reset-failed docker.service containerd.service || true
+        systemctl start containerd.service
+        systemctl start docker.service
+        for id in ${running}; do
+          docker start "${id}" || echo "Container ${id} was not started"
+        done
+    - onchanges:
+      - file: containerd_config_root
+    - require:
+      - file: {{ containerdMountConf }}
+{% endif %}
+
 podman_docker_profile_sh_disable:
   file.rename:
     - source: /etc/profile.d/podman-docker.sh
@@ -215,6 +278,11 @@ common_install_packages:
   file.absent
 {% endif %}
 
+{% if not manage_containerd %}
+{{ containerdMountConf }}:
+  file.absent
+{% endif %}
+
 systemd_daemon_reload:
   cmd.run:
     - name: systemctl daemon-reload
@@ -222,3 +290,4 @@ systemd_daemon_reload:
       - file: {{ waitConf }}
       - file: {{ delayConf }}
       - file: {{ restartWaitConf }}
+      - file: {{ containerdMountConf }}

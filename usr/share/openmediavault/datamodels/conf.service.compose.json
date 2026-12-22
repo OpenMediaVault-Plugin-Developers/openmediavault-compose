@@ -111,6 +111,23 @@
         }
       ]
     },
+    "containerdStorage": {
+      "type": "string",
+      "default": ""
+    },
+    "containerdsharedfolderref": {
+      "type": "string",
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "uuidv4"
+        },
+        {
+          "type": "string",
+          "maxLength": 0
+        }
+      ]
+    },
     "logmaxsize": {
       "type": "integer",
       "minimum": 0,
