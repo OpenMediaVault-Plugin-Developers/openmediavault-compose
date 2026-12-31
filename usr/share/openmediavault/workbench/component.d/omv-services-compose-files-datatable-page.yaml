@@ -62,13 +62,13 @@ data:
           separator: ","
           map:
             UP:
-              value: _("Up")
+              value: _("Running")
               class: omv-background-color-pair-green
             STOPPED:
               value: _("Stopped")
               class: omv-background-color-pair-yellow
             DOWN:
-              value: _("Down")
+              value: _("Not running")
               class: omv-background-color-pair-red
             MIXED:
               value: _("Mixed")
